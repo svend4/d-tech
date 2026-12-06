@@ -1,0 +1,361 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "language": "German + English",
+    "total_guides": 8,
+    "disability_types_covered": 8,
+    "last_updated": "2024-12-01",
+    "target_audience": "Employers, HR managers, hiring managers",
+    "use_case": "Employer onboarding, accommodation planning, compliance"
+  },
+  "guides": [
+    {
+      "disability_type": "deaf",
+      "disability_name": "Deaf/Hard of Hearing",
+      "guide_id": "guide_deaf_001",
+      "overview": "Deaf and hard of hearing employees represent 2-3% of working-age population in Germany (85K+). They are fully capable professionals across all sectors. Key to success: communication accessibility, not remediation.",
+      "legal_requirements": {
+        "sgb_ix_reference": "§57-62 (Job Carving), §102-104 (Integration Subsidies)",
+        "employer_obligations": [
+          "Provide sign language interpretation or other communication aids",
+          "Ensure video conferencing has captions/relay services",
+          "No discrimination in hiring or advancement (AGG - Equal Opportunity Act)",
+          "Reasonable accommodation must be provided (§4 SGB IX)"
+        ],
+        "cost_implications": {
+          "interpreter_service": "€300-600/month (60% SGB IX subsidy = €180-360 employer cost)",
+          "video_relay_service": "€50-150/month (70% SGB IX subsidy)",
+          "one_time_setup": "€500 (video conferencing, captions)",
+          "total_first_year": "€1,200-1,500 (€400-500 employer responsibility)"
+        }
+      },
+      "hiring_best_practices": {
+        "recruitment": [
+          "Post on deaf-focused job boards (myAbility, Deafness Unlimited, d-tech)",
+          "Include accommodation note in job posting ('Deaf applicants welcome, interpretation provided')",
+          "Be patient with application process (may use relay services)"
+        ],
+        "interview_process": [
+          "Offer professional sign language interpreter at no cost to candidate",
+          "Provide video relay services as alternative",
+          "Send interview questions in advance (preparation time)",
+          "No phone screening - use video calls with captions",
+          "Allow interpreters to attend interview"
+        ],
+        "onboarding": [
+          "Assign 'accessibility buddy' (hearing colleague to support communication)",
+          "Provide written materials for all training (not just verbal)",
+          "Test all video conferencing equipment with captions enabled",
+          "Review communication protocols with team (email, Slack, in-person meetings)"
+        ]
+      },
+      "accommodation_examples": {
+        "example_1": {
+          "role": "Software Engineer",
+          "accommodation": "Sign language interpretation for 20 hrs/week (team meetings, standups, training)",
+          "cost": "€400/month employer (€600 total, €200 employee)",
+          "implementation": "1-2 days",
+          "roi_note": "Saves €320/month disability quota penalty, access to top talent"
+        },
+        "example_2": {
+          "role": "Project Manager",
+          "accommodation": "Video relay services + written communication (all async-first workflows)",
+          "cost": "€100/month (video relay) + setup €500",
+          "implementation": "7 days",
+          "roi_note": "Improves team communication for everyone (async-first benefits all)"
+        }
+      },
+      "common_mistakes": [
+        "Assuming all deaf people use sign language (some use lip reading, hearing aids, etc.)",
+        "Providing interpreter but not adjusting meeting structure (still deaf-unfriendly if interpreter can't see)",
+        "Offering to pay for employee's interpreter (illegal - employer responsibility)",
+        "Forcing employee to 'help' hearing colleagues understand deaf people"
+      ],
+      "resources": {
+        "german_databases": ["REHADAT", "myAbility", "Deafness Unlimited"],
+        "legal_guidance": "§102-104 SGB IX, Bundesagentur für Arbeit",
+        "training": "2-hour deaf culture + communication workshop (d-tech provides)"
+      }
+    },
+    {
+      "disability_type": "blind_low_vision",
+      "disability_name": "Blind/Low Vision",
+      "guide_id": "guide_blind_001",
+      "overview": "160K+ blind and low vision people in Germany. 60-70% are of working age. Technology enables full workplace participation in desk-based, tech, education, and service roles.",
+      "legal_requirements": {
+        "sgb_ix_reference": "§102-104, §81-84",
+        "employer_obligations": [
+          "Provide screen readers and assistive technology",
+          "Ensure digital accessibility (WCAG 2.1 AA, BITV 2.0)",
+          "No discrimination based on disability",
+          "Reasonable accommodation required"
+        ],
+        "cost_implications": {
+          "screen_reader_license": "€30-50/month (NVDA free, JAWS €30-100/month)",
+          "accessible_workstation": "€500-1,500 one-time (accessible keyboard, Braille display optional)",
+          "sgb_ix_coverage": "80% subsidy typically available",
+          "total_annual_cost": "€500-800 (employer: €100-160)"
+        }
+      },
+      "hiring_best_practices": {
+        "recruitment": [
+          "Ensure job posting is accessible (text-based, high contrast, readable by screen readers)",
+          "Post on blind/low vision job boards",
+          "Be prepared for email applications (may not use online forms)"
+        ],
+        "interview_process": [
+          "Conduct via phone or video (email interview option available)",
+          "Avoid visual assessments (write them out or use audio alternatives)",
+          "Discuss technology needs during interview (screen reader, magnification, etc.)"
+        ],
+        "onboarding": [
+          "Pre-load accessible software on computer (NVDA, Magnification tools)",
+          "Provide accessible office layout (consistent desk arrangement)",
+          "Train team on accessible document creation (tagged PDFs, alt text, etc.)",
+          "Assign tech buddy for first week"
+        ]
+      },
+      "accommodation_examples": {
+        "example_1": {
+          "role": "Data Analyst",
+          "accommodation": "JAWS screen reader + accessible MS Office configuration",
+          "cost": "€100/month license + €500 setup",
+          "implementation": "7-14 days",
+          "roi_note": "Data analysis can be fully accessible with proper tech. Hire top talent."
+        }
+      },
+      "common_mistakes": [
+        "Assuming blind people can't use computers (most use screen readers daily)",
+        "Forcing large-print materials (screen readers are faster)",
+        "Assigning visual tasks without exploring alternatives",
+        "Failing to make company intranet/documents accessible"
+      ]
+    },
+    {
+      "disability_type": "mobility",
+      "disability_name": "Mobility Disabilities (Wheelchair Users, Physical Disabilities)",
+      "guide_id": "guide_mobility_001",
+      "overview": "420K+ mobility disabled people in Germany. 70-80% are working age. Physical access + job modification often enable full productivity.",
+      "legal_requirements": {
+        "sgb_ix_reference": "§57-62 (Job Carving), §102-104",
+        "employer_obligations": [
+          "Ensure physical accessibility of workplace (ramps, lifts, accessible parking, restrooms)",
+          "Provide ergonomic accommodations (wheelchair accessible desk, adapted seating)",
+          "Modify job duties if needed (job carving for roles with physical barriers)",
+          "No discrimination"
+        ],
+        "cost_implications": {
+          "workplace_accessibility": "€5,000-50,000 (varies: ramps vs. building modifications)",
+          "ergonomic_workstation": "€1,000-2,000 (wheelchair accessible desk, adaptive chair)",
+          "personal_assistant": "€800-1,500/month (if needed for field work)",
+          "sgb_ix_coverage": "60-80% typically",
+          "employer_cost_first_year": "€2,000-5,000 (after subsidies)"
+        }
+      },
+      "hiring_best_practices": {
+        "recruitment": [
+          "Include accessibility info in job posting ('Wheelchair accessible office')",
+          "Be clear about physical demands (40% desk, 60% field work, etc.)",
+          "Consider job carving (split role into accessible + non-accessible components)"
+        ],
+        "interview_process": [
+          "Conduct at accessible location",
+          "Discuss mobility needs openly (parking, restroom access, seating, etc.)",
+          "Explore job carving options during interview"
+        ],
+        "onboarding": [
+          "Provide accessible workspace (desk height, leg room, accessible restroom proximity)",
+          "Assign parking spot (accessible, weather-protected if possible)",
+          "Review emergency procedures (evacuation plans for wheelchair users)"
+        ]
+      },
+      "accommodation_examples": {
+        "example_1": {
+          "role": "Warehouse Coordinator (100% role)",
+          "accommodation": "Job Carving: 60% desk (inventory) + 40% field (split with assistant or second hire)",
+          "cost": "€1,200/month personal assistant + €500 one-time workspace mods",
+          "implementation": "14-21 days",
+          "roi_note": "Hire 2 part-time workers instead of 1 FTE. Meets quota. Saves money."
+        },
+        "example_2": {
+          "role": "Software Engineer (desk-based)",
+          "accommodation": "Wheelchair accessible desk + ergonomic chair",
+          "cost": "€1,500 one-time setup",
+          "implementation": "7 days",
+          "roi_note": "No ongoing cost. Minimal barrier. Access to talent."
+        }
+      },
+      "common_mistakes": [
+        "Assuming mobility disability = cannot work (most mobility disabled people work full-time)",
+        "Over-accommodating (ask the worker, don't assume)",
+        "Physical barriers treated as individual's problem (employer responsibility)",
+        "Failing to consider job carving for roles with mixed physical demands"
+      ]
+    },
+    {
+      "disability_type": "mental_health",
+      "disability_name": "Mental Health Disabilities (Depression, Anxiety, PTSD, Bipolar)",
+      "guide_id": "guide_mental_health_001",
+      "overview": "310K+ adults in Germany report mental health disabilities. 60-70% work but many face stigma and accommodation barriers. Flexibility + support enable full productivity.",
+      "legal_requirements": {
+        "sgb_ix_reference": "§102-104 (may qualify for integration subsidies)",
+        "employer_obligations": [
+          "Provide flexible work schedule/remote option (if possible)",
+          "Reasonable accommodation for medical appointments, fatigue, stress management",
+          "Confidentiality (don't disclose disability to colleagues)",
+          "No discrimination based on mental health status"
+        ],
+        "cost_implications": {
+          "flexible_schedule": "€0 (no direct cost)",
+          "remote_work_option": "€500 one-time setup (home office equipment)",
+          "employee_assistance_program": "€20-50/month (optional, valued by employees)",
+          "coaching_support": "€100-300/month (optional, via personal budget or employer)",
+          "sgb_ix_integration_subsidy": "€100-300/month possible"
+        }
+      },
+      "hiring_best_practices": {
+        "recruitment": [
+          "Post: 'Flexible hours available. Mental health-friendly workplace.'",
+          "Be open to employment gaps (mental health treatment is valid reason)",
+          "Consider candidates returning from disability leave"
+        ],
+        "interview_process": [
+          "Be inclusive language ('Do you need any interview accommodations?')",
+          "Don't ask intrusive mental health questions (not relevant unless safety-critical role)",
+          "Discuss flexibility needs openly ('Do you prefer remote days? Flexible hours?')"
+        ],
+        "onboarding": [
+          "Set realistic expectations (gradual ramp-up, flexibility during adjustment)",
+          "Assign supportive manager + mentor",
+          "Explain benefits (EAP, mental health days, flexibility)",
+          "Create quiet space for breaks (high-stress roles benefit everyone)"
+        ]
+      },
+      "accommodation_examples": {
+        "example_1": {
+          "role": "Marketing Manager (high-stress role)",
+          "accommodation": "2 flexible work days/week + 1 remote day + mental health day allowance",
+          "cost": "€0-200/month (optional EAP subscription)",
+          "implementation": "1 day (manager conversation)",
+          "roi_note": "Flexibility costs nothing. Employee productivity increases. Retention improves."
+        },
+        "example_2": {
+          "role": "Software Developer",
+          "accommodation": "100% remote option + flexible hours (async-first team)",
+          "cost": "€500 one-time home office setup",
+          "implementation": "7 days",
+          "roi_note": "Many teams find async work more productive (fewer interruptions)"
+        }
+      },
+      "common_mistakes": [
+        "Treating mental health disabilities as 'not real' or 'weakness'",
+        "Demanding medical records or detailed disability disclosure",
+        "High-pressure culture with mental health disability (contradiction)",
+        "Failing to offer flexibility (most important accommodation)"
+      ]
+    },
+    {
+      "disability_type": "adhd",
+      "disability_name": "ADHD (Attention-Deficit/Hyperactivity Disorder)",
+      "guide_id": "guide_adhd_001",
+      "overview": "125K+ adults in Germany with diagnosed ADHD (many undiagnosed). ADHD individuals are often creative, energetic, and hyperfocus-capable. Accommodations are task/environment structure, not ability-based.",
+      "legal_requirements": {
+        "sgb_ix_reference": "§102-104",
+        "employer_obligations": [
+          "Reasonable accommodation (task structure, reduced distractions)",
+          "No discrimination based on neurodiversity",
+          "Flexible work arrangements if possible"
+        ],
+        "cost_implications": {
+          "noise_cancelling_headphones": "€200-300 one-time",
+          "coaching_support": "€100-200/month (optional)",
+          "flexible_schedule": "€0",
+          "standing_desk_option": "€300-500",
+          "total_typical_cost": "€200-500/year (employer)"
+        }
+      },
+      "hiring_best_practices": {
+        "recruitment": [
+          "Consider ADHD individuals as 'different, not deficient'",
+          "Post: 'ADHD-friendly workplace. Flexible hours, focus-friendly.'",
+          "Be patient with application process (may have executive function challenges)"
+        ],
+        "interview_process": [
+          "Use clear, structured interview (less open-ended questions)",
+          "Discuss environment needs (open office vs. quiet space preference)"
+        ],
+        "onboarding": [
+          "Provide written procedures + checklists (help with task organization)",
+          "Assign quiet workspace or noise-cancelling headphones",
+          "Establish regular check-ins with manager (help with accountability)"
+        ]
+      },
+      "accommodation_examples": {
+        "example_1": {
+          "role": "Project Manager",
+          "accommodation": "Noise-cancelling headphones + 'focus time' blocks (no meetings 10-12)",
+          "cost": "€200 headphones",
+          "implementation": "1 day",
+          "roi_note": "Improves productivity. Prevents 'task-switching tax'. Benefits whole team."
+        }
+      }
+    },
+    {
+      "disability_type": "autism",
+      "disability_name": "Autism Spectrum Disorder",
+      "guide_id": "guide_autism_001",
+      "overview": "180K+ autistic adults in Germany. Many excel in structured, detail-oriented work. Sensory needs + communication style often require accommodation.",
+      "legal_requirements": {
+        "sgb_ix_reference": "§102-104",
+        "employer_obligations": [
+          "Provide sensory accommodations (quiet space, reduced stimulation)",
+          "Clear communication (written instructions, explicit expectations)",
+          "Flexible social interaction requirements",
+          "No discrimination"
+        ],
+        "cost_implications": {
+          "quiet_workspace": "€300-1,000 (partition, door, etc.)",
+          "sensory_tools": "€100-500 (fidget tools, lighting, noise management)",
+          "coaching_support": "€100-200/month optional",
+          "total_typical_cost": "€200-400/year"
+        }
+      },
+      "hiring_best_practices": {
+        "recruitment": [
+          "Post: 'Neurodiversity-welcoming. Structured, detail-oriented roles.'",
+          "Consider autistic talent for tech, data, quality assurance roles"
+        ],
+        "interview_process": [
+          "Provide interview structure in advance (questions, format, timing)",
+          "Allow extra thinking time (don't interrupt silence)",
+          "Discuss sensory needs and communication preferences"
+        ]
+      }
+    }
+  ],
+  "legal_framework": {
+    "primary_law": "SGB IX (German Social Code Book IX)",
+    "key_sections": {
+      "§102": "Integration Subsidies for Employers (Zuschuss zur Lohnkosten)",
+      "§104": "Integration Subsidy for Rehabilitation (Leistungen zur Teilhabe)",
+      "§57-62": "Job Carving and Sheltered Work",
+      "§81-84": "Employer Obligations and Quota"
+    },
+    "additional_laws": {
+      "AGG": "Equal Opportunity Act (Allgemeines Gleichbehandlungsgesetz) - prohibits discrimination",
+      "BITV_2_0": "Barrier-Free Information Technology Ordinance (digital accessibility)",
+      "BAKG": "Works Constitution Act (requires employer accommodation)"
+    },
+    "government_support": {
+      "bundesagentur_fur_arbeit": "Provides subsidies, job coaching, employer incentives",
+      "leistungs_trager": "Regional agencies managing SGB IX implementation",
+      "deutsche_rentenversicherung": "Provides rehabilitation, return-to-work planning"
+    }
+  },
+  "implementation_tools": {
+    "tool_1": "Accommodation Cost Calculator (d-tech)",
+    "tool_2": "Job Carving Analysis (d-tech Job Carving AI)",
+    "tool_3": "SGB IX Subsidy Eligibility Checker",
+    "tool_4": "Employer Accessibility Readiness Assessment"
+  }
+}

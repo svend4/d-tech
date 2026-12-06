@@ -1,0 +1,200 @@
+{
+  "job_id": "j_zalando_warehouse",
+  "employer_id": "emp_zalando_001",
+  "company_name": "Zalando",
+  "job_title": "Warehouse Coordinator (Berlin)",
+  "job_description": "We're seeking a Warehouse Coordinator for our Berlin logistics center. The role combines desk-based inventory management (60%) and physical warehouse operations (40%). You'll use our SAP system for inventory tracking, coordinate with suppliers, and manage stock. The team works in a modern, accessible facility with 50+ employees. We're a disability-inclusive employer committed to equal opportunity hiring.\n\nResponsibilities:\n- Monitor inventory levels in SAP\n- Coordinate supplier deliveries\n- Manage stock rotations\n- Generate inventory reports\n- Oversee warehouse floor operations\n- Train new team members\n\nRequirements:\n- 5+ years warehouse/logistics experience\n- SAP system proficiency\n- Strong German language skills\n- Reliability and attention to detail",
+  "location": "Berlin-Köpenick",
+  "employment_type": "full_time",
+  "salary_min": 28000,
+  "salary_max": 35000,
+  "currency": "EUR",
+  "posted_at": "2024-11-15T10:30:00Z",
+  "posted_by": {
+    "name": "Anna Mueller",
+    "title": "HR Manager",
+    "company": "Zalando",
+    "email": "anna.mueller@zalando.de"
+  },
+  "accessibility_information": {
+    "open_to_disabled_workers": true,
+    "preferred_disability_types": ["mobility", "physical", "deaf"],
+    "accommodation_budget_monthly": 1200,
+    "accessibility_notes": "Accessible office with ramps, lifts, adapted parking. We can discuss flexible work arrangements and accommodations during interviews. Interested in job carving? We're open to splitting this role.",
+    "remote_eligible": false,
+    "flexible_hours_available": true,
+    "accessibility_features": [
+      "Wheelchair accessible office",
+      "Accessible parking (5 spaces)",
+      "Accessible restrooms",
+      "Flexible work schedule negotiable",
+      "Personal assistant support available (via SGB IX integration subsidies)"
+    ]
+  },
+  "job_carving_analysis": {
+    "carving_eligible": true,
+    "carving_confidence": 0.87,
+    "suggested_components": [
+      {
+        "component_name": "Desk-based Inventory Management",
+        "hours_per_week": 24,
+        "percentage": 60,
+        "tasks": [
+          "SAP inventory tracking",
+          "Report generation",
+          "Supplier coordination",
+          "Team communication"
+        ],
+        "accessibility": "fully_accessible",
+        "suitable_for_disabilities": ["mobility", "physical", "visual"]
+      },
+      {
+        "component_name": "Physical Warehouse Operations",
+        "hours_per_week": 16,
+        "percentage": 40,
+        "tasks": [
+          "Stock picking",
+          "Inventory checks",
+          "Physical loading/unloading",
+          "Warehouse floor supervision"
+        ],
+        "accessibility": "not_accessible_for_mobility_disabilities",
+        "suitable_for_disabilities": ["none_noted", "deaf", "hard_of_hearing"]
+      }
+    ],
+    "carving_recommendation": "Split into 2 part-time roles: (1) Marcus (wheelchair user) for 24 hrs/week desk work @ €1,500/month + (2) Physical worker for 16 hrs/week field work @ €1,200/month. Total cost: €2,700/month vs single FTE @ €2,500/month. Employer saves €100-200/month + meets disability quota with 2 hires.",
+    "job_carving_roi": {
+      "employer_cost_single_fte": 2500,
+      "employer_cost_split_roles": 2700,
+      "accommodation_cost_reduction": 150,
+      "disability_quota_benefit": "2 positions filled (vs 1)",
+      "net_benefit": "Hiring 2 disabled workers"
+    }
+  },
+  "matching_integration": {
+    "ai_skills_matching_enabled": true,
+    "matching_criteria": {
+      "required_skills": ["SAP", "Warehouse Management", "German Language"],
+      "preferred_skills": ["Inventory Management", "Leadership", "Team Coordination"],
+      "disability_match_enabled": true,
+      "matched_candidates_count": 7,
+      "top_match_score": 0.92
+    },
+    "top_candidates": [
+      {
+        "candidate_id": "w_marcus_002",
+        "candidate_name": "Marcus Hoffmann",
+        "disability_type": "mobility",
+        "match_score": 0.92,
+        "skill_score": 0.95,
+        "accommodation_score": 0.88,
+        "match_reason": "Perfect experience fit (10 years warehouse coordination). Wheelchair user, ideal for desk-based inventory component.",
+        "resume_summary": "10 years warehouse coordination, SAP expert, team leader, wheelchair user, seeks accessible role with flexibility"
+      }
+    ]
+  },
+  "accommodation_estimate": {
+    "disability_type": "mobility",
+    "accommodation_plan": [
+      {
+        "accommodation": "Wheelchair Accessible Desk Setup",
+        "monthly_cost": 0,
+        "one_time_setup": 1200,
+        "sgb_ix_subsidy": 0,
+        "employer_responsibility": 1200,
+        "worker_responsibility": 0,
+        "implementation_time": "14 days",
+        "implementation_ease": "moderate",
+        "notes": "One-time cost. Ergonomic desk, accessible chair, keyboard/mouse positioning. Can reuse for future hires."
+      },
+      {
+        "accommodation": "Personal Assistant (Optional)",
+        "monthly_cost": 1200,
+        "one_time_setup": 0,
+        "sgb_ix_subsidy": 800,
+        "employer_responsibility": 400,
+        "worker_responsibility": 0,
+        "implementation_time": "1 day",
+        "implementation_ease": "easy",
+        "notes": "If job includes field work. Covered by SGB IX integration subsidy (§102). Budget already allocated."
+      }
+    ],
+    "total_monthly_cost": 1200,
+    "total_sgb_ix_subsidy": 800,
+    "total_employer_responsibility": 400,
+    "total_worker_responsibility": 0,
+    "worker_personal_budget_available": 260,
+    "shortfall_exists": false,
+    "shortfall_amount": 0,
+    "employer_budget_allocated": 1200,
+    "employer_budget_sufficient": true,
+    "recommendations": [
+      "Employer should apply for integration subsidy (§102 SGB IX) to cover €800/month assistance",
+      "Consider job carving approach: 60% desk (Marcus) + 40% field (separate worker) = hiring 2 people",
+      "Zalando's accessibility infrastructure already supports wheelchair users (checked via accessibility database)",
+      "One-time setup cost can be deducted from future hiring budget"
+    ]
+  },
+  "roi_analysis": {
+    "scenario": "Hire Marcus (mobility, wheelchair user) for desk-based component",
+    "cost_summary": {
+      "monthly_salary": 2917,
+      "monthly_accommodation_cost": 400,
+      "total_monthly_cost": 3317,
+      "sgb_ix_subsidy_monthly": 800,
+      "net_employer_cost": 2517
+    },
+    "benefit_analysis": {
+      "ausgleichsabgabe_avoidance": "€320/month penalty saved (1 quota position filled)",
+      "annual_penalty_avoidance": 3840,
+      "employer_net_annual_benefit": "€3,840 - (€400/month accommodation cost) = €2,040 profit",
+      "esg_brand_value": "Positive ESG impact (disability inclusion, +2% employee satisfaction)",
+      "employee_retention": "95% (disability hires show high loyalty when accommodated)"
+    },
+    "roi_metrics": {
+      "payback_period_months": 1.5,
+      "roi_percent": 61,
+      "cost_per_quota_position_filled": 2517,
+      "ausgleichsabgabe_savings_per_position": 3840,
+      "net_roi_annual": 1323
+    },
+    "summary": "Hiring Marcus is financially positive (€1,323/year profit) + disability quota fulfilled + positive ESG impact. Recommendation: APPROVE HIRE."
+  },
+  "compliance_impact": {
+    "current_disability_hiring_rate": "2.1% (15 of 700 employees)",
+    "legal_quota_requirement": "5% (35 employees required)",
+    "gap_positions": 20,
+    "ausgleichsabgabe_penalty_current": "€6,400/month (€76,800/year)",
+    "impact_of_this_hire": {
+      "new_hiring_rate": "2.3% (16 of 700)",
+      "new_gap_positions": 19,
+      "new_penalty": "€6,080/month (€72,960/year)",
+      "penalty_saved": "€320/month (€3,840/year)",
+      "cumulative_savings_after_10_hires": "€38,400/year"
+    },
+    "sgb_ix_subsidy_potential": {
+      "integration_subsidy_eligible": true,
+      "estimated_annual_capture": 9600,
+      "application_required": true,
+      "application_link": "https://www.arbeitsagentur.de/unternehmen/subsidies"
+    }
+  },
+  "workflow_status": {
+    "status": "published",
+    "published_at": "2024-11-15T10:30:00Z",
+    "candidates_sourced": 7,
+    "interviews_scheduled": 2,
+    "offers_extended": 0,
+    "hires_completed": 0
+  },
+  "metadata": {
+    "created_at": "2024-11-15T09:00:00Z",
+    "updated_at": "2024-11-15T10:30:00Z",
+    "created_by": "anna.mueller@zalando.de",
+    "ai_suggestions_generated": true,
+    "accessibility_score": 0.85,
+    "d_tech_matching_enabled": true,
+    "job_carving_analyzed": true,
+    "accommodation_calculator_used": true
+  }
+}

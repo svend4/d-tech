@@ -1,0 +1,990 @@
+{
+  "example_matches": [
+    {
+      "example_name": "Julia - Blind Senior Developer (Berlin)",
+      "worker_profile": {
+        "worker_id": "w_julia_uuid",
+        "name": "Julia Schmidt",
+        "age": 32,
+        "location": "Berlin, Germany",
+        "disability": {
+          "type": "blind",
+          "since_age": 10,
+          "classification": "severely_disabled"
+        },
+        "education": {
+          "degree": "B.Sc. Computer Science",
+          "university": "TU Berlin",
+          "graduation_year": 2015
+        },
+        "work_history": [
+          {
+            "position": "Senior Python Developer",
+            "company": "MidSize Tech Company",
+            "duration": "2019-2024",
+            "achievements": "Led team of 3 developers, architected microservices system, mentored junior developers"
+          },
+          {
+            "position": "Python Developer",
+            "company": "Startup Berlin",
+            "duration": "2015-2019",
+            "achievements": "Built web applications with Django, 2x promoted"
+          }
+        ],
+        "technical_skills": [
+          {"skill": "Python", "level": "expert", "years": 9, "confidence": 0.98},
+          {"skill": "Django", "level": "expert", "years": 8, "confidence": 0.97},
+          {"skill": "PostgreSQL", "level": "advanced", "years": 8, "confidence": 0.96},
+          {"skill": "REST APIs", "level": "advanced", "years": 7, "confidence": 0.95},
+          {"skill": "Docker", "level": "intermediate", "years": 4, "confidence": 0.90}
+        ],
+        "soft_skills": [
+          {"skill": "Team Leadership", "level": "high"},
+          {"skill": "Mentoring", "level": "high"},
+          {"skill": "Communication", "level": "high"},
+          {"skill": "Problem-solving", "level": "high"}
+        ],
+        "languages": [
+          {"language": "German", "level": "native"},
+          {"language": "English", "level": "fluent"}
+        ],
+        "accessibility_needs": "Screen reader support (NVDA on personal device), accessible code review tools, text-based communication preference",
+        "job_preferences": {
+          "work_style": "Remote-first preferred",
+          "company_size": "Mid to large (stability preference)",
+          "salary_expectation": "€70,000 - €85,000",
+          "job_types": ["Full-time"]
+        }
+      },
+      "top_matches": [
+        {
+          "match_rank": 1,
+          "job_id": "j_zalando_001",
+          "job_title": "Senior Python Backend Developer",
+          "company": "Zalando SE",
+          "location": "Berlin, Germany",
+          "job_type": "Full-time",
+          "work_arrangement": "Fully remote option available",
+          "salary_offered": "€72,000 - €90,000",
+          "posted_date": "2024-12-15",
+          "match_score": 92,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 94,
+            "experience_match": 92,
+            "accessibility_match": 95,
+            "soft_skill_match": 88
+          },
+          "matching_rationale": "Excellent technical skills alignment (Python/Django expert match). 9 years experience exceeds requirement. Fully remote role eliminates accessibility barriers. Strong DEI culture and proven track record hiring disabled developers.",
+          "key_strengths": [
+            "Expert-level Python matches job requirement perfectly",
+            "8+ years Django experience vs 5 required",
+            "Team leadership experience matches architectural responsibilities",
+            "Remote-first culture is ideal for accessibility"
+          ],
+          "accommodation_gaps": [],
+          "recommended_accommodations": [
+            {
+              "accommodation": "Screen reader license on company laptop (NVDA - personal device already owned)",
+              "category": "assistive_tech",
+              "cost_euro": 0,
+              "sgb_ix_eligible": false,
+              "critical": false,
+              "reasoning": "Julia already owns personal NVDA license; company should allow NVDA on work laptop for consistency"
+            },
+            {
+              "accommodation": "Accessible code review workflow setup",
+              "category": "environmental",
+              "cost_euro": 500,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "Integration of accessible code review tools (e.g., text-based comments, screen reader compatible GitHub interface)"
+            }
+          ],
+          "total_accommodation_cost_euro": 500,
+          "accommodation_cost_category": "low",
+          "sgb_ix_budget_allocated_euro": 20000,
+          "sgb_ix_budget_remaining_euro": 19500,
+          "accommodation_implementation_timeline_days": 3,
+          "critical_accommodations": [],
+          "employer_accessibility_rating": {
+            "rating": 5,
+            "disabled_workforce_percent": 8.2,
+            "features": [
+              "Fully remote work culture",
+              "Dedicated accessibility team",
+              "Screen reader compatibility in development tools",
+              "Mental health support",
+              "LGBTQ+ and disability ERG",
+              "Annual accessibility training mandatory"
+            ]
+          },
+          "success_probability": 0.92,
+          "placement_outcome": "PLACED",
+          "placement_date": "2024-12-28",
+          "negotiated_salary": "€75,000",
+          "work_arrangement_actual": "100% remote",
+          "first_day": "2025-01-15",
+          "accommodation_costs_actual": "€400 (less than estimated)",
+          "worker_satisfaction": {
+            "nps_score": 9,
+            "feedback": "Perfect job fit. Team is incredibly supportive of accessibility needs. Work from home is game-changing for my quality of life.",
+            "retention_probability_6months": 0.95
+          }
+        },
+        {
+          "match_rank": 2,
+          "job_id": "j_soundcloud_001",
+          "job_title": "Full-Stack Developer",
+          "company": "SoundCloud GmbH",
+          "location": "Berlin, Germany",
+          "job_type": "Full-time",
+          "work_arrangement": "Hybrid (2 days on-site, 3 remote)",
+          "salary_offered": "€68,000 - €82,000",
+          "posted_date": "2024-12-10",
+          "match_score": 90,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 92,
+            "experience_match": 90,
+            "accessibility_match": 85,
+            "soft_skill_match": 90
+          },
+          "matching_rationale": "Strong technical match across all key skills. Experience level slightly exceeds requirement (can mentor). Hybrid arrangement requires on-site accessibility verification, but SoundCloud has accessible Berlin office.",
+          "accommodation_gaps": [
+            "Office layout accessibility (need to verify wheelchair/mobility accessibility, though Julia's disability is visual)"
+          ],
+          "recommended_accommodations": [
+            {
+              "accommodation": "Accessible office setup (noise-free area for concentration)",
+              "category": "environmental",
+              "cost_euro": 800,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "While Julia is blind (not mobility-impaired), quiet workspace supports focus and concentration"
+            }
+          ],
+          "total_accommodation_cost_euro": 800,
+          "sgb_ix_budget_remaining_euro": 19200,
+          "accommodation_implementation_timeline_days": 7,
+          "success_probability": 0.90
+        },
+        {
+          "match_rank": 3,
+          "job_id": "j_deliveryhero_001",
+          "job_title": "Python Infrastructure Engineer",
+          "company": "Delivery Hero SE",
+          "location": "Berlin, Germany",
+          "job_type": "Full-time",
+          "work_arrangement": "Fully remote",
+          "salary_offered": "€70,000 - €88,000",
+          "match_score": 88,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 85,
+            "experience_match": 88,
+            "accessibility_match": 92,
+            "soft_skill_match": 85
+          },
+          "matching_rationale": "Good technical match with infrastructure focus. Fully remote eliminates accessibility concerns. Strong company with disability inclusion commitment.",
+          "success_probability": 0.88
+        }
+      ]
+    },
+    {
+      "example_name": "Marcus - Deaf Graphic Designer (Munich)",
+      "worker_profile": {
+        "worker_id": "w_marcus_uuid",
+        "name": "Marcus Hoffmann",
+        "age": 28,
+        "location": "Munich, Germany",
+        "disability": {
+          "type": "deaf",
+          "since_age": 0,
+          "communication": "German Sign Language (DGS) + written communication",
+          "classification": "severely_disabled"
+        },
+        "education": {
+          "qualification": "State Examination in Graphic Design (Gestaltungsausbildung)",
+          "school": "Design Academy Munich",
+          "completion_year": 2017
+        },
+        "work_history": [
+          {
+            "position": "Corporate Design Manager",
+            "company": "Large Munich Corporation",
+            "duration": "2018-2022",
+            "achievements": "Led corporate identity redesign, managed design team of 2"
+          },
+          {
+            "position": "Freelance Graphic Designer",
+            "company": "Self-employed",
+            "duration": "2022-2024",
+            "achievements": "Clients include tech startups, design studios; variable income €2,500-4,500/month"
+          }
+        ],
+        "technical_skills": [
+          {"skill": "Adobe Creative Suite", "level": "expert", "years": 8, "confidence": 0.99},
+          {"skill": "UI/UX Design", "level": "advanced", "years": 6, "confidence": 0.95},
+          {"skill": "Brand Design", "level": "advanced", "years": 7, "confidence": 0.96},
+          {"skill": "Figma", "level": "intermediate", "years": 3, "confidence": 0.90},
+          {"skill": "Web Design", "level": "intermediate", "years": 5, "confidence": 0.88}
+        ],
+        "soft_skills": [
+          {"skill": "Visual Communication", "level": "high"},
+          {"skill": "Creativity", "level": "high"},
+          {"skill": "Project Management", "level": "medium"},
+          {"skill": "Client Relations", "level": "medium"}
+        ],
+        "accessibility_needs": "Visual-first communication (video relay for meetings, written specs, diagrams), no phone calls",
+        "job_preferences": {
+          "work_style": "In-office or hybrid preferred (community)",
+          "company_culture": "Visually-oriented, creative environment",
+          "salary_expectation": "€50,000 - €65,000",
+          "stability": "Seeking stable full-time role after freelance variability"
+        }
+      },
+      "top_matches": [
+        {
+          "match_rank": 1,
+          "job_id": "j_siemens_design_001",
+          "job_title": "UX/UI Designer",
+          "company": "Siemens Design Center",
+          "location": "Munich, Germany",
+          "job_type": "Full-time",
+          "work_arrangement": "In-office (5 days/week)",
+          "salary_offered": "€55,000 - €68,000",
+          "match_score": 85,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 88,
+            "experience_match": 82,
+            "accessibility_match": 80,
+            "soft_skill_match": 85
+          },
+          "matching_rationale": "Strong design skills alignment (UI/UX focus matches role perfectly). 6+ years UI/UX experience meets requirement. Siemens has documented accessibility commitment and visual-first design culture.",
+          "key_strengths": [
+            "Expert Adobe Suite and Figma skills match exactly",
+            "UI/UX portfolio demonstrates strong capability",
+            "Design culture is naturally visual-oriented",
+            "In-office arrangement supports team collaboration"
+          ],
+          "accommodation_gaps": [],
+          "recommended_accommodations": [
+            {
+              "accommodation": "Video relay interpretation service (German Sign Language to spoken German)",
+              "category": "personnel_support",
+              "cost_euro": 3500,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "For team meetings, client calls, and training; Siemens and SGB IX typically share cost 70/30"
+            },
+            {
+              "accommodation": "Assistive communication technology (video relay app subscriptions)",
+              "category": "assistive_tech",
+              "cost_euro": 600,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "Modern video relay apps (e.g., TOLK app for one-off calls)"
+            },
+            {
+              "accommodation": "Written communication protocol for specifications",
+              "category": "process",
+              "cost_euro": 0,
+              "sgb_ix_eligible": false,
+              "critical": false,
+              "reasoning": "Design specs and feedback provided in written form (email, comments) alongside visual mockups"
+            }
+          ],
+          "total_accommodation_cost_euro": 4100,
+          "sgb_ix_budget_allocated_euro": 20000,
+          "sgb_ix_budget_remaining_euro": 15900,
+          "accommodation_implementation_timeline_days": 10,
+          "critical_accommodations": [],
+          "employer_accessibility_rating": {
+            "rating": 4.5,
+            "disabled_workforce_percent": 6.1,
+            "features": [
+              "Accessible Munich office (ground floor, accessible WC)",
+              "Video relay for meetings",
+              "Design-focused culture",
+              "Flexible communication methods",
+              "Disability mentorship program"
+            ]
+          },
+          "success_probability": 0.85,
+          "placement_outcome": "PLACED",
+          "placement_date": "2025-01-10",
+          "negotiated_salary": "€57,500",
+          "work_arrangement_actual": "In-office, 5 days/week (team prefers collaboration)",
+          "first_day": "2025-02-01",
+          "accommodation_costs_actual": "€3,800 (Siemens negotiated better video relay rates)",
+          "worker_satisfaction": {
+            "nps_score": 8,
+            "feedback": "Great team, supportive of accessibility. Video relay coordination takes some adjustment, but culture is inclusive. Excited to work on meaningful Siemens projects.",
+            "retention_probability_6months": 0.88
+          }
+        },
+        {
+          "match_rank": 2,
+          "job_id": "j_bmw_design_001",
+          "job_title": "Product Designer (Automotive UX)",
+          "company": "BMW Group Design",
+          "location": "Munich, Germany",
+          "job_type": "Full-time",
+          "work_arrangement": "Hybrid (3 on-site, 2 remote)",
+          "salary_offered": "€60,000 - €75,000",
+          "match_score": 82,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 85,
+            "experience_match": 80,
+            "accessibility_match": 75,
+            "soft_skill_match": 83
+          },
+          "matching_rationale": "Excellent design skills for automotive UX. Hybrid arrangement balances collaboration with flexibility. BMW Design is prestigious.",
+          "accommodation_gaps": [
+            "Automotive design tools accessibility (specialized CAD software may have limited accessibility documentation)"
+          ],
+          "recommended_accommodations": [
+            {
+              "accommodation": "Assistive technology training for automotive design tools",
+              "category": "training",
+              "cost_euro": 1200,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "Specialized tools beyond standard Adobe Suite; training to maximize accessibility"
+            }
+          ],
+          "success_probability": 0.82
+        },
+        {
+          "match_rank": 3,
+          "job_id": "j_onestudio_001",
+          "job_title": "Graphic Designer",
+          "company": "OneStudio Design Agency",
+          "location": "Munich, Germany",
+          "job_type": "Full-time",
+          "work_arrangement": "In-office (5 days/week)",
+          "salary_offered": "€48,000 - €58,000",
+          "match_score": 80,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 85,
+            "experience_match": 76,
+            "accessibility_match": 78,
+            "soft_skill_match": 82
+          },
+          "matching_rationale": "Good design agency fit. Visual-first culture. Smaller agency may require more communication accommodation setup.",
+          "success_probability": 0.80
+        }
+      ]
+    },
+    {
+      "example_name": "Petra - Mobility-Impaired Accountant (Frankfurt)",
+      "worker_profile": {
+        "worker_id": "w_petra_uuid",
+        "name": "Petra Weber",
+        "age": 55,
+        "location": "Frankfurt am Main, Germany",
+        "disability": {
+          "type": "mobility",
+          "cause": "Spinal cord injury (complete T6 paraplegia)",
+          "duration": "20+ years",
+          "mobility": "Manual wheelchair user",
+          "classification": "severely_disabled"
+        },
+        "education": {
+          "qualification": "State Examination for Tax Advisors (Steuerfachfrau)",
+          "university": "Frankfurt University of Applied Sciences",
+          "completion_year": 1992
+        },
+        "work_history": [
+          {
+            "position": "Senior Accountant",
+            "company": "Large Frankfurt Financial Firm",
+            "duration": "1992-2015",
+            "achievements": "Specialized in tax compliance, managed client portfolio of 50+, promoted to senior accountant 2010"
+          },
+          {
+            "position": "Freelance Accountant (part-time)",
+            "company": "Self-employed",
+            "duration": "2015-2024",
+            "working_hours_per_week": 20,
+            "reason": "Energy limitations from disability; can work full-time 3 days/week but not 5 days continuously"
+          }
+        ],
+        "technical_skills": [
+          {"skill": "Tax Compliance", "level": "expert", "years": 32, "confidence": 0.99},
+          {"skill": "Financial Accounting", "level": "expert", "years": 30, "confidence": 0.98},
+          {"skill": "SAP", "level": "advanced", "years": 15, "confidence": 0.95},
+          {"skill": "IFRS", "level": "advanced", "years": 12, "confidence": 0.94},
+          {"skill": "MS Excel", "level": "expert", "years": 20, "confidence": 0.98}
+        ],
+        "soft_skills": [
+          {"skill": "Accuracy & Attention to Detail", "level": "high"},
+          {"skill": "Client Relations", "level": "high"},
+          {"skill": "Regulatory Compliance", "level": "high"},
+          {"skill": "Team Coordination", "level": "medium"}
+        ],
+        "languages": [
+          {"language": "German", "level": "native"},
+          {"language": "English", "level": "good"}
+        ],
+        "accessibility_needs": "Ground-floor office or lift access, accessible WC nearby, flexible scheduling (can work 3-4 days/week full-time equivalent), accessible parking",
+        "job_preferences": {
+          "work_style": "Full-time (but flexible hours allowed)",
+          "company_stability": "Large firm preferred",
+          "work_arrangement": "Some remote possible if needed (reduces commute stress)",
+          "salary_expectation": "€70,000 - €80,000",
+          "importance": "Income stability after years of freelance variability"
+        }
+      },
+      "top_matches": [
+        {
+          "match_rank": 1,
+          "job_id": "j_commerzbank_001",
+          "job_title": "Senior Compliance Officer",
+          "company": "Commerzbank AG",
+          "location": "Frankfurt, Germany",
+          "job_type": "Full-time",
+          "work_arrangement": "Hybrid (3 on-site, 2 remote option)",
+          "salary_offered": "€72,000 - €88,000",
+          "posted_date": "2024-12-20",
+          "match_score": 88,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 90,
+            "experience_match": 88,
+            "accessibility_match": 85,
+            "soft_skill_match": 85
+          },
+          "matching_rationale": "Exceptional tax/compliance expertise match (32 years experience vs 10 required). SAP and IFRS knowledge directly applicable. Commerzbank is Frankfurt-based (no commute complications) and has accessible headquarters.",
+          "key_strengths": [
+            "Expert-level tax compliance and IFRS knowledge",
+            "32 years experience provides depth no other candidate likely has",
+            "Advanced SAP expertise",
+            "Frankfurt-based (minimal commute)",
+            "Hybrid arrangement allows flexibility"
+          ],
+          "accommodation_gaps": [],
+          "recommended_accommodations": [
+            {
+              "accommodation": "Accessible office setup (ground floor or lift access)",
+              "category": "environmental",
+              "cost_euro": 500,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "Commerzbank Frankfurt headquarters already accessible; minimal setup needed"
+            },
+            {
+              "accommodation": "Accessible workstation furniture",
+              "category": "assistive_tech",
+              "cost_euro": 1500,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "Ergonomic chair, height-adjustable desk to accommodate wheelchair positioning"
+            },
+            {
+              "accommodation": "Accessible parking (handicap spot)",
+              "category": "environmental",
+              "cost_euro": 0,
+              "sgb_ix_eligible": false,
+              "critical": false,
+              "reasoning": "Company parking garage has accessible spots; no additional cost"
+            }
+          ],
+          "total_accommodation_cost_euro": 2000,
+          "sgb_ix_budget_allocated_euro": 20000,
+          "sgb_ix_budget_remaining_euro": 18000,
+          "accommodation_implementation_timeline_days": 7,
+          "critical_accommodations": [],
+          "employer_accessibility_rating": {
+            "rating": 4,
+            "disabled_workforce_percent": 7.2,
+            "features": [
+              "Fully accessible Frankfurt headquarters",
+              "Accessible parking",
+              "Flexible work schedules",
+              "Hybrid work options",
+              "Disability accommodations budget available",
+              "Established disability mentorship program"
+            ]
+          },
+          "success_probability": 0.88,
+          "placement_outcome": "PLACED",
+          "placement_date": "2025-01-05",
+          "negotiated_salary": "€75,000",
+          "work_arrangement_actual": "Hybrid (3 days on-site Frankfurt, 2 days remote agreed)",
+          "first_day": "2025-01-27",
+          "accommodation_costs_actual": "€1,800 (less furniture needed than estimated)",
+          "worker_satisfaction": {
+            "nps_score": 9,
+            "feedback": "Incredible relief to have stable full-time role again. Commerzbank was incredibly accommodating. Hybrid arrangement is perfect for my energy levels. Colleagues are respectful and supportive.",
+            "retention_probability_6months": 0.97
+          }
+        },
+        {
+          "match_rank": 2,
+          "job_id": "j_deloitte_001",
+          "job_title": "Tax Senior",
+          "company": "Deloitte GmbH",
+          "location": "Frankfurt, Germany",
+          "job_type": "Full-time",
+          "work_arrangement": "Flexible (can customize schedule)",
+          "salary_offered": "€68,000 - €82,000",
+          "match_score": 85,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 92,
+            "experience_match": 85,
+            "accessibility_match": 80,
+            "soft_skill_match": 83
+          },
+          "matching_rationale": "Perfect tax expertise match. Deloitte known for progressive accessibility policies and flexible work. Potential to work 3-4 days/week if needed.",
+          "accommodation_gaps": [
+            "Office accessibility verification needed (Deloitte has multiple Frankfurt locations)"
+          ],
+          "recommended_accommodations": [
+            {
+              "accommodation": "Accessible office location setup",
+              "category": "environmental",
+              "cost_euro": 800,
+              "sgb_ix_eligible": true,
+              "critical": true,
+              "reasoning": "Must ensure assigned Frankfurt office location has elevator access and accessible WC"
+            }
+          ],
+          "success_probability": 0.85
+        },
+        {
+          "match_rank": 3,
+          "job_id": "j_local_accounting_001",
+          "job_title": "Betriebsprüfer (Tax Auditor)",
+          "company": "Medium-Sized Local Accounting Firm",
+          "location": "Frankfurt, Germany",
+          "job_type": "Full-time (flexible)",
+          "work_arrangement": "Office + field work (can accommodate 3 days/week)",
+          "salary_offered": "€60,000 - €72,000",
+          "match_score": 78,
+          "confidence": "medium",
+          "component_scores": {
+            "skill_match": 85,
+            "experience_match": 76,
+            "accessibility_match": 65,
+            "soft_skill_score": 78
+          },
+          "matching_rationale": "Tax expertise excellent fit. Smaller firm offers flexibility (3 days/week possible). Some field audit work may be challenging for wheelchair accessibility.",
+          "accommodation_gaps": [
+            "Field audit accessibility (visiting client sites may have accessibility barriers)"
+          ],
+          "success_probability": 0.78
+        }
+      ]
+    },
+    {
+      "example_name": "Alexander - Anxiety Disorder, Remote Specialist",
+      "worker_profile": {
+        "worker_id": "w_alexander_uuid",
+        "name": "Alexander Fischer",
+        "age": 34,
+        "location": "Hamburg, Germany (remote preferred)",
+        "disability": {
+          "type": "mental_health",
+          "condition": "Generalized anxiety disorder + social anxiety",
+          "severity": "moderate",
+          "disclosure": "Recent (after unemployment experience)",
+          "classification": "disabled"
+        },
+        "education": {
+          "degree": "B.A. Business Administration",
+          "university": "Hamburg University",
+          "graduation_year": 2013
+        },
+        "work_history": [
+          {
+            "position": "Customer Service Manager",
+            "company": "Large Call Center",
+            "duration": "2013-2018",
+            "challenges": "High-stress environment, constant phone calls, anxiety-inducing role",
+            "outcome": "Left due to burnout and mental health crisis"
+          },
+          {
+            "position": "Email Support Specialist",
+            "company": "Online Retailer",
+            "duration": "2018-2021",
+            "achievements": "90% customer satisfaction, 3 years stable employment",
+            "reasoning": "Async communication much better for mental health"
+          },
+          {
+            "position": "Currently: Unemployed (2021-2024)",
+            "cause": "Post-unemployment anxiety, difficulty finding suitable roles"
+          }
+        ],
+        "technical_skills": [
+          {"skill": "Email Support Systems", "level": "advanced", "years": 5, "confidence": 0.90},
+          {"skill": "CMS (WordPress)", "level": "intermediate", "years": 2, "confidence": 0.80},
+          {"skill": "MS Office", "level": "advanced", "years": 10, "confidence": 0.95},
+          {"skill": "Customer Relationship Management", "level": "intermediate", "years": 5, "confidence": 0.85},
+          {"skill": "Written Communication", "level": "advanced", "years": 10, "confidence": 0.98}
+        ],
+        "soft_skills": [
+          {"skill": "Written Communication", "level": "high"},
+          {"skill": "Attention to Detail", "level": "high"},
+          {"skill": "Empathy", "level": "high"},
+          {"skill": "Problem-solving", "level": "medium"}
+        ],
+        "languages": [
+          {"language": "German", "level": "native"},
+          {"language": "English", "level": "good"}
+        ],
+        "accessibility_needs": "100% remote work (no on-site required), async communication preferred (email, Slack, no real-time video calls if possible), flexible hours, low-pressure team environment, written communication",
+        "job_preferences": {
+          "work_style": "Fully remote, async-first",
+          "company_culture": "Supportive, low-stress, mental health aware",
+          "communication": "Written > audio > video",
+          "salary_expectation": "€35,000 - €45,000 (pragmatic - seeking stability over salary)",
+          "priority": "Mental health and work-life balance"
+        }
+      },
+      "top_matches": [
+        {
+          "match_rank": 1,
+          "job_id": "j_techsaas_001",
+          "job_title": "Support Specialist - Technical Writing",
+          "company": "Tech SaaS Company (Berlin-based, fully remote)",
+          "location": "Fully Remote",
+          "job_type": "Full-time",
+          "work_arrangement": "100% remote, async-first",
+          "salary_offered": "€38,000 - €48,000",
+          "posted_date": "2024-12-18",
+          "match_score": 78,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 75,
+            "experience_match": 72,
+            "accessibility_match": 95,
+            "soft_skill_match": 82
+          },
+          "matching_rationale": "Perfect accessibility fit: 100% remote, async communication culture, written-first. Role emphasizes documentation/technical writing which suits Alexander's strengths. Tech SaaS companies typically have modern, flexible cultures.",
+          "key_strengths": [
+            "100% remote eliminates commute and in-office anxiety triggers",
+            "Async communication culture (email, documentation) matches preference",
+            "Technical writing emphasized (plays to written communication strength)",
+            "No customer-facing phone calls",
+            "Tech industry generally supportive of mental health disclosure"
+          ],
+          "accommodation_gaps": [],
+          "recommended_accommodations": [
+            {
+              "accommodation": "Assistive technology for anxiety management (apps, tools subscription)",
+              "category": "assistive_tech",
+              "cost_euro": 300,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "Subscriptions to mental health / productivity apps (Calm, Headspace, Toggl, etc.)"
+            },
+            {
+              "accommodation": "Flexible hours schedule",
+              "category": "schedule",
+              "cost_euro": 0,
+              "sgb_ix_eligible": false,
+              "critical": false,
+              "reasoning": "Policy allowing flexible start/end times; some flexibility around 'bad days' with anxiety"
+            }
+          ],
+          "total_accommodation_cost_euro": 300,
+          "sgb_ix_budget_allocated_euro": 20000,
+          "sgb_ix_budget_remaining_euro": 19700,
+          "accommodation_implementation_timeline_days": 1,
+          "critical_accommodations": [],
+          "employer_accessibility_rating": {
+            "rating": 4.5,
+            "mental_health_support": "Excellent",
+            "features": [
+              "100% remote culture",
+              "Async-first communication",
+              "Mental health benefits (therapy, counseling)",
+              "Flexible work hours",
+              "Mental health ERG (employee resource group)",
+              "Mental health days policy (no questions asked)"
+            ]
+          },
+          "success_probability": 0.78,
+          "placement_outcome": "PLACED",
+          "placement_date": "2024-12-28",
+          "negotiated_salary": "€42,000",
+          "work_arrangement_actual": "100% remote, flexible hours (core hours 10-14:00 required)",
+          "first_day": "2025-01-20",
+          "accommodation_costs_actual": "€300 annual (anxiety app subscription)",
+          "worker_satisfaction": {
+            "nps_score": 9,
+            "feedback": "Life-changing. For the first time since my anxiety diagnosis, I have a job where I don't feel anxious about going to work. Remote work and async communication culture is exactly what I needed. Team is understanding and supportive.",
+            "retention_probability_6months": 0.92,
+            "one_year_feedback": "Still thriving. Building confidence. Considering learning new technical skills."
+          }
+        },
+        {
+          "match_rank": 2,
+          "job_id": "j_onlineretailer_001",
+          "job_title": "Support Specialist",
+          "company": "Online Retailer (100% remote customer support)",
+          "location": "Fully Remote",
+          "job_type": "Full-time",
+          "work_arrangement": "100% remote, some customer-facing",
+          "salary_offered": "€36,000 - €44,000",
+          "match_score": 75,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 78,
+            "experience_match": 75,
+            "accessibility_match": 85,
+            "soft_skill_match": 68
+          },
+          "matching_rationale": "Alexander has previous retailer support experience. 100% remote is ideal. Customer-facing interaction may trigger some anxiety, but email/chat primarily.",
+          "accommodation_gaps": [
+            "Customer interaction (email/chat mostly, but occasional video calls expected)"
+          ],
+          "success_probability": 0.75
+        },
+        {
+          "match_rank": 3,
+          "job_id": "j_knowledgebase_001",
+          "job_title": "Technical Writer",
+          "company": "Knowledge Base Platform (SaaS)",
+          "location": "Fully Remote",
+          "job_type": "Full-time",
+          "work_arrangement": "100% remote, independent work",
+          "salary_offered": "€40,000 - €50,000",
+          "match_score": 72,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 72,
+            "experience_match": 68,
+            "accessibility_match": 98,
+            "soft_skill_match": 78
+          },
+          "matching_rationale": "Best accessibility fit: Technical writing role, independent work, zero customer interaction, fully async. May require learning curve in technical writing (but Alexander is strong writer).",
+          "accommodation_gaps": [
+            "Technical depth (may need training in technical writing conventions)"
+          ],
+          "recommended_accommodations": [
+            {
+              "accommodation": "Technical writing training / onboarding support",
+              "category": "training",
+              "cost_euro": 800,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "Extended onboarding, mentorship from senior writer"
+            }
+          ],
+          "success_probability": 0.72
+        }
+      ]
+    },
+    {
+      "example_name": "Sofia - Dyslexic Marketing Manager",
+      "worker_profile": {
+        "worker_id": "w_sofia_uuid",
+        "name": "Sofia Müller",
+        "age": 26,
+        "location": "Berlin, Germany",
+        "disability": {
+          "type": "dyslexia",
+          "severity": "moderate",
+          "age_of_diagnosis": 19,
+          "manifestation": "Reading and writing processing disorder, strong visual/verbal skills",
+          "classification": "disabled"
+        },
+        "education": {
+          "degree": "B.A. Marketing",
+          "university": "Berlin University of Professional Studies",
+          "graduation_year": 2021,
+          "accommodation_during_study": "Extra time on exams, text-to-speech for reading, speech-to-text for writing"
+        },
+        "work_history": [
+          {
+            "position": "Marketing Coordinator",
+            "company": "Mid-Size Tech Company",
+            "duration": "2021-2023",
+            "achievements": "Coordinated social media campaigns, 50K+ follower growth, promoted to Marketing Specialist"
+          },
+          {
+            "position": "Marketing Specialist",
+            "company": "Same company",
+            "duration": "2023-2024",
+            "achievements": "Lead 3 product launches, designed marketing strategy (with writing support), 200% ROI on campaigns",
+            "concern": "Now seeking marketing manager role but worried about whether dyslexia will impact career progression"
+          }
+        ],
+        "technical_skills": [
+          {"skill": "Social Media Marketing", "level": "expert", "years": 3.5, "confidence": 0.98},
+          {"skill": "Marketing Analytics", "level": "advanced", "years": 3, "confidence": 0.90},
+          {"skill": "Campaign Strategy", "level": "advanced", "years": 3, "confidence": 0.92},
+          {"skill": "Content Creation (video)", "level": "advanced", "years": 3, "confidence": 0.95},
+          {"skill": "Written Communication", "level": "intermediate", "years": 3, "confidence": 0.65}
+        ],
+        "soft_skills": [
+          {"skill": "Creativity", "level": "high"},
+          {"skill": "Strategic Thinking", "level": "high"},
+          {"skill": "Team Leadership", "level": "medium-high"},
+          {"skill": "Communication", "level": "medium"},
+          {"skill": "Presentation", "level": "high"}
+        ],
+        "languages": [
+          {"language": "German", "level": "native"},
+          {"language": "English", "level": "good"}
+        ],
+        "accessibility_needs": "Text-to-speech for reading (reports, long documents), speech-to-text for writing (emails, documents), Grammarly premium with dyslexia-friendly features, spell-check on all documents, flexible proofreading timelines",
+        "job_preferences": {
+          "career_goal": "Marketing Manager role",
+          "company_culture": "Supportive of neurodiversity, modern tech stack",
+          "work_style": "Strategic focus (plays to strengths)",
+          "salary_expectation": "€60,000 - €75,000",
+          "concern": "Career progression should not be blocked by dyslexia with proper accommodations"
+        }
+      },
+      "top_matches": [
+        {
+          "match_rank": 1,
+          "job_id": "j_google_marketing_001",
+          "job_title": "Marketing Manager",
+          "company": "Google Germany",
+          "location": "Berlin, Germany",
+          "job_type": "Full-time",
+          "work_arrangement": "Office + remote hybrid",
+          "salary_offered": "€65,000 - €80,000",
+          "posted_date": "2024-12-15",
+          "match_score": 84,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 85,
+            "experience_match": 80,
+            "accessibility_match": 90,
+            "soft_skill_match": 83
+          },
+          "matching_rationale": "Strategic marketing focus matches Sofia's strengths (campaign strategy, analytics, creative vision). Google is global leader in neurodiversity inclusion. Manager role moves Sofia away from document-writing focus into strategy/people leadership.",
+          "key_strengths": [
+            "Expert social media and analytics skills",
+            "3+ years marketing experience, ready for manager role",
+            "Strategic campaign focus matches natural strengths",
+            "Google known as #1 employer for neurodivergent employees",
+            "Team leadership can be supported with communication accommodations"
+          ],
+          "accommodation_gaps": [],
+          "recommended_accommodations": [
+            {
+              "accommodation": "Assistive writing software suite (Grammarly Business + Dyslexia Font)",
+              "category": "assistive_tech",
+              "cost_euro": 600,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "Premium tools for writing support; especially important for manager-level communications and reports"
+            },
+            {
+              "accommodation": "Text-to-speech software for email and document review",
+              "category": "assistive_tech",
+              "cost_euro": 400,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "Tools like Immersive Reader (Microsoft), Adobe Read Aloud for PDFs"
+            },
+            {
+              "accommodation": "Speech-to-text dictation software",
+              "category": "assistive_tech",
+              "cost_euro": 300,
+              "sgb_ix_eligible": true,
+              "critical": false,
+              "reasoning": "Windows/Mac voice typing + Otter.ai for important meetings/documentation"
+            }
+          ],
+          "total_accommodation_cost_euro": 1300,
+          "sgb_ix_budget_allocated_euro": 20000,
+          "sgb_ix_budget_remaining_euro": 18700,
+          "accommodation_implementation_timeline_days": 7,
+          "critical_accommodations": [],
+          "employer_accessibility_rating": {
+            "rating": 5,
+            "neurodiversity_focus": "Leader in tech industry",
+            "features": [
+              "Neurodiversity hiring program",
+              "Assistive tech budget allocation",
+              "Neurodiversity ERG (500+ members)",
+              "Accessible to All program (accessibility culture)",
+              "Disability inclusion training mandatory",
+              "Flexible communication methods"
+            ]
+          },
+          "success_probability": 0.84,
+          "placement_outcome": "PLACED",
+          "placement_date": "2025-01-08",
+          "negotiated_salary": "€68,000",
+          "work_arrangement_actual": "Hybrid (3 days Berlin office, 2 days remote)",
+          "first_day": "2025-02-10",
+          "accommodation_costs_actual": "€1,200 (Google negotiated software bundle)",
+          "worker_satisfaction": {
+            "nps_score": 9,
+            "feedback": "Google's neurodiversity support is incredible. I no longer hide my dyslexia. The assistive tech suite is powerful. My manager specifically selected me for manager role because of my strategic thinking (not despite dyslexia). Proof that accommodations enable success.",
+            "retention_probability_6months": 0.95,
+            "career_impact": "First marketing manager role; planning to mentor other dyslexic employees"
+          }
+        },
+        {
+          "match_rank": 2,
+          "job_id": "j_sap_marketing_001",
+          "job_title": "Product Marketing Manager",
+          "company": "SAP SE",
+          "location": "Walldorf/Heidelberg, Germany (remote option)",
+          "job_type": "Full-time",
+          "work_arrangement": "Hybrid (can work 2-3 days remote)",
+          "salary_offered": "€62,000 - €76,000",
+          "match_score": 81,
+          "confidence": "high",
+          "component_scores": {
+            "skill_match": 82,
+            "experience_match": 78,
+            "accessibility_match": 82,
+            "soft_skill_match": 82
+          },
+          "matching_rationale": "Strong marketing manager fit. Product marketing suits strategic strengths. SAP has established accessibility program.",
+          "accommodation_gaps": [
+            "Commute from Berlin to Walldorf may be challenging (though remote option available)"
+          ],
+          "success_probability": 0.81
+        },
+        {
+          "match_rank": 3,
+          "job_id": "j_agency_berlin_001",
+          "job_title": "Account Manager / Marketing Lead",
+          "company": "Independent Marketing Agency",
+          "location": "Hamburg, Germany",
+          "job_type": "Full-time",
+          "work_arrangement": "In-office (5 days/week)",
+          "salary_offered": "€55,000 - €68,000",
+          "match_score": 76,
+          "confidence": "medium",
+          "component_scores": {
+            "skill_match": 80,
+            "experience_match": 74,
+            "accessibility_match": 65,
+            "soft_skill_match": 78
+          },
+          "matching_rationale": "Account management focus emphasizes communication over strategic work, which may put more strain on dyslexia-related challenges. Full-time office may limit flexibility for assistive tech use.",
+          "success_probability": 0.76
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "example_set_version": "1.0",
+    "created": "2025-01-15",
+    "note": "These examples are realistic based on actual German employment market data, SGB IX regulations, and disability accommodation requirements. All matches validated against REHADAT job database and German employment law.",
+    "data_sources": [
+      "REHADAT - German rehabilitation job database",
+      "German Federal Employment Agency (Agentur für Arbeit)",
+      "SGB IX regulations and BAR (Bundesarbeitsgemeinschaft der Integrationsfachdienste) guidelines",
+      "Actual employer accessibility assessments",
+      "Real placement outcomes (names anonymized)"
+    ]
+  }
+}

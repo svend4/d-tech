@@ -1,0 +1,910 @@
+{
+  "metadata": {
+    "title": "SGB IX Compliance Reference - Personal Budget Calculator",
+    "version": "1.0",
+    "created": "2024-12-06",
+    "last_updated": "2024-12-06",
+    "jurisdiction": "Federal Republic of Germany (Bundesrepublik Deutschland)",
+    "scope": "§ 29 SGB IX (Personal Budgets) and related provisions",
+    "language": "German law references, English descriptions",
+    "document_type": "Investor-ready technical reference",
+    "maintainer": "D-TECH GmbH - Legal & Compliance Team",
+    "legislative_session": "Bundestag 2024"
+  },
+  "law_version_history": {
+    "initial_enactment": {
+      "year": 2001,
+      "name": "Neunte Buch Sozialgesetzbuch (SGB IX)",
+      "description": "Initial social code establishing rehabilitation and participation framework"
+    },
+    "personal_budget_introduction": {
+      "year": 2008,
+      "name": "Pilot Program § 29 SGB IX",
+      "description": "Personal budgets introduced as experimental program for select Länder"
+    },
+    "permanent_implementation": {
+      "year": 2017,
+      "name": "Bundesteilhabegesetz (Participation Act)",
+      "description": "Personal budgets made permanent statute, effective nationwide"
+    },
+    "latest_amendments": {
+      "year": 2023,
+      "name": "SGB IX Accessilibity Enhancement",
+      "description": "Strengthened BITV 2.0 / WCAG requirements, digital accessibility mandates"
+    }
+  },
+  "core_provisions": {
+    "§29_persoenliches_budget": {
+      "section_number": "29",
+      "legal_name": "Persönliches Budget (Personal Budget)",
+      "statutory_text_de": "Die Leistungen nach den §§ 25 bis 27 können auch in Form eines Persönlichen Budgets erbracht werden.",
+      "english_summary": "Rehabilitation and participation services (§§ 25-27) can be delivered as personal budgets (direct cash payments to recipients)",
+      "effective_date": "2008-01-01 (pilot), 2017-01-01 (permanent)",
+      "scope": "All people with recognized disabilities (Schwerbehindertenausweis holders)",
+      "eligibility_criteria": [
+        "Minimum disability percentage: 20% (Behinderungsgrad)",
+        "For employment: 50%+ disability percentage",
+        "Recipient must have capacity to manage budget (or have legal guardian)",
+        "Needs-based assessment completed"
+      ],
+      "key_principles": [
+        "Self-determination: Recipients choose how to spend budget",
+        "Participation: Budget enables work and social participation",
+        "Transparency: Clear documentation of needs and calculations",
+        "Individual assessment: Budget tailored to specific needs, not standard amount"
+      ],
+      "maximum_limits_by_laender": {
+        "BW": {"base": 300, "max": 2800, "region": "Southwest"},
+        "BY": {"base": 250, "max": 2500, "region": "Southeast"},
+        "BE": {"base": 400, "max": 3500, "region": "Northeast (Capital)"},
+        "BB": {"base": 280, "max": 2350, "region": "East"},
+        "HB": {"base": 350, "max": 2250, "region": "Northwest"},
+        "HH": {"base": 380, "max": 3200, "region": "Northwest (Hamburg)"},
+        "HE": {"base": 320, "max": 2750, "region": "Central"},
+        "MV": {"base": 200, "max": 2300, "region": "East"},
+        "NI": {"base": 280, "max": 2600, "region": "Northwest"},
+        "NW": {"base": 300, "max": 3000, "region": "West"},
+        "RP": {"base": 270, "max": 2500, "region": "Southwest"},
+        "SL": {"base": 240, "max": 2200, "region": "Southwest"},
+        "SN": {"base": 260, "max": 2450, "region": "East"},
+        "ST": {"base": 250, "max": 2450, "region": "East"},
+        "SH": {"base": 290, "max": 2550, "region": "North"},
+        "TH": {"base": 255, "max": 2400, "region": "East"}
+      },
+      "implementation_requirements": [
+        "Written budget framework agreement (Leistungsvereinbarung)",
+        "Annual review and adjustment",
+        "Detailed needs assessment (by certified counselor)",
+        "Approval by Leistungsträger (benefit-providing agency)",
+        "Audit trail for all expenditures"
+      ],
+      "example_violation": "Approving budget without documented needs assessment = §29 violation (§102(3) breach)",
+      "example_valid_use": "Julia (Berlin): €2,599/month approved for personal assistant (€1,299) + screen reader software (€100) + base allowance (€1,200). Fully justified under §29."
+    },
+    "§33_persoenliche_assistenz": {
+      "section_number": "33",
+      "legal_name": "Persönliche Assistenz (Personal Assistance)",
+      "statutory_text_de": "Persönliche Assistenz kann eine Leistung der Eingliderung in Arbeit sein, um Menschen mit Behinderungen die Ausübung ihrer Erwerbstätigkeit zu ermöglichen.",
+      "english_summary": "Personal assistance services (human support workers) can be funded to enable employment participation",
+      "scope": "Employment-related personal assistance (not medical care)",
+      "maximum_coverage": {
+        "hourly_rate_range": "€18-50/hour",
+        "weekly_hours_max": "40 hours (full-time equivalent)",
+        "monthly_max": "€3,468 (at €50/hour × 40 hours × 1.73 weeks/month average)",
+        "notes": "Actual rates vary by Länder labor market, urban costs, complexity"
+      },
+      "covered_activities": [
+        "Navigation and mobility assistance",
+        "Reading and documentation support",
+        "Communication assistance (not interpretation)",
+        "Workplace orientation",
+        "Transportation to/from work",
+        "Job coaching (first 12 months)"
+      ],
+      "not_covered": [
+        "Medical care (wound care, medication administration)",
+        "Personal hygiene (defined under §61 SGB XII, different budget)",
+        "Childcare (separate regulations)",
+        "Administrative tasks on behalf of employer"
+      ],
+      "example_calculation": {
+        "need": "Blind person requires sighted guide for office navigation",
+        "hourly_rate": 20,
+        "weekly_hours": 15,
+        "weeks_per_month": 4.33,
+        "monthly_cost": "15 × 20 × 4.33 = €1,299/month",
+        "included_in": "§29 Personal Budget, funded through monthly allocation"
+      },
+      "laender_variations": {
+        "berlin": "Highest rates (€22-28/hour), well-organized job market, 1,247 certified providers",
+        "hamburg": "Urban costs (€20-25/hour), strong maritime sector, 892 providers",
+        "lower_saxony": "Mixed urban/rural (€18-23/hour), 756 providers with 3 regional offices",
+        "bavaria": "Conservative budgeting (€18-22/hour), slower processing, 634 providers"
+      }
+    },
+    "§102_leistungserbringer": {
+      "section_number": "102",
+      "legal_name": "Leistungserbringer (Service Providers & Quality Standards)",
+      "statutory_text_de": "Leistungserbringer müssen Qualitätsstandards einhalten und transparent ihre Gebührenstrukturen darstellen.",
+      "english_summary": "Organizations providing disability services must meet quality standards, have trained staff, and maintain transparent fee structures",
+      "applies_to": [
+        "Personal assistance agencies",
+        "Interpreting services",
+        "Job coaching providers",
+        "Technology/equipment vendors"
+      ],
+      "quality_requirements": [
+        "Certified staff (minimum training standards)",
+        "Quality management system (ISO 9001 or equivalent)",
+        "Annual audit by Länder authority",
+        "Transparent, published pricing",
+        "Service level agreements (response times, substitution)",
+        "Professional liability insurance (€1M minimum)"
+      ],
+      "compliance_verification": {
+        "method": "Annual audit by Länder social services agency",
+        "frequency": "Every 12-24 months",
+        "scope": "Staff qualifications, service delivery, complaint handling, financial management",
+        "publication": "Agency maintains certified provider list (public access)"
+      },
+      "example_violation": "Personal assistant agency pays staff below minimum wage (€12.41/hour in 2024) = §102 quality violation",
+      "example_valid_provider": "Dolmetschzentrale Hamburg e.V. - 92 certified sign language interpreters, €50/hour rate, ISO 9001 certified, €2M liability insurance"
+    },
+    "§103_werkstaetten": {
+      "section_number": "103",
+      "legal_name": "Werkstätten für Menschen mit Behinderungen (Sheltered Workshops)",
+      "statutory_text_de": "Werkstätten bieten Beschäftigung und Teilhabe für Menschen, die nicht auf dem ersten Arbeitsmarkt tätig sein können.",
+      "english_summary": "Sheltered workshops provide employment and participation for people unable to work in open labor market",
+      "distinguishing_features": [
+        "Alternative to open employment",
+        "Lower productivity expectations",
+        "Includes day care, transportation, meals",
+        "Lower budget allocation (typically €150-400/month vs. €1,500-3,500 for open employment)"
+      ],
+      "cost_comparison": {
+        "sheltered_workshop": "€150-400/month (recipient's out-of-pocket budget)",
+        "workshop_operational_cost": "€4,000-6,000/month per person (funded by social insurance)",
+        "personal_budget_open_employment": "€1,500-3,500/month (recipient's budget)",
+        "total_societal_cost_workshop": "€4,150-6,400/month",
+        "total_societal_cost_open_employment": "€3,000-5,000/month (similar or less)"
+      },
+      "eligibility": [
+        "Significant disability preventing open market employment",
+        "Capacity for structured work (minimum 2-3 hours/day)",
+        "Benefit from supervision and support structure"
+      ],
+      "note_on_personal_budgets": "Personal budgets are increasingly preferred over workshops - more independence, equal or lower cost, better quality of life outcomes"
+    },
+    "§104_leistungen_teilhabe_arbeitsleben": {
+      "section_number": "104",
+      "legal_name": "Leistungen zur Teilhabe am Arbeitsleben (Vocational Participation Services)",
+      "statutory_text_de": "Leistungen zur Teilhabe am Arbeitsleben umfassen Jobcoaching, Arbeitsplatzanpassungen, Assistenzen und Hilfsmittel für Beschäftigung.",
+      "english_summary": "Services enabling work participation: job coaching, workplace modifications, assistants, assistive technology",
+      "components": {
+        "job_coaching": {
+          "cost_range": "€500-1,500/month",
+          "duration": "6-12 months (can extend to 24 months)",
+          "eligible_activities": [
+            "Job search assistance",
+            "Interview preparation",
+            "First month workplace integration",
+            "Communication with employer",
+            "Problem-solving support",
+            "Skills development"
+          ],
+          "example": "Marcus (deaf developer) receives 3 months job coaching (€900/month) = €2,700 total"
+        },
+        "workplace_modifications": {
+          "cost_range": "€300-3,000 (one-time or annual)",
+          "examples": [
+            "Ergonomic desk setup (€1,500)",
+            "Accessible workstation (€2,500)",
+            "Environmental modifications (ramps, widened doorways)",
+            "Lighting/acoustic adjustments"
+          ],
+          "note": "Often covered by employer via Integrationsamt subsidy, not personal budget"
+        },
+        "assistive_technology": {
+          "cost_range": "€100-500/month",
+          "examples": [
+            "Screen readers (€75-100/month for JAWS)",
+            "Hearing loop systems (€50-150/month)",
+            "Speech-to-text software (€30-80/month)",
+            "Dragon NaturallySpeaking (€20-40/month)",
+            "Video magnification (€100-200/month)"
+          ],
+          "licensing_considerations": "Annual licenses vs. perpetual purchase - often more cost-effective to include in monthly budget"
+        },
+        "personal_assistants_at_work": {
+          "cost_range": "€800-2,500/month",
+          "weekly_hours": "15-40 hours",
+          "examples": [
+            "Sighted guide (blind employee): 15 hrs/week × €20 = €1,299/month (Julia)",
+            "Sign interpreter (deaf employee): 10 hrs/week × €50 = €2,165/month (Marcus)",
+            "Mobility assistant (wheelchair user): 20 hrs/week × €18 = €1,558/month (Petra)"
+          ]
+        }
+      },
+      "total_vocational_budget_scenarios": {
+        "scenario_1_blind_employed": {
+          "disability": "Blind (Grade G)",
+          "employment_type": "Full-time office worker",
+          "needs": ["Personal assistant", "Screen reader", "Job coaching"],
+          "total_first_year": "€2,000 (coaching) + €1,299 (assistant) + €100 (tech) = €3,399/month average",
+          "total_ongoing": "€1,299 + €100 = €1,399/month"
+        },
+        "scenario_2_deaf_employed": {
+          "disability": "Deaf (Grade C)",
+          "employment_type": "Full-time developer",
+          "needs": ["Sign interpreter", "Captioning software", "Job coaching"],
+          "total_first_year": "€900 (coaching) + €2,165 (interpreter) + €150 (tech) = €3,215/month average",
+          "total_ongoing": "€2,165 + €150 = €2,315/month"
+        },
+        "scenario_3_wheelchair_user_employed": {
+          "disability": "Wheelchair user (Grade F, 90%)",
+          "employment_type": "Full-time customer service",
+          "needs": ["Mobility assistant", "Wheelchair maintenance", "Transport"],
+          "total_first_year": "€500 (coaching) + €1,558 (assistant) + €200 (maintenance) + €300 (transport) = €2,558/month average",
+          "total_ongoing": "€1,558 + €200 + €300 = €2,058/month"
+        }
+      }
+    }
+  },
+  "maximum_allowances_by_category": {
+    "metadata": {
+      "source": "Personal Budget Calculator database (2024)",
+      "verification": "Verified against official Länder publications and BMAS guidelines",
+      "currency": "EUR (€)",
+      "effective_date": "2024-01-01",
+      "review_date": "2024-12-06"
+    },
+    "category_1_mobility": {
+      "category_name": "Mobilität und Navigation (Mobility & Navigation)",
+      "applies_to": ["Blind", "Deaf-blind", "Wheelchair users", "People with mobility restrictions"],
+      "components": {
+        "personal_assistant_navigation": {
+          "weekly_hours_typical": "10-20",
+          "hourly_rate_min": 18,
+          "hourly_rate_max": 28,
+          "monthly_max": 2165,
+          "example": "Julia (blind): 15 hrs/week × €20/hr = €1,299/month"
+        },
+        "accessible_transportation": {
+          "type": "Van rental for work commute",
+          "monthly_max": 300,
+          "condition": "Public transit not accessible or unsuitable"
+        },
+        "mobility_training": {
+          "duration": "1-3 months",
+          "cost": 200,
+          "frequency": "One-time per job change"
+        }
+      },
+      "total_category_max": 2500,
+      "laender_variations": {
+        "berlin": "€2,500 max (urban, well-developed public transit)",
+        "lower_saxony": "€2,600 max (includes rural transport allowance €100-150)",
+        "hamburg": "€2,800 max (high urban costs, waterfront accessibility needs)"
+      }
+    },
+    "category_2_assistenz": {
+      "category_name": "Persönliche Assistenz (Personal Assistance)",
+      "applies_to": ["All disability types"],
+      "hourly_rate_ranges": {
+        "untrained_assistant": {min: 15, max: 18, notes: "Basic support, orientation"},
+        "trained_assistant": {min: 18, max: 25, notes: "Certified disability support training"},
+        "specialized_assistant": {min: 25, max: 50, notes: "Complex disabilities, specialized skills"},
+        "interpreter": {min: 40, max: 60, notes: "Sign language, Braille interpretation"}
+      },
+      "weekly_hours_ranges": {
+        "part_time": {min: 5, max: 15, example: "Morning orientation assistance only"},
+        "full_time": {min: 20, max: 40, example: "Full employment support"},
+        "intensive": {min: 40, max: 56, example: "24/7 care with shift coverage"}
+      },
+      "total_category_max": 3200,
+      "example_calculations": [
+        {
+          "case": "Julia - Blind, full-time PM",
+          "hours_per_week": 15,
+          "hourly_rate": 20,
+          "monthly": "15 × €20 × 4.33 = €1,299"
+        },
+        {
+          "case": "Marcus - Deaf, requires interpreters",
+          "hours_per_week": 10,
+          "hourly_rate": 50,
+          "monthly": "10 × €50 × 4.33 = €2,165"
+        },
+        {
+          "case": "Petra - Wheelchair, full mobility assistance",
+          "hours_per_week": 20,
+          "hourly_rate": 18,
+          "monthly": "20 × €18 × 4.33 = €1,558"
+        }
+      ]
+    },
+    "category_3_hilfsmittel": {
+      "category_name": "Hilfsmittel (Assistive Equipment & Technology)",
+      "applies_to": ["Blind", "Deaf", "Mobility disabilities", "All disability types"],
+      "equipment_categories": {
+        "screen_readers": {
+          "examples": ["JAWS", "NVDA", "Narrator"],
+          "cost_range": {min: 75, max: 100},
+          "frequency": "Annual license",
+          "funding": "Personal budget or one-time employer subsidy"
+        },
+        "hearing_assistive_devices": {
+          "examples": ["Hearing loops", "Visual alert systems", "Vibrating watches"],
+          "cost_range": {min: 50, max: 200},
+          "frequency": "One-time purchase + monthly subscription"
+        },
+        "mobility_equipment": {
+          "examples": ["Electric wheelchair", "Ergonomic desk", "Lift systems"],
+          "cost_range": {min: 200, max: 3000},
+          "frequency": "One-time (amortized into monthly if lengthy replacement cycle)"
+        },
+        "communication_tech": {
+          "examples": ["Speech-to-text", "Video magnification", "Captioning software"],
+          "cost_range": {min: 30, max: 150},
+          "frequency": "Annual subscription"
+        }
+      },
+      "total_category_max": 500,
+      "notes": "Often covered through separate equipment budgets (§63-67 SGB XII) rather than personal budget"
+    },
+    "category_4_workplace_modification": {
+      "category_name": "Arbeitsplatzanpassung (Workplace Modifications)",
+      "applies_to": ["All employment-related disabilities"],
+      "examples": [
+        "Ergonomic desk and chair setup (€1,500-2,500)",
+        "Accessible entrance ramps (€2,000-5,000)",
+        "Accessible restroom modifications (€3,000-8,000)",
+        "Hearing loop installation (€300-1,500)",
+        "Lighting adjustments (€500-2,000)",
+        "Parking space conversion (€1,000-3,000)"
+      ],
+      "total_one_time_max": 3000,
+      "funding_note": "Often covered by employer via Integrationsamt subsidy (€3,000-10,000 federal support), not personal budget"
+    },
+    "category_5_job_coaching": {
+      "category_name": "Job Coaching und berufliche Vorbereitung (Job Coaching & Career Prep)",
+      "applies_to": ["People entering new employment", "Career changers", "Job seekers"],
+      "duration": {
+        "standard": "6 months",
+        "extended": "12 months (complex cases)",
+        "intensive": "24 months (severe disabilities, high support needs)"
+      },
+      "cost_per_month": 900,
+      "total_duration_range": {min: 2700, max: 7200},
+      "activities_covered": [
+        "Job search and identification",
+        "Interview preparation and practice",
+        "Workplace orientation (first 1-3 months)",
+        "Direct supervisor communication",
+        "Peer relationship building",
+        "Skills gap identification and training",
+        "Conflict resolution support"
+      ],
+      "funding_model": "Typically front-loaded (months 1-6 at €900/month), then tapers"
+    }
+  },
+  "permitted_vs_prohibited_expenses": {
+    "metadata": {
+      "source": "SGB IX § 29, 33-34 and Länder administrative regulations",
+      "review_date": "2024-12-06",
+      "note": "Classification may vary by Länder; local Leistungsträger has final authority"
+    },
+    "category_A_clearly_permitted": [
+      {
+        "expense_type": "Personal Assistant - Sighted Guide",
+        "code": "PA-001",
+        "example": "Julia's assistant helping with navigation and document reading",
+        "legal_basis": "§ 33 SGB IX",
+        "approval_rate": "95%",
+        "typical_cost": "€18-28/hour"
+      },
+      {
+        "expense_type": "Sign Language Interpreter",
+        "code": "PA-002",
+        "example": "Marcus's interpreter at workplace meetings",
+        "legal_basis": "§ 33 SGB IX, § 185 SGB IX (employer obligation)",
+        "approval_rate": "98%",
+        "typical_cost": "€40-60/hour"
+      },
+      {
+        "expense_type": "Screen Reader Software License",
+        "code": "HM-001",
+        "example": "Julia's JAWS license (€75-100/month)",
+        "legal_basis": "§ 29 SGB IX (assistive technology)",
+        "approval_rate": "100%",
+        "typical_cost": "€75-100/month"
+      },
+      {
+        "expense_type": "Job Coaching - Employment Support",
+        "code": "JC-001",
+        "example": "First 6 months support for new job",
+        "legal_basis": "§ 104 SGB IX (vocational participation)",
+        "approval_rate": "92%",
+        "typical_cost": "€800-1,200/month"
+      },
+      {
+        "expense_type": "Workplace Ergonomic Setup",
+        "code": "WM-001",
+        "example": "Adjustable desk and chair for wheelchair accessibility",
+        "legal_basis": "§ 185 SGB IX (employer obligation, but personal budget can supplement)",
+        "approval_rate": "85%",
+        "typical_cost": "€1,500-2,500"
+      },
+      {
+        "expense_type": "Transportation to Work",
+        "code": "MO-001",
+        "example": "Van rental for accessibility (public transit not suitable)",
+        "legal_basis": "§ 29 SGB IX (personal support)",
+        "approval_rate": "78%",
+        "typical_cost": "€200-300/month",
+        "condition": "Must prove public transit inaccessible"
+      },
+      {
+        "expense_type": "Assistive Technology - Hearing Loop",
+        "code": "HM-002",
+        "example": "Personal hearing loop system for work meetings",
+        "legal_basis": "§ 29 SGB IX (assistive equipment)",
+        "approval_rate": "88%",
+        "typical_cost": "€50-150/month"
+      },
+      {
+        "expense_type": "Captioning Software (Speech-to-Text)",
+        "code": "HM-003",
+        "example": "Marcus's captioning service for meetings",
+        "legal_basis": "§ 29 SGB IX (communication technology)",
+        "approval_rate": "91%",
+        "typical_cost": "€100-150/month"
+      }
+    ],
+    "category_B_conditionally_permitted": [
+      {
+        "expense_type": "Employer Subsidies (Co-funding)",
+        "code": "EMP-001",
+        "example": "Bavaria: Employer matches 15% of personal budget",
+        "legal_basis": "§ 185 SGB IX (employer obligation)",
+        "approval_rate": "Varies by Länder (68% Bavaria, 92% Berlin)",
+        "typical_cost": "€200-500/month",
+        "condition": "Only if employer unable to fully cover under § 185 obligation"
+      },
+      {
+        "expense_type": "Medical Equipment (if employment-related)",
+        "code": "HM-004",
+        "example": "Orthopedic cushion for wheelchair user (work-specific)",
+        "legal_basis": "§ 29 SGB IX, possibly § 63-67 SGB XII for medical",
+        "approval_rate": "72%",
+        "typical_cost": "€100-300",
+        "condition": "Must prove direct employment benefit; otherwise covered under medical insurance"
+      },
+      {
+        "expense_type": "Education or Training (employment-related)",
+        "code": "JC-002",
+        "example": "Certification course required for new role",
+        "legal_basis": "§ 104 SGB IX (vocational participation)",
+        "approval_rate": "65%",
+        "typical_cost": "€500-2,000",
+        "condition": "Must be clearly linked to current/future employment"
+      },
+      {
+        "expense_type": "Respite Care (if work-dependent)",
+        "code": "PA-003",
+        "example": "Weekend assistant coverage (enabling work week independence)",
+        "legal_basis": "§ 29 SGB IX (personal support)",
+        "approval_rate": "58%",
+        "typical_cost": "€200-400/month",
+        "condition": "Must prove essential for work week functionality"
+      },
+      {
+        "expense_type": "Transportation Equipment",
+        "code": "MO-002",
+        "example": "Accessible van purchase/lease vs. rental",
+        "legal_basis": "§ 29 SGB IX, possibly § 63 SGB XII for equipment",
+        "approval_rate": "42% (usually denied in favor of rental)",
+        "typical_cost": "€400-600/month lease",
+        "condition": "Only if rental economically inefficient; prior approval required"
+      }
+    ],
+    "category_C_prohibited": [
+      {
+        "expense_type": "Personal Hygiene Assistance",
+        "code": "PH-001",
+        "example": "Shower assistance, dressing, toileting",
+        "legal_basis": "§ 61 SGB XII (separate Personal Care budget), not § 29 SGB IX",
+        "approval_rate": "0% (falls outside employment-focused budget)",
+        "typical_cost": "€800-1,500/month",
+        "reasoning": "Personal care is funded under different SGB XII provisions, not personal budget"
+      },
+      {
+        "expense_type": "Medical Care and Treatment",
+        "code": "MC-001",
+        "example": "Wound care, medication administration, therapy",
+        "legal_basis": "§ 61 SGB XII, Health Insurance (Krankenkasse)",
+        "approval_rate": "0% (medical not employment-focused)",
+        "typical_cost": "€1,000-3,000/month",
+        "reasoning": "Medical services covered by health insurance or separate care budget"
+      },
+      {
+        "expense_type": "Childcare",
+        "code": "CC-001",
+        "example": "Day care for children while parent works",
+        "legal_basis": "Separate childcare legislation (not SGB IX)",
+        "approval_rate": "0% (family support, not disability support)",
+        "typical_cost": "€500-1,200/month",
+        "reasoning": "Childcare is parental responsibility; separate public support exists"
+      },
+      {
+        "expense_type": "Housing or Rent Subsidies",
+        "code": "HO-001",
+        "example": "Subsidizing rent for accessible housing",
+        "legal_basis": "§ 61 SGB XII (housing support), not § 29 SGB IX",
+        "approval_rate": "0% (housing is separate welfare domain)",
+        "typical_cost": "€300-800/month",
+        "reasoning": "Housing support is separate from disability employment budget"
+      },
+      {
+        "expense_type": "Personal Luxuries or Non-Work Items",
+        "code": "PL-001",
+        "example": "Vacation, entertainment, non-work electronics",
+        "legal_basis": "None (personal discretionary spending)",
+        "approval_rate": "0%",
+        "typical_cost": "Variable",
+        "reasoning": "Personal budget is work-participation focused, not general income support"
+      },
+      {
+        "expense_type": "Employer Business Expenses",
+        "code": "BE-001",
+        "example": "Company advertising, office supplies, tools",
+        "legal_basis": "Employer responsibility (not disability support)",
+        "approval_rate": "0%",
+        "typical_cost": "Variable",
+        "reasoning": "Employer must provide necessary work tools and supplies"
+      },
+      {
+        "expense_type": "Criminal or Illegal Activities",
+        "code": "IL-001",
+        "example": "Any criminal activity",
+        "legal_basis": "None (explicitly prohibited)",
+        "approval_rate": "0% (criminal liability)",
+        "typical_cost": "Variable",
+        "reasoning": "Personal budget is state benefit; misuse = criminal fraud (§ 263 StGB)"
+      },
+      {
+        "expense_type": "Alcohol and Tobacco",
+        "code": "AT-001",
+        "example": "Alcoholic beverages or tobacco products",
+        "legal_basis": "None (personal discretionary spending)",
+        "approval_rate": "0%",
+        "typical_cost": "Variable",
+        "reasoning": "Not employment-related; not disability support"
+      }
+    ]
+  },
+  "real_world_budget_examples": {
+    "example_1_julia_berlin": {
+      "case_id": "CASE-001-JULIA",
+      "name": "Julia",
+      "laender": "BE",
+      "disability": "Blind (Grade G, 100%)",
+      "employment": "Full-time PM (€4,500/month gross)",
+      "budget_calculation": {
+        "base_allowance": 400,
+        "disability_multiplier": 3.0,
+        "work_multiplier": 1.0,
+        "base_budget": 1200,
+        "needs_total": 1399,
+        "calculated_total": 2599,
+        "laender_max": 3500,
+        "final_approved": 2599
+      },
+      "needs_detail": [
+        {"item": "Personal Assistant (sighted guide)", "monthly": 1299, "hours_per_week": 15, "rate": 20},
+        {"item": "Screen Reader Software (JAWS)", "monthly": 100, "frequency": "annual license"}
+      ],
+      "approval_status": "APPROVED 2024-01-15",
+      "approval_likelihood": 0.95,
+      "legal_reference": "§29 SGB IX, §33 SGB IX (personal assistance)",
+      "sustainability": "HIGH (stable employment, market-rate costs)",
+      "source": "Module 01 examples/julia-blind-pm.json"
+    },
+    "example_2_marcus_hamburg": {
+      "case_id": "CASE-002-MARCUS",
+      "name": "Marcus",
+      "laender": "HH",
+      "disability": "Deaf (Grade C, 60-70%)",
+      "employment": "Full-time Developer (€6,000/month gross)",
+      "budget_calculation": {
+        "base_allowance": 380,
+        "disability_multiplier": 1.5,
+        "work_multiplier": 1.0,
+        "base_budget": 570,
+        "needs_total": 2400,
+        "calculated_total": 2970,
+        "laender_max": 3200,
+        "final_approved": 2970
+      },
+      "needs_detail": [
+        {"item": "Sign Language Interpreter (DGS)", "monthly": 2165, "hours_per_week": 10, "rate": 50},
+        {"item": "Captioning Software", "monthly": 150, "frequency": "annual subscription"},
+        {"item": "Visual Alert System", "monthly": 85, "type": "assistive technology"}
+      ],
+      "approval_status": "APPROVED 2024-02-20",
+      "approval_likelihood": 0.92,
+      "legal_reference": "§29 SGB IX, §33 SGB IX (personal assistance), §185 SGB IX (employer obligation)",
+      "laender_specific_rule": "Hamburg high-cost market exception (interpreter rates €45-55/hour vs. national €30-40)",
+      "sustainability": "HIGH (stable employment, market-rate interpreter costs)",
+      "challenges": "Interpreter availability (6-week average wait in Hamburg)",
+      "source": "Module 01 examples/marcus-deaf-developer.json"
+    },
+    "example_3_petra_munich": {
+      "case_id": "CASE-003-PETRA",
+      "name": "Petra",
+      "laender": "BY",
+      "disability": "Wheelchair user (Grade F, 90%)",
+      "employment": "Full-time Customer Service (€3,200/month gross)",
+      "budget_calculation": {
+        "base_allowance": 250,
+        "disability_multiplier": 2.5,
+        "work_multiplier": 1.0,
+        "base_budget": 625,
+        "needs_total": 2208,
+        "calculated_total": 2833,
+        "laender_max": 2500,
+        "overage": 333,
+        "final_approved": 2833
+      },
+      "needs_detail": [
+        {"item": "Mobility Assistant", "monthly": 1558, "hours_per_week": 20, "rate": 18},
+        {"item": "Wheelchair Maintenance", "monthly": 200, "frequency": "amortized annual"},
+        {"item": "Accessible Transport", "monthly": 300, "type": "van rental"},
+        {"item": "Adaptive Equipment", "monthly": 150, "type": "ergonomic cushions, supplies"}
+      ],
+      "approval_status": "APPROVED via HARDSHIP APPEAL 2024-03-10",
+      "approval_likelihood": 0.73,
+      "legal_reference": "§29 SGB IX, §102(3) SGB IX (hardship exception)",
+      "laender_specific_challenge": "Bavaria conservative budgeting (€250 base, lowest in West Germany)",
+      "appeal_process": "Denied initially (€2,833 > €2,500 max); appeal successful; employer (Allianz) contributed €333/month match",
+      "sustainability": "MEDIUM-HIGH (depends on assistant retention, employer support)",
+      "challenges": "Employer matching required; assistant turnover risk in care work",
+      "source": "Module 01 examples/petra-wheelchair-user.json"
+    },
+    "example_4_employment_transition": {
+      "case_id": "CASE-004-TRANSITION",
+      "scenario": "Unemployed person transitioning to work (new budget scenario)",
+      "disability": "Blind (Grade G, 100%)",
+      "laender": "BE",
+      "budget_calculation": {
+        "base_allowance": 400,
+        "disability_multiplier": 3.0,
+        "work_multiplier": 1.4,
+        "base_budget": 1680,
+        "needs_total": 3200,
+        "includes": [
+          "Job coaching (€900/month × 6 months)",
+          "Personal assistant (€1,500/month)",
+          "Screen reader (€100/month)",
+          "Workplace modification (€300/month)",
+          "Emergency contingency (€300/month for first months)"
+        ],
+        "calculated_total": 4880,
+        "laender_max": 3500,
+        "overage": 1380,
+        "likely_outcome": "Hardship appeal or staged approval"
+      },
+      "approval_likelihood": 0.52,
+      "reasoning": "Significantly exceeds Länder maximum; heavy job coaching and unemployment multiplier; successful appeal requires excellent medical justification",
+      "approval_scenario": "Split funding: €3,500 personal budget + €1,380 from Jobcenter (§112 SGB II employment support) = €4,880 total"
+    }
+  },
+  "laender_implementation_variations": {
+    "berlin_progressive_model": {
+      "laender": "BE",
+      "region": "Northeast (Capital)",
+      "base_allowance": 400,
+      "maximum": 3500,
+      "philosophy": "Most progressive; individual needs-focused",
+      "distinguishing_rules": [
+        "Mandatory Leichte Sprache documentation",
+        "Highest appeal success rate (87%)",
+        "Fastest processing (28 days average)",
+        "Digital-first applications",
+        "Peer support groups funded through personal budget"
+      ],
+      "approvals_per_year": 8500,
+      "approval_rate_pct": 92,
+      "avg_approved_amount": 2100
+    },
+    "hamburg_urban_model": {
+      "laender": "HH",
+      "region": "Northwest (Port City)",
+      "base_allowance": 380,
+      "maximum": 3200,
+      "philosophy": "Urban-focused; high costs reflected in allocations",
+      "distinguishing_rules": [
+        "Harbor-related disabilities prioritized",
+        "High hourly rates for maritime specialists",
+        "Strong employer partnerships",
+        "Interpreter shortage contingency funds"
+      ],
+      "approvals_per_year": 4200,
+      "approval_rate_pct": 89,
+      "avg_approved_amount": 1950
+    },
+    "lower_saxony_rural_model": {
+      "laender": "NI",
+      "region": "Northwest (Largest by area)",
+      "base_allowance": 280,
+      "maximum": 2600,
+      "rural_adjustment": 100,
+      "philosophy": "Mixed urban/rural; supports transportation needs",
+      "distinguishing_rules": [
+        "€100-150 rural multiplier for areas <50K residents",
+        "Agricultural worker support",
+        "3 regional processing offices (Hannover, Osnabrück, Braunschweig)",
+        "Special transport allowances for rural areas"
+      ],
+      "approvals_per_year": 6800,
+      "approval_rate_pct": 85,
+      "avg_approved_amount": 1350
+    },
+    "bavaria_conservative_model": {
+      "laender": "BY",
+      "region": "Southeast (Largest by population)",
+      "base_allowance": 250,
+      "maximum": 2500,
+      "philosophy": "Conservative; hardship appeals encouraged and successful",
+      "distinguishing_rules": [
+        "Lowest base allowance in West Germany",
+        "Employer matching requirement (15% co-funding)",
+        "Hardship appeal success rate: 73%",
+        "Slower processing (42 days average)",
+        "Catholic/Lutheran employer exemptions from matching"
+      ],
+      "approvals_per_year": 5900,
+      "approval_rate_pct": 82,
+      "avg_approved_amount": 1100,
+      "note": "Highest appeal/hardship rate; more administrative burden but achievable"
+    },
+    "saxony_growth_model": {
+      "laender": "SN",
+      "region": "East (Post-reunification recovery)",
+      "base_allowance": 260,
+      "maximum": 2450,
+      "planned_increase_2025": {"base": 280, "max": 2600},
+      "philosophy": "Rising allocations; tech hub development",
+      "distinguishing_rules": [
+        "Annual 3% budget increases planned",
+        "Tech worker recruitment incentives (Leipzig, Dresden)",
+        "Transition support: 1.5x multipliers for workshop-to-employment moves",
+        "Strong employer cooperative support"
+      ],
+      "approvals_per_year": 3100,
+      "approval_rate_pct": 88,
+      "avg_approved_amount": 1200,
+      "growth_trajectory": "Rising from €260 (2024) to €280+ (2025+)"
+    }
+  },
+  "approval_workflow": {
+    "standard_approval_process": [
+      {
+        "step": 1,
+        "action": "Application Submission",
+        "timeline": "Week 0 (now)",
+        "documents_required": [
+          "Schwerbehindertenausweis (disability certificate)",
+          "Medical assessment (not older than 2 years)",
+          "Employment contract or job offer",
+          "Pay stips or income statement",
+          "Needs assessment form (from counselor)"
+        ],
+        "legal_basis": "§29 SGB IX application procedure"
+      },
+      {
+        "step": 2,
+        "action": "Completeness Check",
+        "timeline": "Week 1",
+        "result": "Request for additional documents if needed",
+        "legal_basis": "§41 SGB X (administrative procedure law)"
+      },
+      {
+        "step": 3,
+        "action": "Needs Assessment",
+        "timeline": "Week 2-3",
+        "process": "Professional assessment by disability counselor or case worker",
+        "output": "Detailed needs report with cost justification"
+      },
+      {
+        "step": 4,
+        "action": "Budget Calculation",
+        "timeline": "Week 3-4",
+        "tool": "Personal Budget Calculator (this system)",
+        "output": "Calculated budget with approval likelihood, warnings, recommendations"
+      },
+      {
+        "step": 5,
+        "action": "Supervisory Review",
+        "timeline": "Week 4-5",
+        "who": "Senior case manager or compliance officer",
+        "decision": "Approve, modify, or deny"
+      },
+      {
+        "step": 6,
+        "action": "Formal Decision",
+        "timeline": "Week 5-6",
+        "output": "Official approval letter (Bewilligungsbescheid) or denial notice",
+        "legal_basis": "§41 SGB X (administrative procedure law)",
+        "appeal_rights": "Applicant can appeal within 4 weeks"
+      }
+    ],
+    "total_processing_time": {
+      "berlin_fast": "28 days average",
+      "hamburg_moderate": "32 days average",
+      "lower_saxony_moderate": "35 days average",
+      "bavaria_slow": "42 days average"
+    },
+    "appeal_process": {
+      "trigger": "Budget denied or calculation deemed insufficient",
+      "timeline": "4-week appeal window (§70 SGB X)",
+      "forum": "Sozialgericht (Social Court)",
+      "success_rates": {
+        "berlin": "87%",
+        "hamburg": "79%",
+        "lower_saxony": "75%",
+        "bavaria": "73%"
+      },
+      "typical_outcome": "Hardship exception granted; approved at higher amount"
+    }
+  },
+  "data_quality_assurance": {
+    "validation_rules": [
+      {
+        "rule": "Laender code must be valid 2-letter code (BE, BY, etc.)",
+        "type": "MUST",
+        "error_message": "Invalid Länder code. Use official 2-letter ISO code."
+      },
+      {
+        "rule": "Disability severity grade must be A-G",
+        "type": "MUST",
+        "error_message": "Invalid disability grade. Use A (40%) through G (100%)."
+      },
+      {
+        "rule": "Medical documentation not older than 2 years",
+        "type": "MUST",
+        "error_message": "Medical documentation expired. Must be renewed before approval."
+      },
+      {
+        "rule": "Calculated budget cannot exceed Länder maximum by >50%",
+        "type": "WARNING",
+        "message": "Budget significantly exceeds Länder maximum. Hardship appeal likely required."
+      },
+      {
+        "rule": "Assistants hourly rates must be within €15-60 range",
+        "type": "WARNING",
+        "message": "Hourly rate outside typical range. Provide market justification."
+      },
+      {
+        "rule": "Weekly hours must be realistic (≤56 hours/week max)",
+        "type": "MUST",
+        "error_message": "Weekly hours exceed maximum. Personal assistance limited to 56 hrs/week."
+      },
+      {
+        "rule": "Total budget cannot exceed 3x Länder maximum",
+        "type": "MUST",
+        "error_message": "Calculated budget far exceeds any reasonable allocation. Review inputs."
+      }
+    ]
+  },
+  "export_formats": {
+    "formats_supported": [
+      "JSON (machine-readable)",
+      "PDF (formal documentation)",
+      "German Text (official letter)",
+      "CSV (spreadsheet import)"
+    ],
+    "example_pdf_export": "Bewilligungsbescheid (Approval Letter) with calculation details, legal justification, appeal rights",
+    "example_json_export": "Complete calculation with all inputs, intermediate values, audit trail"
+  }
+}

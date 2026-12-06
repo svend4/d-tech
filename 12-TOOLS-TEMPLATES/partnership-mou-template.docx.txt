@@ -1,8 +1,0 @@
-# Partnership MOU Template (Word Document)
-
-This is a placeholder. Actual .docx file should contain:
-- Header with organization names
-- Recitals
-- Terms and Conditions
-- Schedules and Exhibits
-- Signature blocks

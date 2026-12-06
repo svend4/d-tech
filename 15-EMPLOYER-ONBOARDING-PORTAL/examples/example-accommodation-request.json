@@ -1,0 +1,447 @@
+{
+  "accommodationRequest": {
+    "id": 890,
+    "applicationId": 567,
+    "jobPostingId": 234,
+    "candidateId": 1234,
+    "candidateName": "Michael Müller",
+    "candidateEmail": "michael.mueller@example.de",
+    "candidateDisabilityType": "Hearing Impairment (Severe)",
+    "disabilityDescription": "Profoundly deaf since birth. Uses German Sign Language (DGS) for communication and hearing aids for some sound detection.",
+    "job": {
+      "id": 234,
+      "title": "Customer Service Representative (Multilingual)",
+      "company": "Nord-Versicherung AG, Hamburg",
+      "location": "Hamburg (Hafencity office), hybrid 3 days/week",
+      "salary": "€32,000 - €38,000 gross annual",
+      "employmentType": "Permanent",
+      "startDate": "2024-02-15"
+    },
+    "accommodationRequirements": [
+      {
+        "type": "video_relay_service_vrs",
+        "description": "Video Relay Service (VRS) for all customer phone calls and internal communications",
+        "rationale": "Candidate cannot communicate via standard phone. VRS allows interpreter-mediated communication with hearing customers and colleagues.",
+        "implementation": "Setup dedicated VRS account with provider (e.g., ZVRS or Sorenson VRS). Company phone lines configured for VRS compatibility.",
+        "oneTimeCost": {
+          "amount": 500,
+          "details": "VRS account setup, software installation, training"
+        },
+        "monthlyCost": {
+          "amount": 300,
+          "details": "VRS provider subscription (unlimited video relay services per month)"
+        },
+        "estimatedImplementationDays": 7,
+        "vendor": "ZVRS GmbH",
+        "vendorContact": "setup@zvrs.de"
+      },
+      {
+        "type": "communication_software_licenses",
+        "description": "High-quality video conferencing software with integrated interpreter support",
+        "rationale": "Enables team meetings, training sessions, and customer interactions with interpretation support.",
+        "implementation": "Subscribe to Zoom or WebEx enterprise plans with interpretation features. Provide license to candidate.",
+        "oneTimeCost": {
+          "amount": 0,
+          "details": "No one-time cost if using company standard software"
+        },
+        "monthlyCost": {
+          "amount": 50,
+          "details": "Premium video conferencing license with interpretation add-ons"
+        },
+        "estimatedImplementationDays": 1,
+        "vendor": "Zoom or WebEx",
+        "vendorContact": "enterprise@zoom.us"
+      },
+      {
+        "type": "sign_language_interpreter",
+        "description": "German Sign Language (DGS) interpreter for training, team meetings, and ongoing support",
+        "rationale": "Candidate's primary language. Interpreter ensures full access to all workplace communication and training.",
+        "implementation": "Contract with professional DGS interpreter. 1-2 hours per week for first 3 months (training phase), then as-needed basis.",
+        "oneTimeCost": {
+          "amount": 2000,
+          "details": "Sign language assessment and customized communication plan (€2,000 one-time)"
+        },
+        "monthlyCost": {
+          "amount": 500,
+          "details": "10 hours/month of interpreter services @ €50/hour"
+        },
+        "estimatedImplementationDays": 14,
+        "vendor": "BEQ - Bundesverband Gebärdensprachdolmetscher",
+        "vendorContact": "hamburg@beq.de"
+      },
+      {
+        "type": "written_communication_support",
+        "description": "All written communication in clear, simple German (no jargon). Company to provide written transcripts of all meetings.",
+        "rationale": "Written communication is candidate's preferred backup to interpreted communication. Ensures no information is missed.",
+        "implementation": "Train team on writing clear emails. Use speech-to-text software to generate meeting transcripts. Provide written materials (policies, procedures).",
+        "oneTimeCost": {
+          "amount": 300,
+          "details": "Speech-to-text software license and training"
+        },
+        "monthlyCost": {
+          "amount": 0,
+          "details": "No additional cost (included in company software budget)"
+        },
+        "estimatedImplementationDays": 3,
+        "vendor": "Dragon NaturallySpeaking or similar",
+        "vendorContact": "support@nuance.com"
+      },
+      {
+        "type": "flexible_break_schedule",
+        "description": "Flexibility to take short breaks throughout the day for communication fatigue and hearing aid battery changes",
+        "rationale": "Constant video relay and interpreted communication is cognitively demanding. Regular breaks improve productivity and wellbeing.",
+        "implementation": "Agree that candidate can take 5-10 minute breaks hourly as needed (doesn't count against break allowance). Flexible break times.",
+        "oneTimeCost": {
+          "amount": 0,
+          "details": "No cost"
+        },
+        "monthlyCost": {
+          "amount": 0,
+          "details": "No cost"
+        },
+        "estimatedImplementationDays": 1,
+        "vendor": "Internal HR policy",
+        "vendorContact": "hr@nord-versicherung.de"
+      },
+      {
+        "type": "job_coach_onboarding",
+        "description": "Specialist job coach for first 3 months to ensure smooth transition and address any accessibility issues",
+        "rationale": "First disability hire for this team. Coach ensures successful integration and identifies any unexpected barriers early.",
+        "implementation": "Contract with D-TECH Job Coach. Weekly 2-hour sessions for first 3 months, then monthly check-ins.",
+        "oneTimeCost": {
+          "amount": 500,
+          "details": "Initial assessment and accommodation plan development"
+        },
+        "monthlyCost": {
+          "amount": 300,
+          "details": "€300/month × 3 months (€900 total for coaching period)"
+        },
+        "estimatedImplementationDays": 7,
+        "vendor": "D-TECH Academy",
+        "vendorContact": "coaching@d-tech.de"
+      }
+    ],
+    "budgetSummary": {
+      "oneTimeCosts": {
+        "total": 3300,
+        "breakdown": {
+          "vrs_setup": 500,
+          "sign_language_assessment": 2000,
+          "speech_to_text_software": 300,
+          "job_coach_assessment": 500
+        }
+      },
+      "monthlyCosts": {
+        "total": 1150,
+        "breakdown": {
+          "vrs_provider": 300,
+          "video_conferencing": 50,
+          "sign_language_interpreter": 500,
+          "job_coach": 300
+        },
+        "durationMonths": 3,
+        "totalFor3Months": 3450
+      },
+      "totalImplementationCost": {
+        "yearOne": 6750,
+        "breakdown": "€3,300 one-time + (€1,150/month × 3 months) = €6,750",
+        "note": "After 3-month intensive period, ongoing monthly costs drop to €350 (VRS + video conferencing)"
+      }
+    },
+    "fundingBreakdown": {
+      "employer": {
+        "responsibility": "primary_employer",
+        "yearOne": {
+          "total": 2250,
+          "percentage": 33.3,
+          "reasoning": "Employer covers internal setup and equipment"
+        },
+        "breakdown": {
+          "vrs_setup": 500,
+          "speech_to_text": 300,
+          "video_conferencing": {
+            "oneTime": 0,
+            "monthly": 50,
+            "months": 12,
+            "total": 600
+          },
+          "flexible_breaks": {
+            "cost": 0,
+            "note": "Policy-based, no direct cost"
+          },
+          "job_coach_assessment": 150,
+          "contingency": 700
+        }
+      },
+      "leistungstraeger": {
+        "responsibility": "co_funder_primary",
+        "yearOne": {
+          "total": 4500,
+          "percentage": 66.7,
+          "agencies": ["Bundesagentur für Arbeit"]
+        },
+        "breakdown": {
+          "sign_language_interpreter": {
+            "oneTime": 2000,
+            "monthly": 500,
+            "months": 3,
+            "total": 3500,
+            "note": "Integration subsidy covers 100% of interpreter services"
+          },
+          "job_coach": {
+            "oneTime": 500,
+            "monthly": 300,
+            "months": 3,
+            "total": 1400,
+            "note": "Integration subsidy covers 100% of coaching"
+          },
+          "vrs_ongoing": {
+            "monthly": 0,
+            "note": "Only 3-month intensive period funded; employer continues after"
+          },
+          "contingency": -400
+        }
+      },
+      "fundingStatus": {
+        "subsidy_eligible": true,
+        "subsidy_type": "Integration Subsidy (Leistungsträger funding for new disabled employee)",
+        "subsidy_duration_months": 12,
+        "subsidy_max_coverage": 0.7,
+        "employer_minimum_contribution": 0.3,
+        "pre_approval_status": "PENDING_APPLICATION"
+      }
+    },
+    "leistungstraegerSubsidyApplication": {
+      "id": "BfA-2024-00456789",
+      "status": "SUBMITTED",
+      "submittedAt": "2024-01-10T16:45:00Z",
+      "agency": "Bundesagentur für Arbeit (BAA) - Hamburg Regional Office",
+      "agencyContactEmail": "integration.hamburg@arbeitsagentur.de",
+      "agencyContactPhone": "+49 40 2485-0",
+      "estimatedDecisionDate": "2024-01-24",
+      "estimatedFundingStart": "2024-02-01",
+      "requestedAmount": {
+        "total": 4500,
+        "breakdown": {
+          "interpreter": 3500,
+          "job_coach": 1000
+        }
+      },
+      "supportingDocuments": [
+        {
+          "documentType": "job_description",
+          "filename": "CS-Rep-Job-Description-DE.pdf",
+          "uploadedAt": "2024-01-10T16:30:00Z",
+          "status": "UPLOADED"
+        },
+        {
+          "documentType": "accommodation_cost_estimate",
+          "filename": "Accommodation-Estimate-CSR.pdf",
+          "uploadedAt": "2024-01-10T16:32:00Z",
+          "status": "UPLOADED"
+        },
+        {
+          "documentType": "employment_contract",
+          "filename": "Employment-Contract-Mueller.pdf",
+          "uploadedAt": "2024-01-10T16:35:00Z",
+          "status": "UPLOADED"
+        },
+        {
+          "documentType": "company_verification",
+          "filename": "Handelsregister-Auszug.pdf",
+          "uploadedAt": "2024-01-10T16:37:00Z",
+          "status": "UPLOADED"
+        },
+        {
+          "documentType": "disability_verification",
+          "filename": "Schwerbehindertenausweis-Copy.pdf",
+          "uploadedAt": "2024-01-10T16:40:00Z",
+          "status": "UPLOADED"
+        }
+      ],
+      "approvalTimeline": {
+        "submissionDate": "2024-01-10",
+        "expectedDecisionDate": "2024-01-24",
+        "decisionBusinessDays": 10,
+        "ifApproved": {
+          "fundingStartDate": "2024-02-01",
+          "fundingEndDate": "2025-01-31",
+          "durationMonths": 12
+        }
+      }
+    },
+    "accommodationImplementationPlan": {
+      "startDate": "2024-02-10",
+      "fullOperationalDate": "2024-02-26",
+      "timeline": [
+        {
+          "phase": 1,
+          "duration": "Days 1-5",
+          "date": "2024-02-10 to 2024-02-14",
+          "tasks": [
+            "VRS account setup and software installation",
+            "Video conferencing license activation",
+            "Sign language interpreter contract finalized",
+            "Job coach assignment and introduction"
+          ],
+          "responsible": ["HR", "IT", "Vendor Coordination"]
+        },
+        {
+          "phase": 2,
+          "duration": "Days 6-14",
+          "date": "2024-02-15 to 2024-02-23",
+          "tasks": [
+            "Company onboarding with job coach and interpreter present",
+            "Team training on VRS usage and deaf communication best practices",
+            "Written communication protocols established",
+            "Flexible break schedule documented"
+          ],
+          "responsible": ["HR", "Job Coach", "Manager", "Team Lead"]
+        },
+        {
+          "phase": 3,
+          "duration": "Day 15+",
+          "date": "2024-02-26 onwards",
+          "tasks": [
+            "Transition to customer service calls via VRS",
+            "Regular job coach check-ins (weekly)",
+            "Team support check-ins (bi-weekly)",
+            "Accommodation effectiveness review (monthly)"
+          ],
+          "responsible": ["Manager", "Job Coach", "HR"]
+        }
+      ],
+      "successMetrics": [
+        {
+          "metric": "Candidate self-reported comfort level",
+          "target": "4/5 by end of week 1, 4.5/5 by end of month 1",
+          "measurementMethod": "Weekly check-in surveys with job coach"
+        },
+        {
+          "metric": "Team confidence in supporting deaf colleague",
+          "target": "4/5 by end of month 1",
+          "measurementMethod": "Post-training survey"
+        },
+        {
+          "metric": "VRS usage efficiency",
+          "target": "Average call duration within 10% of team average by week 4",
+          "measurementMethod": "Call duration tracking"
+        },
+        {
+          "metric": "Attendance and punctuality",
+          "target": "100% by end of probation",
+          "measurementMethod": "HR tracking"
+        }
+      ]
+    },
+    "communicationAndSupport": {
+      "primaryContact": {
+        "name": "Klaus Bergmann",
+        "title": "HR Manager",
+        "email": "k.bergmann@nord-versicherung.de",
+        "phone": "+49 40 1234-5678",
+        "responseTime": "Within 24 hours"
+      },
+      "managerSupport": {
+        "name": "Patricia Schäfer",
+        "title": "Team Lead, Customer Service",
+        "email": "p.schafer@nord-versicherung.de",
+        "trainingNeeded": "Deaf communication best practices, VRS usage, accessibility principles"
+      },
+      "disabilityAdvocate": {
+        "name": "Anna König (D-TECH Advocate)",
+        "title": "Job Coach & Accessibility Specialist",
+        "email": "anna@d-tech.de",
+        "phone": "+49 30 5555-6789",
+        "roleDescription": "Neutral third party to ensure candidate gets needed support and accommodations are effective"
+      },
+      "peerSupport": {
+        "type": "Assigned mentor from team",
+        "mentor": "Sandra Weber (Customer Service Rep, 5 years tenure)",
+        "role": "Day-to-day buddy, informal support, team integration"
+      }
+    },
+    "reviewAndAdjustment": {
+      "reviewSchedule": [
+        {
+          "timeframe": "1 week",
+          "type": "Initial check-in",
+          "withJobCoach": true,
+          "focusAreas": ["Accommodation setup completeness", "Any immediate issues"]
+        },
+        {
+          "timeframe": "1 month",
+          "type": "Formal review",
+          "withJobCoach": true,
+          "withManager": true,
+          "focusAreas": ["Accommodation effectiveness", "Team integration", "Performance metrics"]
+        },
+        {
+          "timeframe": "3 months",
+          "type": "Comprehensive review",
+          "withJobCoach": true,
+          "withManager": true,
+          "withHR": true,
+          "focusAreas": ["Probation completion", "Job coach graduation", "Ongoing accommodation needs", "Full-time conversion decision"]
+        },
+        {
+          "timeframe": "6 months",
+          "type": "Mid-year check-in",
+          "withManager": true,
+          "focusAreas": ["Performance review", "Compensation/benefits adjustment if needed", "Long-term accommodation refinement"]
+        },
+        {
+          "timeframe": "12 months",
+          "type": "Annual review",
+          "withManager": true,
+          "withHR": true,
+          "focusAreas": ["End of subsidy period planning", "Accommodation sustainability", "Career development"]
+        }
+      ],
+      "adjustmentProcess": {
+        "if_accommodation_not_working": "Immediate meeting with candidate, manager, job coach to identify issue and adjust. No accommodation is final; all can be refined.",
+        "if_candidate_requests_additional_support": "Processed within 1 week. Submit modification request to Leistungsträger if applicable.",
+        "if_subsidy_not_approved": "Employer to cover 100% of costs and explore alternative funding sources. Candidate support does not stop."
+      }
+    },
+    "complianceAndDocumentation": {
+      "sgbIxCompliance": {
+        "§1_inclusion_principle": "COMPLIANT - Full accessibility support provided",
+        "§81_quota_obligation": "COMPLIANT - Hire counts towards company's 5% disability quota. Currently 2% (3/180 employees); this hire raises to 2.2% (4/180)",
+        "§102_integration_subsidy": "ELIGIBLE - Subsidy application submitted for 70% of costs"
+      },
+      "germanLaborLawCompliance": {
+        "behindertengleichstellungsgesetz": "COMPLIANT - Non-discriminatory hiring process",
+        "disabilityNondiscriminationAct": "COMPLIANT - Job description contains no ableist language"
+      },
+      "gdprCompliance": {
+        "dataMinimization": "COMPLIANT - Only necessary disability information collected",
+        "piiProtection": "All medical documents encrypted at rest, PII masked in reports",
+        "auditTrail": "Full accommodation request and approval process logged for 7 years"
+      },
+      "documentationStored": [
+        "Accommodation request form",
+        "Leistungsträger subsidy application (ID: BfA-2024-00456789)",
+        "Employment contract with accommodation addendum",
+        "Cost estimates and vendor quotes",
+        "Job coach assessment and plan",
+        "Implementation timeline and checklists",
+        "Sign-off from HR, Manager, and Candidate"
+      ]
+    },
+    "createdAt": "2024-01-10T14:00:00Z",
+    "updatedAt": "2024-01-10T16:45:00Z",
+    "createdByUserId": 7,
+    "createdByName": "Anna Schmidt (HR Manager)",
+    "signatureStatus": {
+      "employer_signed": true,
+      "employer_signed_at": "2024-01-10T15:30:00Z",
+      "employer_signed_by": "Dr. Martin Fischer (Geschäftsführer)",
+      "candidate_signed": true,
+      "candidate_signed_at": "2024-01-10T16:00:00Z",
+      "leistungstraeger_acknowledged": true,
+      "leistungstraeger_acknowledged_at": "2024-01-10T16:45:00Z",
+      "allSignaturesComplete": true
+    }
+  }
+}
