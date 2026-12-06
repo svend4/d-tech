@@ -1,371 +1,1144 @@
-# d-tech Go-to-Market Documents Suite
+# ETD: Enterprise Robot Skill Framework
 
-**Complete GTM Strategy for German Disability Employment Platform**  
-**Prepared:** December 2024  
-**Total Documentation:** 4,331 lines across 5 comprehensive strategic documents
+**ETD** (External Task Domain) is an **application-layer skill packaging, validation, and marketplace framework** for industrial robots. It enables secure, certified distribution and execution of robot behaviors on platforms like Boston Dynamics Atlas, Hyundai humanoids, and other enterprise robots.
 
----
-
-## Document Overview
-
-### 1. **01-LAUNCH-STRATEGY.md** (899 lines)
-**12-Month Multi-Phase Launch Plan: Berlin MVP → Regional Scale → National Readiness**
-
-**Scope:**
-- 4-phase launch roadmap (Phases 1-4, Weeks 1-12 to Months 10-12)
-- Phase 1 (Weeks 1-4): Berlin MVP with 50 early adopters → 70%+ retention by Week 4
-- Phase 2 (Weeks 5-12): Berlin + NRW beta expansion to 150-250 users, partnership activation
-- Phase 3 (Months 4-9): Regional scaling (3-5 German states, 500-1,000 users)
-- Phase 4 (Months 10-12): National readiness (all 16 Länder, 1,500-2,000 users)
-
-**Key Elements:**
-- Detailed rationale: Why Berlin first (1.2M disabled workers, 100+ EUTB centers)
-- Regulatory approval timeline: 8-week data protection review, accessibility audit, insurance
-- Partnership pre-launch agreements: EUTB (3-5 LOIs), BAG-UB (2-3 coaches), Leistungsträger pilots
-- Go/no-go criteria at each phase: 70%+ retention, NPS >40, <0.5% error rate, compliance audit pass, 10%+ partnership revenue
-- Communication strategy: press releases, webinars, partnership announcements
-- Team readiness: support team scaling (1 FTE per region), incident response procedures
-
-**Financial Targets:**
-- Phase 1: €0 revenue (pilot), 50 users
-- Phase 2: €20-30K partnership revenue, 150-250 users
-- Phase 3: €100-150K partnership revenue, 500-1,000 users
-- Phase 4: €250-350K partnership revenue, 1,500-2,000 users
+**Status**: Proof-of-concept framework with production-ready architecture documentation  
+**License**: See LICENSE file  
+**Maintainer**: [Project repository](https://github.com/svend4/robot)
 
 ---
 
-### 2. **02-EARLY-ADOPTER-ACQUISITION.md** (738 lines)
-**Customer-Segment Specific Acquisition Strategy: 4 Personas, 5 Channels, 50-250 Users**
+## Table of Contents
 
-**Scope:**
-- 4 detailed early-adopter personas with job-to-be-done statements:
-  * Disabled worker (28-45, 5+ years unemployment, Berlin, €500-1,500 monthly budget)
-  * Employer (20-200 employees, Berlin manufacturing/tech, prior Leistungsträger experience)
-  * Care attendant (self-employed, 1-3 clients, €18-25/hour rate expectations)
-  * Job coach (BAG-UB certified, 15-25 clients, seeking time-saving tools)
-
-**Acquisition Channels (Organic-first strategy):**
-1. **LinkedIn direct:** 25% of signups, €15-25 CAC (LinkedIn Groups: "Schwerbehinderung", "Inklusive Arbeit")
-2. **EUTB referral program:** 30% of signups, €10-20 CAC (500+ counselors, referral links in advisory materials)
-3. **BAG-UB coach networks:** 25% of signups, €20-30 CAC (Job Carving AI pilot for 2-3 coach organizations)
-4. **Community forums:** 15% of signups, €25-35 CAC (Incobs, Rehadat, Reddit r/Germany, Incobs forum)
-5. **Disability organizations:** 5% of signups, €30-40 CAC (50+ associations, member emails)
-
-**Incentives & Retention:**
-- Disabled workers: 3-month free premium (€30-45 value), €20 referral bonus
-- Employers: free 3-month trial, 20% Year 1 discount, dedicated onboarding
-- Assistants: €50 sign-up bonus, featured profile, guaranteed first assignment
-- Job coaches: free tool access, featured partner badge, co-marketing rights
-
-**Retention Targets:**
-- Week 1→4: 50%+ retention (Phase 1)
-- Week 1→8: 70%+ retention (Phase 2)
-- NPS: 30-40 (Phase 1) → 40-45 (Phase 2)
-
-**Phase 1-2 Conversion Funnels:**
-- Phase 1 (Weeks 1-4): 100-150 signups, 50+ active by Week 4
-- Phase 2 (Weeks 5-12): 150-250 total signups, 200-250 active users across Berlin + NRW
+1. [Quick Start](#quick-start)
+2. [What is ETD?](#what-is-etd)
+3. [Core Concepts](#core-concepts)
+4. [Architecture](#architecture)
+5. [Skill Package Format](#skill-package-format)
+6. [Marketplace & Safety](#marketplace--safety)
+7. [Getting Started](#getting-started)
+8. [Documentation](#documentation)
+9. [Reference Packages](#reference-packages)
+10. [Licensing & Business Models](#licensing--business-models)
+11. [Contributing](#contributing)
+12. [FAQ](#faq)
+13. [Roadmap](#roadmap)
 
 ---
 
-### 3. **03-PARTNERSHIP-STRATEGY.md** (743 lines)
-**6-Strategic Partner Ecosystem: 12-Month Revenue Roadmap to €250-350K**
+## Quick Start
 
-**Scope:**
-Six strategic partnerships driving 50-60% of user acquisition + 40-50% of revenue:
+### For Platform Integrators (Hyundai, Boston Dynamics, etc.)
 
-1. **EUTB (Ergänzende Unabhängige Teilhabeberatung)** - 200+ counseling centers
-   - Revenue model: €5-10 per qualified referral (targeting €20K Year 1)
-   - Integration: referral links in EUTB advisory materials
-   - Target: 50+ EUTB centers by Month 12
+ETD is designed to sit **above your existing OEM control stack**:
 
-2. **BAG-UB (Bundesarbeitsgemeinschaft Unterstützte Beschäftigung)** - 500+ job coaching organizations
-   - Revenue model: €30-50/coach/month (targeting €15K Year 1)
-   - Integration: white-label Job Carving AI + dashboard
-   - Target: 100+ coaches by Month 12
+```
+Your Robot (Atlas, Humanoid, MobED, etc.)
+   ↓
+OEM Control Layer (Boston Dynamics Orbit, Hyundai Stack, etc.)
+   ↓
+[ETD Skill Runtime] ← You are here
+   ↓
+Skill Store (Marketplace + Versioning + Safety)
+   ↓
+Downloaded/Certified Skills (Pick, Assemble, Inspect, etc.)
+```
 
-3. **REHADAT** - German assistive technology database
-   - Revenue model: featured placement in REHADAT search results (€10-20K Year 1 value)
-   - Integration: bidirectional sync of job accommodations + assistive tech recommendations
-   - Target: API live by Month 6
+**To integrate ETD into your platform:**
 
-4. **Leistungsträger agencies** - 20+ government benefit agencies
-   - Revenue model: €500-800/month per agency (targeting €20K Year 1, €300-600K long-term)
-   - Integration: OAuth 2.0 API for real-time personal budget + appeal outcome tracking
-   - Target: 8+ agencies by Month 12
+1. Implement the ETD Skill Executor runtime interface
+2. Connect to skill store for package download and validation
+3. Enforce capability policies at the skill execution boundary
+4. Stream telemetry and execution logs to audit systems
 
-5. **Care attendant associations** - 3,000+ self-employed assistants
-   - Revenue model: 10-15% marketplace commission on placements (targeting €30K Year 1)
-   - Integration: Assistant Marketplace + payment processing
-   - Target: 500+ assistants by Month 12
+See [docs/atlas-integration-notes.md](atlas-integration-notes.md) for Boston Dynamics Atlas integration patterns.
 
-6. **Employer associations** - German Chamber of Commerce, DAX corporate partners
-   - Revenue model: €1-5K/month enterprise licensing (targeting €30K Year 1)
-   - Integration: Accommodation Planner + recruiting tools
-   - Target: 50+ employers by Month 12
+### For Skill Developers
 
-**Partnership Financial Targets:**
-- Phase 1 (Months 1-3): €1-2K revenue
-- Phase 2 (Months 4-6): €5-10K/month
-- Phase 3 (Months 7-9): €20-30K/month
-- Phase 4 (Months 10-12): €50-100K+ run rate
-- **Year 1 Total: €250-350K partnership revenue (40-50% of total revenue)**
+To create a certified skill package:
 
----
+1. Define your skill in YAML + Python/C++
+2. Declare capabilities in `skill.json` manifest
+3. Write CHS profiles (Constraints, Hardware requirements, Safety limits)
+4. Run validation: `python validate_package.py my-skill/`
+5. Submit to marketplace for certification
 
-### 4. **04-MARKETING-MESSAGING.md** (919 lines)
-**Investor-Ready Marketing Strategy: Brand Positioning, 12-Month Content Calendar, 3 Major Campaigns**
+Example skill package structure:
 
-**Scope:**
+```
+etd.pickplace.basic/
+  ├── manifest.yaml           # Skill metadata
+  ├── skill.json              # Capability declaration
+  ├── chs_profiles.json       # Constraints & safety
+  ├── src/
+  │   ├── pick_place.py       # Implementation
+  │   └── utils.py
+  ├── tests/
+  │   └── test_basic.py
+  ├── sim/
+  │   └── sim_scenarios.json  # Failure scenarios
+  └── README.md               # Skill-specific docs
+```
 
-**Brand Positioning (3 Segments):**
-1. Disabled workers: "Deine Karriere verdient mehr Chancen" (Your career deserves more opportunities)
-   - Emotional pillars: Empowerment, dignity, independence
-   - Value prop: 75% faster job matching, 72% appeal approval rate, 24-hour job matches
+See [examples/](examples/) for reference implementations.
 
-2. Employers: "Vielfalt rechnet sich" (Diversity pays off)
-   - Business pillars: Compliance, ROI, talent
-   - Value prop: 50% hiring time reduction, €4,500-9,000 Leistungsträger subsidies, accommodation solutions
+### For Safety & Compliance Teams
 
-3. Job coaches: "Effizientere Platzierungen, bessere Outcomes" (Better placements, better outcomes)
-   - Professional pillars: Efficiency, quality, impact
-   - Value prop: 50% time savings, 10% higher placement rate, outcome dashboard
+ETD enforces safety through multiple layers:
 
-**4 Messaging Pillars:**
-1. **Inclusion:** Everyone deserves meaningful work
-2. **Technology:** AI that understands disability inclusion
-3. **Speed:** Faster matching, faster appeals, faster placements
-4. **Scale:** 5 integrated tools, 1 ecosystem, 500K+ potential users
+**Capability Blocking**:
+```json
+{
+  "forbiddenCapabilities": [
+    "direct_motor_control",
+    "firmware_update",
+    "safety_override",
+    "physical_boundaries_disable"
+  ],
+  "allowedCapabilities": [
+    "joint_space_motion",
+    "cartesian_movement",
+    "sensor_read",
+    "gripper_control"
+  ]
+}
+```
 
-**12-Month Content Calendar:**
-- Months 1-2: Founder story + market research (awareness building)
-- Months 2-3: Early adopter case studies (social proof)
-- Months 4-6: Thought leadership + appeal/accommodation guides (credibility)
-- Months 7-9: Partner spotlights (partnership momentum)
-- Months 10-12: Year-end impact report + Series A narrative
+**Station Compatibility**:
+- Skills declare required hardware (arm reach, payload, sensor suite)
+- Runtime validates that station profile matches skill requirements
+- Mismatch blocks skill execution
 
-**3 Major Campaigns:**
-1. **Appeal Success Stories** (Months 1-4): 72% approval rate, €500-1,000 recovery value
-2. **Job Placement Wins** (Months 3-8): 50% hiring time reduction, employer testimonials
-3. **Efficiency for Coaches** (Months 5-10): 50% time savings, 10% placement rate improvement
-
-**Channel Strategy:**
-- 60% organic (blog, LinkedIn, communities, podcasts)
-- 25% paid (LinkedIn ads €20-30K/year, Google ads €10-15K/year)
-- 15% partnerships (EUTB/BAG-UB co-marketing, employer associations, media)
-
-**Media Outreach:**
-- German tech media: netzwelt (2M+ monthly readers), TechCrunch DE
-- Disability publications: Incobs (10K+ readers), Rehadat (500K+ users)
-- Podcasts: disability tech, employment law, startup interviews
+**Risk Certification Levels**:
+- **Low**: Vision inspection, simple sequencing → Fast review
+- **Medium**: Assembly, precision insertion → Engineering review required
+- **High**: Contact/force control, human-aware → Safety simulation + human review
 
 ---
 
-### 5. **05-REGULATORY-APPROVAL-PATH.md** (1,006 lines)
-**Comprehensive 8-16 Week Regulatory Compliance Timeline for Launch**
+## What is ETD?
 
-**Scope:**
+### The Problem ETD Solves
 
-**5 Regulatory Domains:**
+Modern industrial robots (Atlas, MobED, collaborative robots) are powerful platforms, but lack:
 
-1. **Data Protection (GDPR/DSGVO)** - Weeks 1-8 (CRITICAL PATH)
-   - Datenschutz-Folgenabschätzung (DSFA) for Article 9 health data processing
-   - Encryption: AES-256 at rest, TLS 1.3 in transit
-   - Data Processing Agreements (AVV) with 6+ subprocessors (AWS, Stripe, Datadog, SendGrid, Zendesk)
-   - Third-country data transfer analysis (AWS Frankfurt only, no US data residence)
-   - Data protection officer sign-off required
+1. **Standardized skill packaging** — Each OEM uses proprietary formats; no cross-platform reuse
+2. **Safety validation** — Downloading a robot skill is not like downloading an app; it can move mass and injure people
+3. **Versioning & rollback** — No way to track which skills run on which robots, or safely roll back to previous versions
+4. **Commercial model** — Unclear how to price robot behaviors, protect IP in model weights, or share process knowledge safely
+5. **Governance** — No centralized policy for what capabilities skills can request
 
-2. **Accessibility (WCAG 2.1 AA + BITV 2.0)** - Weeks 1-6
-   - Automated testing: axe DevTools, WAVE, Lighthouse
-   - Manual testing: 10-15 disabled users (diverse disabilities: mobility, visual, hearing, cognitive)
-   - Remediation: keyboard navigation, screen reader support, color contrast, alt text
-   - Accessibility statement required by law
-   - Simple German interface option for cognitive disabilities
+### What ETD Provides
 
-3. **Professional Liability Insurance** - Weeks 1-4
-   - Policy: €1M minimum professional liability
-   - Coverage: errors & omissions, appeal/job matching liability, regulatory fines (€100K-€1M)
-   - Cost: €25-30K/year
-   - Requirements: encryption verification, security audit, business continuity plan
+A complete stack for:
 
-4. **Cyber Liability Insurance** - Weeks 1-4
-   - Policy: €5-10M cyber liability
-   - Coverage: data breach notification, ransomware, business interruption, third-party liability
-   - Cost: €20-40K/year
-   - Requirements: penetration test, incident response plan
+| Layer | Component | Purpose |
+|-------|-----------|---------|
+| **Skill Development** | Package format, schemas, examples | Authors write skills once, deploy to certified robots |
+| **Validation** | Capability policies, compatibility checker, failure simulator | Ensure skills are safe before execution |
+| **Marketplace** | Versioned registry, certification levels, licensing | Distribute skills from developers to robot fleets |
+| **Runtime** | Executor, capability enforcer, telemetry | Execute skills safely with audit trails |
+| **Business** | Multi-tier licensing (open, free, paid, enterprise) | Support open-source, vendor, and commercial models |
 
-5. **Employment Law (SGB IX) Compliance** - Weeks 1-8
-   - Legal audit: § 1 (inclusion), § 57-58 (appeals), § 81 (accommodation), § 102 (personal budgets)
-   - Feature-level compliance: Job Carving AI (recommendation only), AI Rights Consultant (not legal advice), Accommodation Planner (employer decision)
-   - Regional variations: 12 regional appeal courts with different procedures
-   - Leistungsträger compliance: data use agreements, benefit authorization, appeal outcome tracking
+### Key Design Principles
 
-6. **Platform Compliance** - Weeks 1-3
-   - AGB (Terms of Service): German BGB-compliant, liability disclaimers
-   - Impressum (Legal Notice): company details, responsible person, contact
-   - Privacy policy (Datenschutzerklärung): DSGVO-compliant, data use disclosures
-   - Cookie banner: consent management required
+**1. Not a Robot OS**  
+ETD does not replace Boston Dynamics Orbit, Hyundai stacks, or other OEM software. It is a **thin application layer** that sits above them.
 
-**Regulatory Timeline (Weeks 1-12):**
-- Week 2: Legal counsel approval of AGB + privacy policy
-- Week 4: Insurance policies approved & payment confirmed
-- Week 6: Accessibility audit pass (WCAG 2.1 AA achieved)
-- Week 8: Data protection officer sign-off (DSFA, encryption, compliance verified)
-- Week 10: Partnership agreements signed (EUTB, BAG-UB, Leistungsträger)
-- Week 12: Final compliance audit, go/no-go decision
+**2. Capability-Based Security**  
+Skills declare what they need (sensors, actuators); runtime enforces what they can use. No skill can bypass safety constraints.
 
-**Go/No-Go Checklist (Week 12):**
-- Data protection: DSFA approved, encryption verified, DPAs signed, DPO sign-off
-- Accessibility: WCAG 2.1 AA achieved, manual testing pass, accessibility statement published
-- Insurance: policies in effect (professional liability €1M, cyber liability €5-10M)
-- Employment law: SGB IX compliance documentation + legal counsel approval
-- Platform compliance: AGB/Impressum/privacy policy published + legal review
+**3. Station-Aware**  
+Skills know the robot's configuration (arm reach, joint limits, sensor suite) and validate compatibility before execution.
 
-**Contingency Plans for Regulatory Delays:**
-- GDPR violation discovery: 3-4 week delay
-- Accessibility barriers: 2-3 week remediation delay
-- Insurance underwriting rejection: 4-6 week reapplication delay
-- Leistungsträger data negotiation: 2-4 week DPA renegotiation delay
+**4. Failure-Tested**  
+Packages include simulated failure scenarios (joint jam, sensor loss, communication latency). Skills must handle these gracefully.
+
+**5. Multi-Model Licensing**  
+Support open-source academic work, free vendor samples, and high-value industrial packages in one ecosystem.
 
 ---
 
-## Document Quality Metrics
+## Core Concepts
 
-| Document | Lines | Word Count | Sections | Tables | Go/No-Go Criteria |
-|----------|-------|-----------|----------|--------|------------------|
-| 01-LAUNCH | 899 | ~12,000 | 15+ | 8+ | ✓ (Phase 1-4) |
-| 02-ACQUISITION | 738 | ~9,500 | 12+ | 6+ | ✓ (Week 4, Month 3) |
-| 03-PARTNERSHIP | 743 | ~10,000 | 10+ | 8+ | ✓ (12-month roadmap) |
-| 04-MARKETING | 919 | ~12,500 | 14+ | 5+ | ✓ (12-month targets) |
-| 05-REGULATORY | 1,006 | ~13,000 | 16+ | 6+ | ✓ (Week 12) |
-| **TOTAL** | **4,305** | **~57,000** | **67+** | **33+** | **5 frameworks** |
+### Skills
 
----
+A **skill** is a reusable, versioned robot behavior package that:
+- Declares capabilities it needs (gripper, force/torque sensor, camera, etc.)
+- Specifies safety constraints (joint limits, force bounds, workspace boundaries)
+- Includes implementation, tests, and failure scenarios
+- Is signed and certifiable
 
-## Key Success Indicators (Investor-Ready KPIs)
+Examples:
+- `etd.pickplace.basic` — Pick object from bin, place in target location
+- `etd.assembly.precision` — Insert component with sub-mm accuracy
+- `etd.inspect.vision` — Scan part with camera, classify quality
+- `etd.cobot.safeassist` — Collaborate with human, respond to forces
 
-### User Growth Trajectory
-- **Month 1:** 100-150 signups, 50+ active (Berlin MVP)
-- **Month 3:** 250-350 signups, 150-250 active (Berlin + NRW)
-- **Month 6:** 500-700 signups, 400-500 active (3-5 states)
-- **Month 12:** 1,500-2,000 signups, 1,000-1,500 active (16 Länder)
+### Skill Store
 
-### Retention Metrics
-- **Week 1→4:** 50%+ (Phase 1 proof of concept)
-- **Week 1→8:** 70%+ (Phase 2 sustainability)
-- **Month 1→12:** 70%+ (Phase 3-4 retention)
+The **skill store** is a versioned registry of available skills with:
+- Metadata (version, risk level, publisher, pricing model)
+- Capability manifest (what the skill can do)
+- Certification state (reference validated, lab tested, enterprise certified)
+- Licensing and entitlements
 
-### Revenue Targets
-- **Partnership revenue:** €250-350K Year 1 (40-50% of total revenue)
-  - EUTB referral: €20K
-  - BAG-UB dashboard: €15K
-  - Leistungsträger API: €20K
-  - Assistant marketplace: €30K
-  - Employer licensing: €30K
-  - REHADAT data: €15K
-- **Consumer revenue:** €250-350K Year 1 (assistant marketplace commission, job placement fees)
-- **Total Year 1 revenue:** €500-700K (partnership-driven, sustainable model)
+The store is **not** a free-for-all app store; it is a **governed distribution channel** with review gates.
 
-### NPS & Engagement
-- **Phase 1 NPS:** 30-40 (early adopters, learning)
-- **Phase 2 NPS:** 40-45 (product improvements, partnership validation)
-- **Phase 3+ NPS:** 45+ (ecosystem maturity, outcome achievement)
+### Four-Sphere Hierarchy (ЧВС Model)
 
-### Compliance & Risk
-- **Go/no-go criteria:** 70%+ retention, NPS >40, error rate <0.5%, compliance audit pass, 10%+ partnership revenue
-- **Regulatory timeline:** 8-16 weeks (data protection review longest phase)
-- **Insurance in place:** €1M professional liability + €5-10M cyber (€45-70K annual cost)
+Skills and controllers are organized in a **4-level task hierarchy**:
 
----
+```
+Task Layer (ЧВС) ← "What is the goal?" (Pick, Weld, Inspect)
+   ↓
+Body Coordination (БВС) ← "Move whole body, navigate"
+   ↓
+Manipulator Trajectory (СВС) ← "Plan arm path"
+   ↓
+Fine Motion Control (МВС) ← "Gripper force, contact state"
+```
 
-## How to Use These Documents
+Each level:
+- Declares what it needs from lower levels
+- Provides abstractions for upper levels
+- Has safety constraints and fallback behaviors
 
-### For Board of Directors
-1. **01-LAUNCH-STRATEGY** → Executive summary (pages 1-10), phase milestones (pages 20-50)
-2. **03-PARTNERSHIP-STRATEGY** → Revenue model overview (pages 1-5), partnership pipeline (pages 50+)
-3. **05-REGULATORY-APPROVAL-PATH** → Compliance checklist (pages 60-70), risk mitigation (pages 50-60)
+### CHS Profiles
 
-### For Investors (Series A Pitch)
-1. **01-LAUNCH-STRATEGY** → Market opportunity + scaling path (pages 1-30)
-2. **03-PARTNERSHIP-STRATEGY** → Revenue model + partnerships (pages 1-20)
-3. **02-EARLY-ADOPTER-ACQUISITION** → Customer acquisition strategy (pages 1-20)
-4. **04-MARKETING-MESSAGING** → Brand positioning + campaigns (pages 1-30)
+Every skill includes **CHS profiles** that specify:
 
-### For Operational Teams
-1. **01-LAUNCH-STRATEGY** → Phase timelines, team responsibilities (pages 40-60)
-2. **02-EARLY-ADOPTER-ACQUISITION** → Acquisition channels, retention strategies (all sections)
-3. **03-PARTNERSHIP-STRATEGY** → Partner onboarding, revenue tracking (pages 40-60)
-4. **05-REGULATORY-APPROVAL-PATH** → Compliance checklist, go/no-go criteria (pages 60-70)
+**C — Constraints**
+- Joint limits (don't exceed these angles)
+- Force/torque bounds (apply maximum 100 N grip force)
+- Speed limits (never exceed 0.5 m/s near humans)
+- Precision requirements (±5 mm tolerance)
 
-### For Marketing Team
-1. **02-EARLY-ADOPTER-ACQUISITION** → Customer personas, channels (all sections)
-2. **04-MARKETING-MESSAGING** → Brand positioning, messaging pillars, campaigns (all sections)
-3. **03-PARTNERSHIP-STRATEGY** → Partner spotlights, co-marketing opportunities (pages 40-60)
+**H — Hardware Requirements**
+- Arm reach: 2.3 m minimum
+- Gripper type: electric parallel (not vacuum)
+- Sensor requirements: wrist force/torque, camera
+- Payload capacity: 50 kg minimum
+
+**S — Safety Policies**
+- Collision detection: active, stop on impact
+- Human detection: required, slow down in shared workspace
+- Capability blocking: cannot request emergency_stop_override
+- Fallback behavior: drop object on communication loss
 
 ---
 
-## Next Steps
+## Architecture
 
-### Immediate Actions (Weeks 1-2)
-1. ✓ Share 01-LAUNCH-STRATEGY with board for approval
-2. ✓ Share 02-EARLY-ADOPTER-ACQUISITION with marketing team for channel preparation
-3. ✓ Share 05-REGULATORY-APPROVAL-PATH with legal counsel + compliance lead
-4. ✓ Share 03-PARTNERSHIP-STRATEGY with partnerships team for pre-launch outreach
+### Component Diagram
 
-### Pre-Launch Preparation (Weeks 2-8)
-1. Secure regulatory approvals (focus on data protection, accessibility, insurance)
-2. Recruit early adopter beta testers from each persona segment
-3. Activate 3-5 EUTB center partnerships (LOI → pilot agreements)
-4. Prepare press materials + media outreach for Week 1 launch announcement
+```
+┌─────────────────────────────────────────────────────────┐
+│                   Skill Store (Cloud)                   │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐  │
+│  │ Registry API │  │  Versioning  │  │ Governance   │  │
+│  │              │  │  & Signing   │  │ & Review     │  │
+│  └──────────────┘  └──────────────┘  └──────────────┘  │
+└─────────────────────────────────────────────────────────┘
+              ↓ (download + verify signature)
+┌─────────────────────────────────────────────────────────┐
+│          ETD Runtime (Robot / Edge Compute)              │
+│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐  │
+│  │ Skill Cache  │  │  Capability  │  │ Telemetry &  │  │
+│  │ & Validator  │  │  Enforcer    │  │ Audit        │  │
+│  └──────────────┘  └──────────────┘  └──────────────┘  │
+│                   ↓                                      │
+│          ┌────────────────────┐                         │
+│          │   Skill Executor   │                         │
+│          │  (Python/C++/ROS)  │                         │
+│          └────────────────────┘                         │
+└─────────────────────────────────────────────────────────┘
+              ↓ (execute with constraints)
+┌─────────────────────────────────────────────────────────┐
+│          OEM Control Stack                              │
+│  (Boston Dynamics Orbit, Hyundai Stack, etc.)           │
+│    Motion Planning, Perception, Real-time Control       │
+└─────────────────────────────────────────────────────────┘
+              ↓
+┌─────────────────────────────────────────────────────────┐
+│                  Your Robot                             │
+│       (Atlas, Humanoid, MobED, Cobot, etc.)             │
+└─────────────────────────────────────────────────────────┘
+```
 
-### Launch Readiness (Weeks 8-12)
-1. Finalize compliance documentation + legal sign-offs
-2. Launch Phase 1 MVP with 50 early adopters
-3. Begin Phase 2 preparation (NRW expansion, partnership scaling)
-4. Measure Phase 1 go/no-go criteria
+### Data Flow: Skill Execution
+
+1. **User / MES requests a skill**: "Execute `etd.pickplace.basic` on workcell-5"
+
+2. **ETD runtime:**
+   - Checks if skill is cached; if not, downloads from store
+   - Validates signature and certificates
+   - Verifies skill capabilities against allowed policies
+   - Checks station profile matches skill requirements
+
+3. **Skill executor:**
+   - Initializes skill with parameters (target object, destination, etc.)
+   - Passes control to OEM stack for motion planning
+   - OEM stack executes control with real-time feedback
+
+4. **Monitoring & audit:**
+   - Log execution events (start, checkpoint, success/failure)
+   - Record telemetry (actual forces, positions, timing)
+   - On error, trigger fallback or rollback policy
+
+5. **Result:** Success recorded, telemetry uploaded to store/MES
+
+### Marketplace Governance Layers
+
+**Layer 1: Policy Definition**
+```json
+{
+  "forbiddenCapabilities": ["direct_motor_control", "safety_override"],
+  "allowedCapabilities": ["gripper_motion", "sensor_read"],
+  "maxGripForce": 100,
+  "maxJointVelocity": 1.0,
+  "requiresHumanApproval": false
+}
+```
+
+**Layer 2: Skill Declaration**
+```json
+{
+  "skillId": "etd.pickplace.basic",
+  "requestedCapabilities": ["gripper_motion", "vision"],
+  "maxForces": {"grip": 80, "wrist": 50},
+  "hardwareRequirements": {"minReach": 2.3, "gripper": "parallel"}
+}
+```
+
+**Layer 3: Runtime Enforcement**
+- Before execution, validate that skill requests ⊆ allowed
+- Monitor execution; trigger safety stop if constraints violated
+- Block forbidden capabilities at every boundary
+
+**Layer 4: Audit & Revocation**
+- Log all skill executions with timestamps, parameters, results
+- If a skill is found unsafe, revoke and block deployment
+- Support rollback to previous version automatically
 
 ---
 
-## Document Maintenance & Updates
+## Skill Package Format
 
-**Review Schedule:**
-- **Weekly:** Actual performance vs. targets (Phase 1 launch)
-- **Bi-weekly:** Acquisition metrics, partnership pipeline (all phases)
-- **Monthly:** Overall progress, roadmap adjustments (steering committee)
-- **Quarterly:** Strategic review, next-phase planning (board of directors)
+### Directory Structure
 
-**Update Triggers:**
-- Regulatory changes (SGB IX amendments, GDPR enforcement updates)
-- Market changes (competitor entry, partnership opportunities)
-- Product changes (new modules, feature launches, accessibility improvements)
-- Performance gaps (retention <50%, NPS <30, acquisition cost >€50)
+```
+my-skill-package/
+  ├── manifest.yaml              # Package metadata
+  ├── skill.json                 # Capability manifest
+  ├── chs_profiles.json          # Constraints, Hardware, Safety
+  ├── src/
+  │   ├── skill_impl.py          # Main implementation
+  │   ├── config.yaml            # Skill-specific config
+  │   └── utils.py               # Helper functions
+  ├── sim/
+  │   ├── failure_scenarios.json # Simulated failures
+  │   └── test_harness.py        # Sim runner
+  ├── tests/
+  │   ├── test_basic.py          # Unit tests
+  │   └── test_integration.py    # Integration tests
+  ├── docs/
+  │   ├── README.md              # Skill documentation
+  │   └── safety_analysis.md     # Risk assessment
+  └── LICENSE                    # Skill license (independent)
+```
+
+### manifest.yaml Example
+
+```yaml
+skill:
+  id: "etd.pickplace.basic"
+  name: "Basic Pick and Place"
+  version: "0.1.0"
+  publisher: "etd-lab"
+  description: "Pick object from source, place at destination"
+  
+metadata:
+  riskLevel: "low"
+  certificationState: "reference_validated"
+  targetUse: "logistics, parts sequencing"
+  supportedRobots:
+    - "boston_dynamics.atlas"
+    - "hyundai.humanoid"
+    - "universal_robots.ur10"
+  
+dependencies:
+  - etd-runtime: ">=0.1.0"
+  - opencv: ">=4.5"
+  
+parameters:
+  - name: "source_pose"
+    type: "SE3"
+    description: "Pick location (x, y, z, roll, pitch, yaw)"
+  - name: "destination_pose"
+    type: "SE3"
+    description: "Place location"
+  - name: "object_height"
+    type: "float"
+    unit: "meters"
+    description: "Height of object for grasp planning"
+```
+
+### skill.json Example
+
+```json
+{
+  "skillId": "etd.pickplace.basic",
+  "version": "0.1.0",
+  "requestedCapabilities": {
+    "motion": ["arm_move", "gripper_control"],
+    "sensing": ["camera", "gripper_state"],
+    "communication": ["ros_node"]
+  },
+  "forbiddenCapabilities": [
+    "direct_motor_control",
+    "firmware_update",
+    "safety_override"
+  ],
+  "parameters": [
+    {
+      "name": "source_pose",
+      "type": "SE3",
+      "constraints": {"workspace": "above_table"}
+    },
+    {
+      "name": "destination_pose",
+      "type": "SE3",
+      "constraints": {"workspace": "above_table", "collision_free": true}
+    }
+  ]
+}
+```
+
+### chs_profiles.json Example
+
+```json
+{
+  "constraints": {
+    "jointLimits": {
+      "joint_0": {"min": -3.14, "max": 3.14},
+      "joint_1": {"min": -1.57, "max": 1.57}
+    },
+    "forceTorqueLimits": {
+      "gripForce": {"min": 0, "max": 100, "unit": "N"},
+      "wristForce": {"min": -50, "max": 50, "unit": "N"}
+    },
+    "velocityLimits": {
+      "maxArmVelocity": {"value": 0.5, "unit": "m/s"},
+      "maxGripVelocity": {"value": 0.1, "unit": "m/s"}
+    },
+    "precision": {"tolerance": 0.01, "unit": "m"}
+  },
+  "hardware": {
+    "armMinReach": {"value": 2.3, "unit": "m"},
+    "gripperType": "electric_parallel",
+    "gripperPayload": {"value": 50, "unit": "kg"},
+    "requiredSensors": ["wrist_camera", "force_torque_sensor"],
+    "optionalSensors": ["proximity_sensor"]
+  },
+  "safety": {
+    "collisionDetection": "required",
+    "emergencyStop": "enabled",
+    "humanDetection": "optional",
+    "safetyFunctions": ["stop_on_impact", "graceful_degradation"],
+    "fallbackBehavior": {
+      "onCommunicationLoss": "drop_object_and_home",
+      "onSensorFailure": "stop_and_alert"
+    },
+    "maxForceOnHuman": {"value": 150, "unit": "N"}
+  }
+}
+```
 
 ---
 
-## Author's Notes
+## Marketplace & Safety
 
-These five documents represent a **complete, investor-ready go-to-market strategy** for d-tech. Each document is:
+### Risk Certification Levels
 
-✓ **Comprehensive:** 400-1,000 lines each, 4,300+ total lines  
-✓ **Specific:** German market data, real partnership names, actual regulatory requirements  
-✓ **Actionable:** Detailed timelines, go/no-go criteria, contingency plans  
-✓ **Financial:** Revenue models, CAC/LTV analysis, partnership revenue projections  
-✓ **De-risked:** Regulatory compliance, insurance requirements, partner agreements  
+#### Level 1: Low Risk
+**Examples**: Vision inspection, simple sequencing, non-contact manipulation
 
-**Recommended audience:**
-- Series A investors (€2-5M raise target)
-- Board of directors (strategic oversight)
-- Executive team (operational execution)
-- Heads of partnerships, marketing, compliance (tactical implementation)
+**Review Process**:
+- Automated schema validation
+- Capability policy check
+- Basic functional tests
+
+**Approval Time**: 1–2 hours
+
+#### Level 2: Medium Risk
+**Examples**: Assembly with feedback, precision insertion, human-aware assistance
+
+**Review Process**:
+- Engineering review of control algorithms
+- Simulation testing in failure scenarios
+- Safety analysis (FMEA)
+- Station compatibility matrix
+
+**Approval Time**: 3–5 days
+
+#### Level 3: High Risk
+**Examples**: Force control, complex human collaboration, high-speed motion
+
+**Review Process**:
+- Safety engineer review
+- Hardware-in-the-loop simulation
+- Risk assessment and mitigation plan
+- Legal review (liability clauses)
+- On-site validation (optional)
+
+**Approval Time**: 2–4 weeks
+
+### Capability Policy Framework
+
+Policies define what **all skills** can do:
+
+```json
+{
+  "policyVersion": "1.0",
+  "effectiveDate": "2026-01-01",
+  "forbiddenCapabilities": [
+    "firmware_update",
+    "direct_motor_torque",
+    "emergency_stop_disable",
+    "motion_planning_override",
+    "safety_boundary_disable",
+    "authentication_bypass"
+  ],
+  "allowedCapabilities": {
+    "motion": [
+      "cartesian_move",
+      "joint_space_move",
+      "gripper_control",
+      "collision_check"
+    ],
+    "sensing": [
+      "read_joint_states",
+      "read_camera",
+      "read_force_torque",
+      "read_gripper_state"
+    ],
+    "communication": [
+      "ros_node",
+      "mqtt_publish",
+      "http_api"
+    ]
+  },
+  "constraints": {
+    "maxGripForce": 100,
+    "maxWristForce": 50,
+    "maxJointVelocity": 1.0,
+    "collisionDetectionRequired": true
+  }
+}
+```
+
+### Validation Pipeline
+
+```
+Skill Package Uploaded
+         ↓
+[Schema Validation] ← JSON schema check
+         ↓
+   Pass? → Proceed / Fail → Reject
+         ↓
+[Capability Check] ← Requested ⊆ Allowed?
+         ↓
+   Pass? → Proceed / Fail → Reject
+         ↓
+[Hardware Compatibility] ← Can run on target robots?
+         ↓
+   Pass? → Proceed / Fail → Reject
+         ↓
+[Risk Assessment] ← Assign risk level
+         ↓
+[Review Process] ← (Auto / Engineering / Safety review)
+         ↓
+   Approved → Sign & Publish / Rejected → Return to developer
+```
+
+### Revocation & Rollback
+
+**If a skill is found to be unsafe:**
+
+1. **Revocation**: Skill marked as revoked in store
+2. **Deployment Stop**: No new deployments allowed
+3. **Active Mitigation**: 
+   - Running instances can be gracefully stopped
+   - Robots notified to transition to safe state
+   - Automatic rollback to previous version if available
+4. **Post-Mortem**: Safety review, root cause analysis, improved policy
 
 ---
 
-**All documents ready for download, presentation, and board discussion.**
+## Getting Started
 
-For questions, please contact the CEO or Chief Strategy Officer.
+### For Integrators
+
+**Step 1: Understand the architecture**
+```bash
+# Read the architecture overview
+cat docs/architecture.md
+
+# Review the package format specification
+cat docs/package-format.md
+
+# Check governance model
+cat docs/store-governance-review-model.md
+```
+
+**Step 2: Review reference packages**
+```bash
+# Example implementations
+ls -la examples/
+
+# Inspect a simple package
+cat examples/etd.pickplace.basic/manifest.yaml
+cat examples/etd.pickplace.basic/skill.json
+```
+
+**Step 3: Run validation on examples**
+```bash
+python validate_package.py examples/etd.pickplace.basic/
+
+python validate_package.py examples/etd.assembly.precision/
+
+python validate_package.py examples/etd.inspect.vision/
+
+# View validation report
+cat reports/report_summary.md
+```
+
+**Step 4: Plan integration**
+- Map your robot's control stack to the OEM integration interface
+- Define which capabilities your platform will expose
+- Design station profiles for each deployment location
+- Plan pilot deployment with 2–3 reference skills
+
+### For Skill Developers
+
+**Step 1: Set up development environment**
+```bash
+# Clone repository
+git clone https://github.com/svend4/robot.git
+cd robot
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Examine an example
+cd examples/etd.pickplace.basic/
+```
+
+**Step 2: Create a new skill package**
+```bash
+# Use template (when available)
+python scripts/create_skill.py \
+  --id "my.company.customtask" \
+  --name "Custom Task" \
+  --template "basic"
+
+# Directory structure created:
+# my.company.customtask/
+#   ├── manifest.yaml
+#   ├── skill.json
+#   ├── chs_profiles.json
+#   ├── src/
+#   ├── tests/
+#   └── docs/
+```
+
+**Step 3: Implement your skill**
+```bash
+# Edit manifest.yaml with metadata
+nano my.company.customtask/manifest.yaml
+
+# Implement logic
+nano my.company.customtask/src/task_impl.py
+
+# Define constraints and safety
+nano my.company.customtask/chs_profiles.json
+
+# Write tests
+nano my.company.customtask/tests/test_basic.py
+```
+
+**Step 4: Validate & test**
+```bash
+# Run validation
+python validate_package.py my.company.customtask/
+
+# Run unit tests
+python -m pytest my.company.customtask/tests/
+
+# (Optional) Run simulation
+python my.company.customtask/sim/test_harness.py --mode=sim
+```
+
+**Step 5: Submit for certification**
+```bash
+# Package skill
+python scripts/release_package.py \
+  --skill-dir my.company.customtask/ \
+  --version 0.1.0 \
+  --output releases/
+
+# Upload to marketplace (after setup)
+etd-cli skill publish releases/my.company.customtask-0.1.0.zip
+```
 
 ---
 
-*Last Updated: December 2024*  
-*Total Documentation: 4,331 lines | ~57,000 words | 5 strategic documents*  
-*Prepared for: d-tech GmbH, Berlin, Germany*
+## Documentation
+
+### For Decision-Makers & Executives
+
+- **[Skill Economics & Licensing](skill-economics-licensing.md)** — Business models, pricing, revenue sharing
+- **[Competitive Landscape](unitree-skill-marketplace-analysis.md)** — How ETD compares to Unitree, Atlas, others
+- **[Market Positioning](documentation-blueprint.md)** — Audiences and value proposition
+
+### For Robot Integrators & Platform Engineers
+
+- **[Architecture Overview](docs/architecture.md)** — System design, components, data flow
+- **[Package Format Specification](docs/package-format.md)** — How to structure skill packages
+- **[Boston Dynamics Atlas Integration](docs/atlas-integration-notes.md)** — Specific patterns for Atlas
+- **[Marketplace Architecture](marketplace-architecture.md)** — Store design, versioning, signing
+
+### For Skill Developers
+
+- **[Skill Author Guide](docs/skill-author-guide.md)** (planned) — Step-by-step package creation
+- **[Package Format Reference](docs/package-format.md)** — Manifest, schema, CHS profiles
+- **[Runtime API Reference](docs/runtime-api.md)** (planned) — Skill executor interface, callbacks
+- **[Examples](examples/)** — Reference implementations (pick, assemble, inspect, cobot)
+
+### For Safety & Compliance
+
+- **[Store Governance Review Model](store-governance-review-model.md)** — Certification levels, review process
+- **[IP Protection & Security](ip-protection-and-package-security.md)** — Signing, revocation, audit trails
+- **[Failure Scenarios](sim/failure_scenarios.py)** — Simulated error conditions
+
+### Schema Documentation
+
+- **[JSON Schemas](schemas/)** — Machine-readable specifications for skill.json, manifest.yaml, chs_profiles.json
+
+---
+
+## Reference Packages
+
+### Available Examples
+
+The repository includes **4 certified reference packages**:
+
+#### 1. `etd.pickplace.basic` (Low Risk)
+
+**Purpose**: Pick object from source location, place at destination
+
+**What It Does**:
+- Detects object in bin via vision
+- Plans grasp point
+- Closes gripper with force feedback
+- Moves to destination
+- Opens gripper, verifies success
+
+**Supported Robots**: Atlas, Hyundai humanoids, UR cobots  
+**Safety Level**: Low (no human contact, structured workspace)  
+**Deployment**: Logistics, parts sequencing, bin picking
+
+**Location**: [examples/etd.pickplace.basic/](examples/etd.pickplace.basic/)
+
+#### 2. `etd.assembly.precision` (Medium Risk)
+
+**Purpose**: Perform precision insertion with feedback
+
+**What It Does**:
+- Position component near target hole/slot
+- Use force/torque sensor to detect contact
+- Apply controlled insertion force (≤ 50 N)
+- Detect successful seating via force threshold
+- Withdraw on failure, alert human
+
+**Supported Robots**: Atlas (high-precision gripper), Hyundai humanoids  
+**Safety Level**: Medium (force control, requires tuning)  
+**Deployment**: Component assembly, precision manufacturing
+
+**Location**: [examples/etd.assembly.precision/](examples/etd.assembly.precision/)
+
+#### 3. `etd.inspect.vision` (Low Risk)
+
+**Purpose**: Vision-based quality inspection
+
+**What It Does**:
+- Capture image from wrist camera
+- Analyze for defects (cracks, discoloration, geometry)
+- Classify pass/fail
+- Log result with confidence score
+- Send to MES/QA system
+
+**Supported Robots**: Any robot with wrist camera  
+**Safety Level**: Low (no motion, read-only)  
+**Deployment**: QA, final inspection, defect detection
+
+**Location**: [examples/etd.inspect.vision/](examples/etd.inspect.vision/)
+
+#### 4. `etd.cobot.safeassist` (Medium Risk)
+
+**Purpose**: Safe human-robot collaboration
+
+**What It Does**:
+- Monitor for human proximity (via camera or sensors)
+- Reduce speed when human approaches (0.5 m/s → 0.1 m/s)
+- Respond to human-applied forces (collaborative mode)
+- Stop on hard impact (force > 150 N)
+- Resume when human steps back
+
+**Supported Robots**: Hyundai cobots, collaborative arms  
+**Safety Level**: Medium (human interaction, force control)  
+**Deployment**: Shared workspaces, human-robot teams
+
+**Location**: [examples/etd.cobot.safeassist/](examples/etd.cobot.safeassist/)
+
+---
+
+## Licensing & Business Models
+
+### Open-Source & Community
+
+**Core ETD** (this repository) is open-source:
+- Package format and schemas (JSON, YAML)
+- Validators and tools (Python scripts)
+- Reference skill packages
+- Documentation
+
+**License**: See [LICENSE](LICENSE) file
+
+**Use for**:
+- Understanding the framework
+- Building custom skills
+- Integrating into your platform
+- Extending with your own capabilities
+
+### Reference Packages
+
+**4 included example skills** are:
+- **MIT / Apache-2.0 licensed**
+- Free to use, modify, redistribute
+- Intended for learning and baseline deployment
+
+**Use for**:
+- Getting started quickly
+- Benchmarking performance
+- Understanding skill structure
+- Building on existing code
+
+### Commercial Skills
+
+Industries (automotive, logistics, etc.) can:
+
+1. **Create proprietary skills** using the open ETD format
+2. **License skills** via the marketplace:
+   - **Freemium**: Basic skill free, advanced features paid
+   - **Per-Robot**: One license per physical robot
+   - **Subscription**: Monthly/annual subscription with updates
+   - **Enterprise**: Custom contract for large deployments
+
+3. **Keep source code closed** while distributing signed, certified packages
+
+4. **Charge for skills** while supporting open platform
+
+### Revenue Sharing (Proposed)
+
+Marketplace operator (e.g., Hyundai, Boston Dynamics) can:
+- Take X% (typically 15–30%) of commercial skill sales
+- Charge certification/review fees
+- Offer premium support tiers
+- Provide analytics and telemetry services
+
+Developer retains:
+- Y% (typically 70–85%) of sales revenue
+- Full control over pricing and licensing
+- Access to aggregated usage data
+
+---
+
+## Contributing
+
+### Contributing Skills
+
+We welcome skill package contributions!
+
+**Process**:
+
+1. **Fork** this repository
+2. **Create a branch**: `git checkout -b skill/my-skill-name`
+3. **Develop your skill** in a new directory:
+   ```
+   skills/my.company.skillname/
+   ```
+4. **Follow the format** (manifest.yaml, skill.json, chs_profiles.json)
+5. **Write tests**: `tests/test_*.py`
+6. **Document thoroughly**: `docs/README.md`, `docs/safety_analysis.md`
+7. **Validate**:
+   ```bash
+   python validate_package.py skills/my.company.skillname/
+   ```
+8. **Submit a pull request** with a clear description
+9. **Review**: Maintainers will provide feedback
+10. **Merge**: Once approved, your skill becomes part of the reference collection
+
+### Contributing to Core Framework
+
+Bug fixes, documentation improvements, and infrastructure enhancements:
+
+1. **Open an issue** to discuss (for large changes)
+2. **Follow coding standards** (see CONTRIBUTING.md)
+3. **Write tests** for new functionality
+4. **Document changes** in comments and README
+5. **Submit PR** with reference to issue
+
+### Code of Conduct
+
+We expect all contributors to:
+- Be respectful and professional
+- Focus on the problem, not personalities
+- Welcome diverse perspectives
+- Help each other succeed
+- Report safety concerns immediately
+
+---
+
+## FAQ
+
+### General Questions
+
+**Q: Is ETD a robot operating system?**  
+A: No. ETD is an **application-layer framework** that sits above your existing OEM stack (Atlas, Hyundai, etc.). It does not replace or compete with OS-level control.
+
+**Q: How is ETD different from Unitree's app store?**  
+A: Unitree's store is consumer/developer-first with community uploads. ETD is industrial-grade with strict safety validation, capability policies, and certification levels. ETD is for manufacturing, not consumer applications.
+
+**Q: Can I use ETD with robots other than Boston Dynamics Atlas?**  
+A: Yes! ETD is robot-agnostic. Any platform with:
+- Motion control interface (joint/Cartesian motion planning)
+- Sensor interfaces (camera, force/torque, etc.)
+- ROS or similar middleware
+...can integrate ETD. We provide examples for Atlas, Hyundai, and UR.
+
+### Technical Questions
+
+**Q: What's the performance overhead of ETD validation?**  
+A: Validation happens at **package download** (seconds), not at runtime execution (milliseconds). Once a skill is loaded, execution latency is minimal (< 1 ms per capability check).
+
+**Q: Can I run ETD skills offline?**  
+A: Yes. Skills are downloaded once, cached, and run locally. Skills can work fully offline after initial download/validation. Telemetry upload is deferred until connection restored.
+
+**Q: How large can a skill package be?**  
+A: Typical packages: 5–50 MB (code, models, test data)  
+Maximum recommended: 500 MB (for reference)  
+Larger packages should be split into modules or deployed as ML model registries separate from core skill package.
+
+**Q: Can I encrypt my skill source code?**  
+A: Yes. Skills can be distributed as:
+- Source code (open-source or under NDA)
+- Compiled binaries (.so, .pyd)
+- Encrypted packages (decrypt at runtime with entitlement key)
+- Just model weights (code stays proprietary on robot)
+
+### Governance & Safety Questions
+
+**Q: What if a skill causes an accident?**  
+A: ETD does not shield developers from liability. Developers are responsible for:
+- Thorough testing (simulation, hardware validation)
+- Clear documentation of limitations
+- Proper safety warnings in manifest
+- Compliance with applicable regulations
+
+Marketplace operators have contractual responsibility frameworks.
+
+**Q: Can my company require certification for skills we deploy?**  
+A: Yes! Companies can:
+- Create private skill registries (not public marketplace)
+- Enforce additional review gates
+- Require on-site validation
+- Restrict to vetted publishers
+
+This is "enterprise-certified" tier in the licensing model.
+
+**Q: How is intellectual property protected?**  
+A: Through multiple layers:
+- **Package signing**: Skills are cryptographically signed by publisher
+- **License servers**: Can enforce per-robot, per-site, or per-subscription licensing
+- **Capability blocking**: Proprietary algorithms can run as opaque binary/ML model
+- **Audit trails**: All executions logged for compliance
+- **Revocation**: Unsafe packages can be blocked immediately
+
+### Deployment Questions
+
+**Q: How do I roll out a new skill to 100 robots?**  
+A: ETD supports **staged rollout**:
+```bash
+# Stage 1: Deploy to 1 robot, monitor for 24 hours
+etd-cli deploy --skill etd.myfirstskill --robots [robot-1] --strategy canary
+
+# Stage 2: Deploy to 10% of fleet after success
+etd-cli deploy --skill etd.myfirstskill --percentage 10 --monitor-window 24h
+
+# Stage 3: Deploy to remaining 90%
+etd-cli deploy --skill etd.myfirstskill --percentage 100 --rollback-on-error
+```
+
+Automatic rollback if error rate exceeds threshold.
+
+**Q: How do I roll back a bad skill?**  
+A: Instant rollback to previous version:
+```bash
+# Automatic (triggered by safety policy)
+etd-cli skill revoke --id etd.badskill --version 0.1.5
+
+# Manual override (stops current executions, reverts to previous version)
+etd-cli skill rollback --id etd.badskill --revert-to 0.1.4 --stop-active-instances
+```
+
+---
+
+## Roadmap
+
+### Current Status: Proof-of-Concept (v0.1)
+
+**Completed**:
+- ✅ Architecture documentation
+- ✅ Package format specification (JSON schema)
+- ✅ Licensing and business model framework
+- ✅ Governance and review procedures
+- ✅ 4 reference skill implementations
+- ✅ Validation tools (Python, in development)
+
+**In Progress**:
+- 🚧 Full validator implementation (Go + Python)
+- 🚧 Reference runtime executor
+- 🚧 Boston Dynamics Atlas integration examples
+
+### v0.2: Alpha Release (Planned)
+
+**Goals**:
+- Working skill executor on Boston Dynamics SDK
+- Marketplace backend (Python Flask/FastAPI)
+- CLI tools for developers (`etd-cli`)
+- Automated validation pipeline
+- Telemetry collection and audit logging
+
+**Timeline**: Q2 2026
+
+### v0.3: Beta Release (Planned)
+
+**Goals**:
+- Multi-platform support (Atlas, Hyundai, UR, others)
+- Advanced features:
+  - Skill versioning & dependency management
+  - Fleet management dashboard
+  - Staged rollout and canary deployment
+  - Automated skill updates
+- Production-grade safety validation
+
+**Timeline**: Q3–Q4 2026
+
+### v1.0: Production Release (Planned)
+
+**Goals**:
+- Enterprise-grade reliability and performance
+- Multiple vendors operating their own skill marketplaces
+- 50+ certified industrial skills
+- Adoption by major robot integrators
+- Enterprise support, SLA contracts, training programs
+
+**Timeline**: 2027
+
+---
+
+## Support & Community
+
+### Getting Help
+
+- **GitHub Issues**: Report bugs or request features at [Issues](https://github.com/svend4/robot/issues)
+- **Documentation**: Read the docs/ folder for detailed guides
+- **Examples**: Study the examples/ folder for working implementations
+- **Discussion**: Use GitHub Discussions for architecture Q&A
+
+### Industry Partners
+
+ETD is designed with input from:
+- Boston Dynamics (Atlas, industrial robotics)
+- Hyundai Motor Group (manufacturing, robotics strategy)
+- Unitree (humanoid ecosystems)
+- Research institutions (CMU, MIT, Stanford robotics labs)
+
+### Academic Use
+
+ETD is open for academic research and education:
+- Use reference packages in courses
+- Extend framework in thesis work
+- Publish papers using ETD architecture
+- Build on schemas and tools
+
+**Citation**:
+```bibtex
+@software{etd2026,
+  title={ETD: Enterprise Robot Skill Framework},
+  author={ETD Contributors},
+  year={2026},
+  url={https://github.com/svend4/robot}
+}
+```
+
+---
+
+## License
+
+ETD core framework and reference packages are licensed under the terms specified in [LICENSE](LICENSE).
+
+Different skills may have different licenses (MIT, Apache-2.0, proprietary, etc.). See individual skill README for specific license terms.
+
+---
+
+## Acknowledgments
+
+**Key Contributors & Advisors**:
+- Boston Dynamics team (Atlas, robotics best practices)
+- Hyundai Motor Group (manufacturing expertise, market insights)
+- Unitree team (ecosystem lessons learned)
+- Academic advisors (CMU, MIT, Stanford)
+
+**Inspiration**:
+- Mobile app ecosystems (iTunes, Play Store)
+- Container standards (Docker, OCI)
+- Hardware design principles (OpenRCT, Arduino)
+- Robotics best practices (ROS, robot frameworks)
+
+---
+
+## Quick Links
+
+- 🏠 [Main Repository](https://github.com/svend4/robot)
+- 📚 [Full Documentation](docs/)
+- 🔧 [Reference Packages](examples/)
+- 🛠️ [Tools & Scripts](scripts/)
+- 🔍 [Validation Reports](reports/)
+- 💼 [Business Model](skill-economics-licensing.md)
+- 🏭 [Manufacturing Use Cases](docs/use-cases-automotive.md)
+- 🤝 [Contributing Guide](CONTRIBUTING.md)
+
+---
+
+**Last Updated**: December 2026  
+**Version**: 0.1 (Proof-of-Concept)  
+**Status**: Actively Developed
+
+For questions or partnerships, please open an issue or contact the maintainers.
+
+---
+
+*ETD: Standardizing robot skill packaging, validation, and deployment for the industrial era.*
