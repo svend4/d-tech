@@ -1,0 +1,10 @@
+# Competitive Analysis Template (Excel)
+
+This is a placeholder. Actual .xlsx file should contain:
+- Competitor comparison columns:
+  - Company Name
+  - Price
+  - Features
+  - Strengths
+  - Weaknesses
+  - Market Position

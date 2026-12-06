@@ -1,0 +1,12 @@
+# Pitch Deck Template (PowerPoint)
+
+This is a placeholder. Actual .pptx file should contain:
+- Slide 1: Title Slide
+- Slide 2: Problem
+- Slide 3: Solution
+- Slide 4: Market
+- Slide 5: Business Model
+- Slide 6: Team
+- Slide 7: Traction
+- Slide 8: Financials
+- Slide 9: Call to Action

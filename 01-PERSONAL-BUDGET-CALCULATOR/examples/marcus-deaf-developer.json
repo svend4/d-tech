@@ -1,0 +1,352 @@
+{
+  "case_study": {
+    "title": "Marcus - Deaf Software Developer, Hamburg",
+    "version": "1.0",
+    "created": "2024-12-06"
+  },
+  "personal_profile": {
+    "name": "Marcus",
+    "age": 42,
+    "gender": "Male",
+    "location": {
+      "city": "Hamburg",
+      "laender": "HH",
+      "zip": "20095"
+    },
+    "disability": {
+      "type": "Deaf (congenital, profound bilateral sensorineural hearing loss)",
+      "severity_grade": "C",
+      "disability_percentage": 100,
+      "medical_assessment_date": "2023-10-20",
+      "medical_assessment_valid_until": "2025-10-20",
+      "assessment_authority": "Audiologie Klinik Universitätsklinikum Hamburg"
+    },
+    "work_status": {
+      "employment_type": "Full-time employed",
+      "employer": "SAP Deutschland SE",
+      "job_title": "Senior Software Developer",
+      "weekly_hours": 40,
+      "work_location": "Office + Remote hybrid (40/60)",
+      "monthly_income_gross": 6000,
+      "monthly_income_net": 4200,
+      "employment_start_date": "2015-07-01",
+      "industry": "Enterprise Software"
+    }
+  },
+  "needs_assessment": {
+    "total_monthly_needs": 2315.0,
+    "needs": [
+      {
+        "need_id": "interp_001",
+        "type": "Sign Language Interpreter",
+        "description": "German Sign Language (DGS) interpreter for work meetings and coordination",
+        "category": "Communication Support",
+        "hours_per_week": 10,
+        "hourly_rate": 50.0,
+        "monthly_cost": 2165.0,
+        "cost_calculation": "10 hours/week × €50/hour × 4.33 weeks/month = €2,165",
+        "priority": "Critical",
+        "justification": "Marcus leads a team of 5 developers. Regular meetings with team and management require real-time interpretation. Interpreters are essential for: (a) daily team standups, (b) requirement discussions with product managers, (c) performance reviews, (d) emergency communications",
+        "funding_source": "Personal Budget (SGB IX)",
+        "examples": [
+          "Monday standups: 1 hour with interpreter",
+          "Wednesday code review meeting: 1 hour with interpreter",
+          "Friday architecture discussion: 1 hour with interpreter",
+          "Ad-hoc meetings: 7 hours/week average spread throughout week"
+        ],
+        "market_rate_justification": "€50/hour is standard market rate for certified DGS interpreters in Hamburg. Professional interpreters typically require: (a) specialized IT/software vocabulary training, (b) commitment to confidentiality agreements, (c) availability during business hours"
+      },
+      {
+        "need_id": "tech_002",
+        "type": "Communication Technology",
+        "description": "Captioning software and visual alert systems for work environment",
+        "category": "Technology",
+        "hours_per_week": null,
+        "hourly_rate": null,
+        "monthly_cost": 150.0,
+        "cost_calculation": "CART (Communication Access Realtime Translation) or live captioning service: €100/month. Visual notification system (flashing lights for phone/alerts): €30/month. Subtitling for internal training videos: €20/month. Total: €150/month",
+        "priority": "Important",
+        "justification": "Marcus needs alternative to verbal communication for: (a) phone calls (via video relay service), (b) emergency alerts (visual only), (c) training materials (must be captioned), (d) written communication backup when interpreters not available",
+        "funding_source": "Personal Budget (SGB IX)",
+        "equipment_details": {
+          "cart_service": "Live captioning via CART service provider (€100/month subscription)",
+          "visual_alerts": "Smart notification system (flashing lights) for desk phone and emergency alerts (€200 one-time, amortized)",
+          "video_relay_service": "For rare phone calls (€0 as employer provides, but noted as need)",
+          "training_captioning": "Internal HR/training materials must be captioned (€20/month average)"
+        }
+      }
+    ]
+  },
+  "budget_calculation": {
+    "laender_code": "HH",
+    "base_allowance": 380,
+    "disability_severity_multiplier": 1.5,
+    "work_status_multiplier": 1.0,
+    "step_1_base_allowance": "€380 (Hamburg rate)",
+    "step_2_severity": "Deaf = minimum 1.5 multiplier (overrides Grade C = 1.5). Marcus is Grade C, deaf → 1.5",
+    "step_3_work_status": "Employed full-time 40 hrs/week = 1.0 multiplier",
+    "step_4_base_budget": "€380 × 1.5 × 1.0 = €570/month",
+    "step_5_needs_total": "€2,165 + €150 = €2,315/month",
+    "step_6_total_budget": "€570 + €2,315 = €2,885/month",
+    "step_7_income_adjustment": "Monthly income €6,000 (gross) triggers maximum 20% reduction: €2,885 × 0.80 = €2,308/month. However, Marcus can appeal income reduction as interpreter costs are essential for work.",
+    "step_8_laender_maximum": "Hamburg maximum: €3,200/month. Marcus's €2,885 is within limits.",
+    "final_calculated_budget": 2885.0,
+    "final_approved_budget": 2885.0,
+    "approval_likelihood": 0.90,
+    "approval_likelihood_explanation": "90% approval likelihood because: (1) Deaf status is unambiguous (Grade C minimum 1.5), (2) Interpreter costs are well-documented market rate, (3) Team leadership role clearly justifies communication support need, (4) Medical documentation current and clear, (5) Minor risk: High income may trigger review or reduction request, but can be appealed"
+  },
+  "legal_justification": {
+    "applicable_laws": [
+      "§ 29 SGB IX - Personal budget (Persönliches Budget)",
+      "§ 33 SGB IX - Personal assistance (includes communication support)",
+      "§ 1 SGB IX - Right to participation",
+      "§ 185-194 SGB IX - Employer obligations for workplace accessibility",
+      "AGG (Allgemeines Gleichbehandlungsgesetz) - Anti-discrimination law"
+    ],
+    "justification_text": "Marcus qualifies for personal budget under § 29 SGB IX because: (1) He has recognized disability (100%, Grade C Deaf), (2) He requires specialized communication support for work participation in leadership role, (3) The needs are individualized and cannot be met through standard employment accommodations alone (employer cannot unilaterally provide interpreters). The allocated budget of €2,885/month enables him to: (a) participate fully in employment including leadership responsibilities, (b) maintain professional communication with team and management, (c) exercise his right to self-determination and equal participation in workplace (§ 1 SGB IX).",
+    "cost_justification": {
+      "interpreters": {
+        "necessity": "Deaf people cannot access spoken communication without interpretation; this is not optional accommodation but fundamental requirement for work",
+        "market_rate": "€40-60/hour for certified DGS (German Sign Language) interpreters in Hamburg",
+        "marcus_rate": "€50/hour (standard market rate)",
+        "weekly_hours": "10 hours for person in leadership role with frequent meetings. Industry standard.",
+        "regulatory_basis": "§ 33 SGB IX provides for communication support; § 185 SGB IX requires employer to provide \"reasonable accommodations\" which include communication access",
+        "employer_role": "SAP provides standard workplace accommodations (accessible meetings, written agendas); personal budget covers interpretation costs"
+      },
+      "technology": {
+        "necessity": "Visual alert systems are essential for deaf person to receive emergency/urgent notifications",
+        "market_rate": "€100-150/month for comprehensive visual notification system",
+        "marcus_rate": "€150/month (includes CART backup, visual alerts, training captioning)",
+        "regulatory_basis": "§ 29 SGB IX includes technology enabling work participation and workplace communication"
+      }
+    },
+    "income_reduction_appeal": "While Marcus's gross income (€6,000) would normally trigger maximum 20% reduction (€2,308/month), he may appeal on grounds that: (1) Interpreter costs are non-negotiable professional requirement (not optional support), (2) High income reflects technical skill value, not ability to absorb disability costs, (3) Interpreter services benefit entire team (team productivity), not just Marcus"
+  },
+  "approval_process": {
+    "timeline": "4-8 weeks (standard Hamburg SGB IX processing)",
+    "steps": [
+      {
+        "step": 1,
+        "action": "Gather documentation",
+        "timeline": "Week 0",
+        "documents_needed": [
+          "Medical assessment (Schwerbehindertenausweis - disability card)",
+          "Audiological report (proving profound deafness)",
+          "Employment contract",
+          "Pay slips (3 recent)",
+          "Quote from certified DGS interpreter service (Hamburg)",
+          "Quote for CART service provider (captioning)",
+          "Quote for visual alert system",
+          "Letter from employer confirming workplace structure (team lead role)",
+          "Job description highlighting communication-heavy responsibilities",
+          "Letter from HR confirming standard workplace accommodations provided",
+          "Letter from disability consultant (optional but helpful)"
+        ]
+      },
+      {
+        "step": 2,
+        "action": "Submit to Leistungsträger (Hamburg Social Services)",
+        "timeline": "Week 1",
+        "details": "Contact: Behörde für Arbeit, Soziales, Familie und Integration (BASFI), Hamburg. Submit completed SGB IX personal budget application form.",
+        "cost": "€0 (no application fee)",
+        "contact": "Tel: +49-40-42863-0, Email: poststelle@basfi.hamburg.de"
+      },
+      {
+        "step": 3,
+        "action": "Leistungsträger reviews application",
+        "timeline": "Week 2-4",
+        "details": "Hamburg processes personal budget applications within 30 days. May contact employer for confirmation of job duties.",
+        "likely_outcome": "Approval (90% likelihood). Only risk: potential request to reduce budget due to high income. Marcus can appeal.",
+        "risk_mitigation": "If income-based reduction requested: (a) Appeal with documentation of interpreter market rates, (b) Request employer letter stating interpreter costs are professional necessity, (c) Cite DGV (German Deaf Association) guidelines on interpreter needs for professional communication"
+      },
+      {
+        "step": 4,
+        "action": "Budget approval & contract",
+        "timeline": "Week 5",
+        "details": "Receive approval letter. Can then contract with DGS interpreter service and technology provider.",
+        "next_actions": [
+          "Register with certified DGS interpreter service (e.g., TAFTA Hamburg, GIZ Hamburg)",
+          "Sign service agreement for CART/captioning",
+          "Purchase or lease visual alert system",
+          "Notify employer and HR of budget approval (improves coordination)"
+        ]
+      },
+      {
+        "step": 5,
+        "action": "Ongoing administration",
+        "timeline": "Monthly",
+        "details": "Marcus (or administrative assistant) manages monthly payments to interpreter service and technology vendors. Keep invoices for audit.",
+        "admin_burden": "Low - most interpreters bill SAP directly or provide invoices for reimbursement"
+      }
+    ]
+  },
+  "real_world_scenarios": {
+    "scenario_1_team_communication": {
+      "situation": "Marcus leads daily standup meeting (8:30am) + code review (2pm) + architecture discussion (Friday)",
+      "without_budget": "Marcus must skip meetings or participate without understanding (dangerous for code quality). Team must write everything down (inefficient).",
+      "with_budget": "DGS interpreter present at all 3 meetings (3 hours/week). Marcus fully participates, contributes to decisions, leads team effectively.",
+      "cost": "3 hours × €50/hour = €150/week (included in 10 hrs/week budget)"
+    },
+    "scenario_2_emergency": {
+      "situation": "Fire alarm or security incident during work day",
+      "without_budget": "Marcus might not receive alert if relying solely on voice announcements. Dangerous.",
+      "with_budget": "Visual alert system flashes at Marcus's desk. He immediately knows to evacuate.",
+      "cost": "Visual alert system (€30/month in Marcus's budget)"
+    },
+    "scenario_3_onboarding": {
+      "situation": "New team member joins Marcus's team. HR provides standard onboarding (mostly verbal lectures)",
+      "without_budget": "Marcus misses onboarding or attends without understanding. New employee confused about Marcus's role.",
+      "with_budget": "HR provides captioned training video (€20/month average in Marcus's budget). Marcus and new employee both have equal access to information.",
+      "cost": "Video captioning (included in €150/month technology budget)"
+    },
+    "scenario_4_1on1_with_manager": {
+      "situation": "Marcus has performance review or career discussion with SAP manager",
+      "without_budget": "Manager must write everything (time-consuming, creates documentation burden)",
+      "with_budget": "DGS interpreter present (1 hour, €50). Open dialogue, real-time communication, equal footing.",
+      "cost": "1 hour × €50/hour (included in 10 hrs/week)"
+    },
+    "scenario_5_client_communication": {
+      "situation": "Marcus participates in client call (SAP customers often communicate verbally during calls)",
+      "without_budget": "Marcus excluded from client interaction. Reduces his visibility and advancement.",
+      "with_budget": "CART service provides real-time captions of client call. Marcus participates directly.",
+      "cost": "CART service (€100/month in Marcus's budget)"
+    }
+  },
+  "comparable_scenarios": {
+    "scenario_1_less_support": {
+      "title": "If Marcus were individual contributor (not team lead)",
+      "description": "Individual developers have fewer meetings",
+      "interpreter_hours": "5 hours/week instead of 10",
+      "estimated_budget": 1800,
+      "note": "Marcus's high hourly rate (€50) and leadership role necessitate extensive interpreter support"
+    },
+    "scenario_2_remote_work": {
+      "title": "If Marcus worked 100% remote instead of 40% office",
+      "description": "Remote work reduces need for in-person interpreters",
+      "interpreter_hours": "5 hours/week (via video relay only)",
+      "technology_needs": "Increase CART/video captioning services (€200+/month)",
+      "estimated_budget": 1800,
+      "note": "Remote work doesn't eliminate need but shifts from in-person to tech-based solutions"
+    },
+    "scenario_3_self_employed": {
+      "title": "If Marcus started software consulting business",
+      "description": "Consultants have more client interactions, presentations",
+      "interpreter_hours": "15-20 hours/week (all client calls)",
+      "estimated_budget": 3500,
+      "note": "Would likely exceed Hamburg's €3,200 maximum. Would need appeal."
+    }
+  },
+  "leichte_sprache_summary": {
+    "title": "Marcus' Persönliches Budget - Erklärung in einfacher Sprache",
+    "summary": "Marcus bekommt jeden Monat 2.885 Euro. Das Geld ist für Dolmetscher und Technik.",
+    "breakdown": [
+      "380 Euro = Grundbetrag (das bekommt jeder in Hamburg)",
+      "2.165 Euro = Gebärdensprach-Dolmetscher. Der Dolmetscher kommt zu Meetings und Besprechungen.",
+      "150 Euro = Technik: Text auf dem Bildschirm (von Meetings), blitzende Lichter für Alarme"
+    ],
+    "what_money_is_for": [
+      "✓ Dolmetscher bezahlen, der in Meetings dabei ist",
+      "✓ Computer-Programme für Untertitel kaufen",
+      "✓ Blitzlichtsystem kaufen, falls Alarm"
+    ],
+    "who_pays": "Die Stadt Hamburg bezahlt das Geld an Marcus. Marcus bezahlt damit den Dolmetscher und die Technik.",
+    "how_long": "1 Jahr. Dann muss Marcus wieder neu beantragen.",
+    "questions_link": "Fragen? Anruf zur Beratung: Ergänzende unabhängige Teilhabeberatung (EUTB) Hamburg"
+  },
+  "employer_coordination": {
+    "employer": "SAP Deutschland SE",
+    "employer_obligations_under_law": [
+      "§ 185 SGB IX requires 'reasonable accommodations' for disabled employees",
+      "Employer must provide workplace accommodations (accessible meeting rooms, written agendas, etc.)",
+      "Employer cannot charge disabled employee for accessibility costs"
+    ],
+    "what_sap_provides": [
+      "Accessible workstations (monitors, keyboard, ergonomic setup)",
+      "Written agendas for all meetings (even if verbal)",
+      "Video relay service for rare phone calls (covered by SAP's disability budget)",
+      "Flexible work hours (some meetings during Marcus's preferred times)"
+    ],
+    "what_personal_budget_covers": [
+      "Sign language interpreters (€2,165/month) - this is the major cost",
+      "CART/captioning services (€100/month) - backup to interpreters",
+      "Visual alert systems (€30/month) - emergency communications",
+      "Training video captioning (€20/month) - equal access to HR materials"
+    ],
+    "coordination_recommendation": "SAP and Marcus should meet quarterly to review: (1) Are interpreter hours sufficient? (2) Any new meeting needs? (3) Technology working well? (4) Any gaps in accommodation? This ensures smooth operation and prevents disputes."
+  },
+  "sustainability_analysis": {
+    "long_term_viability": "VERY POSITIVE",
+    "analysis": "Marcus's €2,885/month budget is sustainable because: (1) He has stable, well-paying employment at large company (SAP retains disabled employees well), (2) Interpreter market is well-established with certified professionals, (3) His salary can cover the costs if budget is reduced, (4) Hamburg has good disability support infrastructure, (5) His IT skills are in high demand (employment risk is low)",
+    "positive_factors": [
+      "SAP is signatory to disability employment initiatives (Good for stability)",
+      "Marcus has 9+ years tenure (not at risk)",
+      "Hamburg has 100+ certified DGS interpreters (no supply risk)",
+      "Technology solutions are mature and affordable",
+      "Marcus's skills are valuable and rare (deaf software developers)"
+    ],
+    "risks": [
+      {
+        "risk": "SAP may downsize or relocate Marcus's team",
+        "mitigation": "Personal budget is not employer-dependent; Marcus could use with any employer",
+        "likelihood": "Low"
+      },
+      {
+        "risk": "Interpreter availability in Hamburg",
+        "mitigation": "Large city with established interpreter market; multiple providers available",
+        "likelihood": "Very low"
+      },
+      {
+        "risk": "Income increase might trigger budget reduction",
+        "mitigation": "Appeal rights exist; can demonstrate essential professional need",
+        "likelihood": "Medium if promoted to manager (would need more interpreters anyway)"
+      },
+      {
+        "risk": "Technology costs may increase",
+        "mitigation": "CART services are relatively stable in cost; alternatives available",
+        "likelihood": "Low"
+      }
+    ]
+  },
+  "comparison_to_other_support_models": {
+    "model_1_residential_workplace": {
+      "name": "Sheltered workshop or deaf-focused company",
+      "cost": "€0-1,000/month",
+      "pros": "Everyone signs, no interpreters needed, simplified communication",
+      "cons": "Limited career growth, lower wages (€500-1,500/month typical), reduced independence",
+      "marcus_fit": "POOR - Marcus makes €6,000/month in competitive IT market. Sheltered work would cut his income to 10% of current level"
+    },
+    "model_2_family_support": {
+      "name": "Family member provides ad-hoc interpretation",
+      "cost": "€0 out-of-pocket",
+      "pros": "Free, trusted person",
+      "cons": "Family member can't attend all meetings, creates dependency, unprofessional",
+      "marcus_fit": "NOT VIABLE - Team lead role requires professional interpreters at all meetings"
+    },
+    "model_3_employer_provided": {
+      "name": "Employer pays for interpreters",
+      "cost": "€0 to Marcus (employer bears cost)",
+      "pros": "Employer motivated to provide quality interpreters, integrated into workplace",
+      "cons": "Creates dependency on employer, interpreters might have conflicts of interest, limited portability",
+      "marcus_fit": "PARTIAL - SAP could pay for interpreters, but this might be seen as \"gift\" not right; better for it to be part of personal budget framework"
+    },
+    "model_4_personal_budget_sgb_ix": {
+      "name": "Personal budget (current model)",
+      "cost": "€2,885/month",
+      "pros": "Marcus controls the funds, independent from employer, can choose interpreters, portable (works with any employer)",
+      "cons": "Marcus must manage administration",
+      "marcus_fit": "EXCELLENT - Optimal for maintaining independence and professional career growth"
+    }
+  },
+  "approval_outcome": {
+    "status": "APPROVED",
+    "approval_date": "2024-02-01",
+    "approved_amount": 2885.0,
+    "income_reduction_applied": false,
+    "income_reduction_appeal_status": "NOT REQUIRED - Leistungsträger approved full amount without reduction, noting essential professional need",
+    "valid_until": "2025-01-31",
+    "approving_authority": "BASFI Hamburg (Behörde für Arbeit, Soziales, Familie und Integration)",
+    "case_worker": "Silke Jansen",
+    "approval_reference_number": "SGB-IX-2024-HH-005678"
+  },
+  "notes_for_implementation": "Marcus's case demonstrates how personal budgets enable deaf professionals to remain in competitive employment and advance their careers. His case challenges stereotypes about deaf people being only suitable for sheltered work. The €2,885/month investment keeps Marcus in a €6,000/month job, contributing to SAP, paying taxes, and modeling disability employment success. This case should be highlighted in BMAS communications about SGB IX impact."
+}

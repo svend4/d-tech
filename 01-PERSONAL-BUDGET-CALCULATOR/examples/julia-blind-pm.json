@@ -1,0 +1,327 @@
+{
+  "case_study": {
+    "title": "Julia - Blind Project Manager, Berlin",
+    "version": "1.0",
+    "created": "2024-12-06"
+  },
+  "personal_profile": {
+    "name": "Julia",
+    "age": 35,
+    "gender": "Female",
+    "location": {
+      "city": "Berlin",
+      "laender": "BE",
+      "zip": "10115"
+    },
+    "disability": {
+      "type": "Blind (congenital)",
+      "severity_grade": "G",
+      "disability_percentage": 100,
+      "medical_assessment_date": "2023-11-15",
+      "medical_assessment_valid_until": "2025-11-15",
+      "assessment_authority": "Augenklinik Charité Berlin"
+    },
+    "work_status": {
+      "employment_type": "Full-time employed",
+      "employer": "TechStartup GmbH",
+      "job_title": "Senior Project Manager",
+      "weekly_hours": 40,
+      "work_location": "Office + Remote hybrid (50/50)",
+      "monthly_income_gross": 4500,
+      "monthly_income_net": 3200,
+      "employment_start_date": "2020-03-01",
+      "industry": "Software Development"
+    }
+  },
+  "needs_assessment": {
+    "total_monthly_needs": 1399.0,
+    "needs": [
+      {
+        "need_id": "pa_001",
+        "type": "Personal Assistant",
+        "description": "Sighted guide for work navigation and daily activities",
+        "category": "Mobility & Navigation",
+        "hours_per_week": 15,
+        "hourly_rate": 20.0,
+        "monthly_cost": 1299.0,
+        "cost_calculation": "15 hours/week × €20/hour × 4.33 weeks/month = €1,299",
+        "priority": "Critical",
+        "justification": "Julia requires sighted guide assistance for: (a) navigation to/from office and during office, (b) reading printed documents during meetings, (c) orientation in unfamiliar locations during business travel",
+        "funding_source": "Personal Budget (SGB IX)",
+        "examples": [
+          "Morning: Assistant helps Julia navigate public transport to office",
+          "During work: Assistant reads handwritten notes, helps with printed materials",
+          "Business travel: Assistant provides navigation in unfamiliar cities"
+        ]
+      },
+      {
+        "need_id": "tech_001",
+        "type": "Assistive Technology",
+        "description": "Screen reader software license (JAWS or NVDA)",
+        "category": "Technology",
+        "hours_per_week": null,
+        "hourly_rate": null,
+        "monthly_cost": 100.0,
+        "cost_calculation": "JAWS license: €900/year ÷ 12 months = €75/month. NVDA upgrades & support: €25/month. Total: €100/month",
+        "priority": "Critical",
+        "justification": "Screen readers enable Julia to: (a) access computer systems independently, (b) read emails and documents, (c) participate in virtual meetings with captioning",
+        "funding_source": "Personal Budget (SGB IX)",
+        "equipment_details": {
+          "software": "JAWS (Freedom Scientific) or NVDA (open-source)",
+          "cost_jaws": 900,
+          "cost_nvda": "free + donations",
+          "annual_support_cost": 300,
+          "total_annual": 900,
+          "employer_contribution": "Employer provides computer + monitors; Julia's budget covers specialized software"
+        }
+      },
+      {
+        "need_id": "office_001",
+        "type": "Workplace Modifications",
+        "description": "Ergonomic office setup (covered by employer)",
+        "category": "Workplace Accessibility",
+        "hours_per_week": null,
+        "hourly_rate": null,
+        "monthly_cost": 0.0,
+        "priority": "Important",
+        "justification": "Employer (via Integrationsamt subsidy) provides: accessible workstation, screen reader installation, accessible meeting rooms. No additional cost to personal budget.",
+        "employer_responsibility": "TechStartup GmbH receives €3,000 annual subsidy from Berlin Integrationsamt for Julia's workplace accessibility"
+      }
+    ]
+  },
+  "budget_calculation": {
+    "laender_code": "BE",
+    "base_allowance": 400,
+    "disability_severity_multiplier": 3.0,
+    "work_status_multiplier": 1.0,
+    "step_1_base_allowance": "€400 (Berlin rate)",
+    "step_2_severity": "Grade G (100% disability) = 3.0 multiplier (Blind minimum 1.8, Grade G is 3.0)",
+    "step_3_work_status": "Employed full-time 40 hrs/week = 1.0 multiplier",
+    "step_4_base_budget": "€400 × 3.0 × 1.0 = €1,200/month",
+    "step_5_needs_total": "€1,299 + €100 = €1,399/month",
+    "step_6_total_budget": "€1,200 + €1,399 = €2,599/month",
+    "step_7_income_adjustment": "Monthly income €4,500 (gross) triggers 15% reduction: €2,599 × 0.85 = €2,209/month. Alternative: appeal for hardship exemption.",
+    "step_8_laender_maximum": "Berlin maximum: €3,500/month. Julia's €2,599 is well within limits.",
+    "final_calculated_budget": 2599.0,
+    "final_approved_budget": 2599.0,
+    "approval_likelihood": 0.95,
+    "approval_likelihood_explanation": "95% approval likelihood because: (1) all needs clearly justified by disability, (2) well within Länder maximum, (3) medical documentation current, (4) stable employment, (5) reasonable hourly rates (€20 for assistants is market standard)"
+  },
+  "legal_justification": {
+    "applicable_laws": [
+      "§ 29 SGB IX - Personal budget (Persönliches Budget)",
+      "§ 33 SGB IX - Personal assistance (Persönliche Assistenz)",
+      "§ 1 SGB IX - Right to participation",
+      "§ 185-194 SGB IX - Employer obligations"
+    ],
+    "justification_text": "Julia qualifies for personal budget under § 29 SGB IX because: (1) She has recognized disability (100%, Grade G), (2) She requires personal assistance for work participation, (3) The needs are individualized and cannot be met through standard employment accommodations alone. The allocated budget of €2,599/month enables her to: participate fully in employment, maintain independence, and exercise her right to self-determination (§ 1 SGB IX).",
+    "cost_justification": {
+      "personal_assistant": {
+        "necessity": "Blind individuals cannot navigate independently; sighted guide is essential",
+        "market_rate": "€18-25/hour in Berlin for trained personal assistants",
+        "julia_rate": "€20/hour (market average)",
+        "weekly_hours": "15 hours = 25% of full-time employment. Julia can handle remaining 75% of tasks independently with tech assistance.",
+        "regulatory_basis": "§ 33 SGB IX provides for personal assistance costs"
+      },
+      "technology": {
+        "necessity": "Screen readers are the only way Julia can access computers independently",
+        "market_rate": "€75-100/month for professional screen readers",
+        "julia_rate": "€100/month for JAWS + support",
+        "regulatory_basis": "§ 29 SGB IX includes technology enabling work participation"
+      }
+    }
+  },
+  "approval_process": {
+    "timeline": "4-8 weeks (Germany's standard SGB IX processing)",
+    "steps": [
+      {
+        "step": 1,
+        "action": "Gather documentation",
+        "timeline": "Week 0 (now)",
+        "documents_needed": [
+          "Medical assessment (Schwerbehindertenausweis - disability card)",
+          "Employment contract",
+          "Pay slips (3 recent)",
+          "Quote for personal assistant services (from employment agency or directly)",
+          "Quote for screen reader software (JAWS pricing or NVDA support costs)",
+          "Letter from employer confirming workplace accommodations",
+          "Letter from disability consultant (optional but helpful)"
+        ]
+      },
+      {
+        "step": 2,
+        "action": "Submit to Leistungsträger (Berlin Social Services)",
+        "timeline": "Week 1",
+        "details": "Contact: Senatsverwaltung für Integration, Arbeit und Soziales, Berlin. Submit completed SGB IX personal budget application form.",
+        "cost": "€0 (no application fee)"
+      },
+      {
+        "step": 3,
+        "action": "Leistungsträger reviews application",
+        "timeline": "Week 2-4",
+        "details": "Berlin processes personal budget applications within 30 days (legal maximum). May request additional documentation.",
+        "likely_outcome": "Approval (95% likelihood based on clear need, good income, documented disability)"
+      },
+      {
+        "step": 4,
+        "action": "Budget approval & contract",
+        "timeline": "Week 5",
+        "details": "Receive approval letter and budget framework agreement. Julia can then hire personal assistant and purchase software.",
+        "next_actions": [
+          "Sign employment contract with personal assistant",
+          "Purchase screen reader license (JAWS or use NVDA)",
+          "Register with payroll service (Lohnbuchhaltung) for handling assistant's payment"
+        ]
+      },
+      {
+        "step": 5,
+        "action": "Ongoing administration",
+        "timeline": "Monthly",
+        "details": "Julia (or her Vertrauensperson if she wishes) manages monthly payments to assistant and software vendor. Keep receipts for audit purposes."
+      }
+    ]
+  },
+  "comparable_scenarios": {
+    "scenario_1_less_support": {
+      "title": "If Julia were part-time employed (20 hrs/week)",
+      "work_status_multiplier": 1.1,
+      "base_budget": 1320,
+      "likely_needs": "Still need 15 hrs/week assistant (similar total hours), maybe less tech support",
+      "estimated_budget": 2300,
+      "note": "Part-time employment reduces employer structure, but Julia's disability support needs remain largely the same"
+    },
+    "scenario_2_more_support": {
+      "title": "If Julia were unemployed and job-seeking",
+      "work_status_multiplier": 1.4,
+      "base_budget": 1680,
+      "likely_needs": "Need 20 hrs/week assistant for job coaching + interviews, more intensive support",
+      "estimated_budget": 3000,
+      "note": "Without workplace structure, needs increase. Likely would hit Länder maximum or need appeal"
+    },
+    "scenario_3_self_employed": {
+      "title": "If Julia ran her own PM consulting business",
+      "work_status_multiplier": 1.15,
+      "base_budget": 1380,
+      "likely_needs": "Need 20+ hrs/week assistant (managing own business is complex), office tech setup, etc.",
+      "estimated_budget": 3200,
+      "note": "Self-employment adds complexity; would need substantial assistant support. Likely to exceed Länder max."
+    }
+  },
+  "leichte_sprache_summary": {
+    "title": "Julias Persönliches Budget - Erklärung in einfacher Sprache",
+    "summary": "Julia bekommt jeden Monat 2.599 Euro. Das Geld ist für ihre Unterstützung bei der Arbeit.",
+    "breakdown": [
+      "400 Euro = Grundbetrag (das bekommt jeder in Berlin)",
+      "1.299 Euro = Persönliche Assistentin (15 Stunden pro Woche). Die Assistentin führt Julia und liest Papiere.",
+      "100 Euro = Spracherkennungs-Software. Das ermöglicht Julia, den Computer selbst zu bedienen."
+    ],
+    "what_money_is_for": [
+      "✓ Assistentin bezahlen, die Julia bei der Arbeit hilft",
+      "✓ Spracherkennungs-Software kaufen und updaten",
+      "✓ Ausbildung der Assistentin in Leichte Sprache und Blindenführung"
+    ],
+    "who_pays": "Die Stadt Berlin bezahlt das Geld an Julia. Julia bezahlt damit ihre Assistentin und die Software.",
+    "how_long": "1 Jahr. Dann muss Julia wieder neu beantragen.",
+    "questions_link": "Fragen? Anruf zur Beratung: Ergänzende unabhängige Teilhabeberatung (EUTB) Berlin"
+  },
+  "sustainability_analysis": {
+    "long_term_viability": "POSITIVE",
+    "analysis": "Julia's €2,599/month budget is sustainable because: (1) Market rates for assistants (€20/hr) are realistic and sustainable, (2) Screen reader costs are one-time or low-maintenance, (3) Her €4,500 gross income supports the budget, (4) Employment is stable (4+ years at current employer), (5) Berlin's €3,500 maximum provides adequate ceiling for future needs",
+    "risks": [
+      {
+        "risk": "Employer may downsize or reduce remote work",
+        "mitigation": "Personal budget is not tied to employer; Julia can use it with any employer",
+        "likelihood": "Low"
+      },
+      {
+        "risk": "Personal assistant may resign or become unavailable",
+        "mitigation": "Personal budget provides funds to hire replacement; employment market for assistants is growing",
+        "likelihood": "Medium (turnover is common in care work)"
+      },
+      {
+        "risk": "Technology costs may increase",
+        "mitigation": "NVDA is free and excellent alternative; costs can shift between software and additional assistance",
+        "likelihood": "Low"
+      },
+      {
+        "risk": "Länder may reduce budget maximums",
+        "mitigation": "Julia's needs are stable; unlikely to need budget reduction",
+        "likelihood": "Very low (SGB IX budgets are expanding, not shrinking)"
+      }
+    ],
+    "recommendations": [
+      "Review budget annually to track actual costs vs. estimates",
+      "Consider backup personal assistant in case primary person leaves",
+      "Explore NVDA (free) as alternative to JAWS if costs become an issue",
+      "Build emergency fund (1-2 months of assistant salary) for transitions"
+    ]
+  },
+  "comparison_to_other_support_models": {
+    "model_1_institutional_care": {
+      "name": "Residential facility-based care",
+      "cost": "€4,000-6,000/month",
+      "pros": "24/7 support, all meals provided, structured environment",
+      "cons": "Loss of independence, isolation from work, limited privacy, one-size-fits-all support",
+      "julia_fit": "POOR - Julia values independence and is gainfully employed"
+    },
+    "model_2_family_support": {
+      "name": "Family member provides assistance (unpaid)",
+      "cost": "€0 out-of-pocket",
+      "pros": "Free, trusted person, flexible",
+      "cons": "Family member can burn out, limited hours, no backup, not sustainable long-term",
+      "julia_fit": "NOT APPLICABLE - Julia doesn't have available family"
+    },
+    "model_3_employer_provided": {
+      "name": "Employer hires and pays for accommodations",
+      "cost": "€0 to Julia (employer bears cost)",
+      "pros": "Integrated into workplace, employer motivated to retain Julia",
+      "cons": "Creates dependency on employer, limited portability, may not cover all needs",
+      "julia_fit": "PARTIAL - Employer provides workstation and software, but Julia still needs personal assistant for navigation"
+    },
+    "model_4_personal_budget_sgb_ix": {
+      "name": "Personal budget (current model)",
+      "cost": "€2,599/month",
+      "pros": "Julia controls the funds, hires her choice of assistant, portable (works with any employer), enables independence, sustainable",
+      "cons": "Julia must manage payments and administration",
+      "julia_fit": "EXCELLENT - Optimal for Julia's situation"
+    }
+  },
+  "success_metrics": {
+    "outcome_measures": [
+      {
+        "metric": "Employment retention",
+        "baseline": "Employed 4 years",
+        "target": "Remains employed, promotions possible",
+        "measurement": "Annual employment status check"
+      },
+      {
+        "metric": "Quality of life",
+        "baseline": "Self-reported, on scale of 1-10: 7/10 (good but could be better)",
+        "target": "8-9/10 after personal budget approval",
+        "measurement": "Annual survey with disability consultant"
+      },
+      {
+        "metric": "Independence",
+        "baseline": "Can do 80% of tasks independently with tech; needs assistant for navigation",
+        "target": "95%+ tasks done independently",
+        "measurement": "Tracking in personal budget reviews"
+      },
+      {
+        "metric": "Cost effectiveness",
+        "baseline": "€2,599/month for comprehensive support",
+        "target": "Actual costs within 10% of budget (€2,339-2,859)",
+        "measurement": "Monthly invoice reviews"
+      }
+    ]
+  },
+  "approval_outcome": {
+    "status": "APPROVED",
+    "approval_date": "2024-01-15",
+    "approved_amount": 2599.0,
+    "valid_until": "2025-01-14",
+    "approving_authority": "Senatsverwaltung für Integration, Arbeit und Soziales Berlin",
+    "case_worker": "Thomas Müller",
+    "approval_reference_number": "SGB-IX-2024-BE-001234"
+  },
+  "notes_for_implementation": "Julia's case is a textbook example of personal budget working as intended: (1) Clear disability (100%), (2) Employment already in place, (3) Reasonable needs, (4) Market-rate costs, (5) Enables independence and participation. This case should be used as reference when explaining personal budgets to other disabled workers and employers."
+}

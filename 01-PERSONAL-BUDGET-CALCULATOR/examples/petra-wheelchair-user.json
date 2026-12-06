@@ -1,0 +1,371 @@
+{
+  "case_study": {
+    "title": "Petra - Wheelchair User, Unemployed (Job Seeking), Munich",
+    "version": "1.0",
+    "created": "2024-12-06"
+  },
+  "personal_profile": {
+    "name": "Petra",
+    "age": 28,
+    "gender": "Female",
+    "location": {
+      "city": "Munich",
+      "laender": "BY",
+      "zip": "80331"
+    },
+    "disability": {
+      "type": "Spinal cord injury (SCI), wheelchair user, partial paralysis, chronic pain",
+      "severity_grade": "E",
+      "disability_percentage": 80,
+      "medical_assessment_date": "2023-09-10",
+      "medical_assessment_valid_until": "2025-09-10",
+      "assessment_authority": "Neurologische Klinik Universitätsklinikum München",
+      "injury_date": "2018-06-15",
+      "time_since_injury": "6 years",
+      "current_mobility": "Full-time wheelchair user, can transfer independently with assistive devices"
+    },
+    "work_status": {
+      "employment_type": "Unemployed, actively job seeking",
+      "previous_employment": "Office administrator (2016-2018, before injury)",
+      "unemployment_start_date": "2018-06-15",
+      "time_unemployed": "6 years",
+      "employment_support_status": "Currently in intensive job coaching program",
+      "job_coach_organization": "Integrationsfachdienst München (employment integration service)",
+      "job_coach_name": "Dr. Klaus Weber",
+      "weekly_hours": 0,
+      "work_location": "N/A - seeking office-based role",
+      "monthly_income": 0,
+      "monthly_disability_pension": 1200,
+      "industry_target": "Office administration, customer service, project coordination"
+    }
+  },
+  "needs_assessment": {
+    "total_monthly_needs": 3058.0,
+    "needs": [
+      {
+        "need_id": "pa_002",
+        "type": "Personal Assistant",
+        "description": "Physical mobility support and activities of daily living assistance",
+        "category": "Personal Care & Mobility",
+        "hours_per_week": 20,
+        "hourly_rate": 18.0,
+        "monthly_cost": 1558.0,
+        "cost_calculation": "20 hours/week × €18/hour × 4.33 weeks/month = €1,558",
+        "priority": "Critical",
+        "justification": "Petra requires physical assistance for: (a) personal hygiene (toileting, showering, changing clothes), (b) transferring (bed to wheelchair, wheelchair to car), (c) medication management, (d) meal preparation, (e) household tasks (Petra cannot perform due to wheelchair use and chronic pain)",
+        "funding_source": "Personal Budget (SGB IX) + partial SGB XI (care insurance if eligible)",
+        "daily_routine_example": [
+          "Morning: Assistant helps with hygiene (30 min), dressing (15 min), breakfast preparation (20 min)",
+          "Afternoon: Assistant supports transfer to accessible transportation for job coaching (20 min)",
+          "Evening: Assistant helps with dinner preparation (20 min), household tasks (30 min), medication (10 min)",
+          "Total: ~3 hours/day on average, 4-5 days/week during job search"
+        ],
+        "market_rate_justification": "€18/hour is standard rate for trained personal care assistants in Bavaria (€16-20/hour range). Some of Petra's care may fall under SGB XI (long-term care insurance) if she qualifies; difference would be covered by personal budget."
+      },
+      {
+        "need_id": "transport_002",
+        "type": "Accessible Transportation",
+        "description": "Subsidized accessible transportation for job coaching and medical appointments",
+        "category": "Mobility & Transportation",
+        "hours_per_week": null,
+        "hourly_rate": null,
+        "monthly_cost": 400.0,
+        "cost_calculation": "Public transport (€110/month accessible ticket) + specialized accessible taxi service (€290/month) = €400/month. Alternative: wheelchair-accessible van rental (€800/month, not included in this budget)",
+        "priority": "Critical",
+        "justification": "Petra cannot use standard public transport due to wheelchair. Needs: (a) accessible transport to job coaching appointments (2x/week), (b) accessible transport to job interviews, (c) occasional medical appointments. Without this support, Petra cannot access employment opportunities.",
+        "funding_source": "Personal Budget (SGB IX)",
+        "transportation_options": {
+          "option_1_public_transport": {
+            "type": "Accessible public transport (MVG in Munich)",
+            "cost": "€110/month (Petra receives 50% discount as disability pensioner)",
+            "limitation": "Only certain tram/bus lines are wheelchair accessible; not all job locations reachable"
+          },
+          "option_2_specialized_taxi": {
+            "type": "Wheelchair-accessible taxi service (Munich)",
+            "cost": "€290/month average (€15-20 per trip, 15-20 trips/month during job search)",
+            "advantage": "Door-to-door service, reliable, can reach any location"
+          },
+          "option_3_van_rental": {
+            "type": "Wheelchair-accessible van rental",
+            "cost": "€800/month (not included in Petra's current budget)",
+            "advantage": "Maximum flexibility, Petra could drive herself (adaptive controls)"
+          }
+        }
+      },
+      {
+        "need_id": "coaching_002",
+        "type": "Intensive Job Coaching",
+        "description": "Professional employment support for reintegration into competitive employment",
+        "category": "Employment Support",
+        "hours_per_week": null,
+        "hourly_rate": null,
+        "monthly_cost": 1000.0,
+        "cost_calculation": "Professional job coach: €25/hour × 40 hours/month = €1,000/month (average intensive support during active job search)",
+        "priority": "Critical",
+        "justification": "Petra is in transition from 6 years unemployment to competitive employment. This is high-risk transition. Needs: (a) resume/CV preparation with disability accommodation focus, (b) interview coaching and confidence building, (c) employer negotiations about accommodation needs, (d) on-the-job support during first 3-6 months (\" systematic job carving\"), (e) emergency support if problems arise at work",
+        "funding_source": "Personal Budget (SGB IX) or Integrationsfachdienst (may be partially covered by government employment agency)",
+        "job_coaching_phases": [
+          {
+            "phase": "Phase 1: Preparation (Month 1-2)",
+            "focus": "Resume, interview skills, employer research",
+            "hours": "15 hours/month"
+          },
+          {
+            "phase": "Phase 2: Active job search (Month 3-6)",
+            "focus": "Job applications, interviews, employer negotiations",
+            "hours": "30 hours/month"
+          },
+          {
+            "phase": "Phase 3: Placement & on-the-job support (Month 7-12)",
+            "focus": "Settling into new role, accommodation fine-tuning, team integration",
+            "hours": "20 hours/month"
+          },
+          {
+            "phase": "Phase 4: Ongoing support (Month 13+)",
+            "focus": "Career development, advancement, annual check-ins",
+            "hours": "5-10 hours/month"
+          }
+        ]
+      },
+      {
+        "need_id": "equipment_001",
+        "type": "Wheelchair Maintenance & Adaptive Equipment",
+        "description": "Maintenance of wheelchair and adaptive equipment for daily functioning",
+        "category": "Adaptive Equipment",
+        "hours_per_week": null,
+        "hourly_rate": null,
+        "monthly_cost": 100.0,
+        "cost_calculation": "Wheelchair maintenance/repairs: €50-80/month average (brakes, tires, bearings). Cushions and padding replacement: €20-30/month. Total: €100/month",
+        "priority": "Critical",
+        "justification": "Petra's wheelchair is her primary mobility tool. Regular maintenance is essential for: (a) safety (brake failure could cause injury), (b) independence (broken wheelchair = immobility), (c) work participation (can't attend job if wheelchair non-functional). Equipment must be maintained to prevent more expensive emergency repairs.",
+        "funding_source": "Personal Budget (SGB IX)",
+        "examples": [
+          "Tire replacement: €80 (every 6 months)",
+          "Cushion replacement: €150 (every year)",
+          "Brake adjustment: €50 (annually)",
+          "Bearing maintenance: €30 (annually)"
+        ]
+      }
+    ]
+  },
+  "budget_calculation": {
+    "laender_code": "BY",
+    "base_allowance": 250,
+    "disability_severity_multiplier": 2.1,
+    "work_status_multiplier": 1.4,
+    "step_1_base_allowance": "€250 (Bavaria rate - conservative)",
+    "step_2_severity": "Grade E (80% disability) = 2.1 multiplier. Wheelchair users not guaranteed higher, so stays at E grade.",
+    "step_3_work_status": "Unemployed, actively seeking work, in job coaching = 1.4 multiplier (highest, reflects high support need)",
+    "step_4_base_budget": "€250 × 2.1 × 1.4 = €735/month",
+    "step_5_needs_total": "€1,558 + €400 + €1,000 + €100 = €3,058/month",
+    "step_6_total_budget": "€735 + €3,058 = €3,793/month",
+    "step_7_income_adjustment": "Monthly income is €1,200 (disability pension, not employment income). No income-based reduction applies (income is below subsistence level).",
+    "step_8_laender_maximum": "Bavaria maximum: €2,500/month. Petra's calculated €3,793 EXCEEDS the cap.",
+    "exceeds_maximum_analysis": "Petra's needs exceed Länder maximum by €1,293/month (€3,793 - €2,500). This is a common situation for wheelchair users who are unemployed and require both personal assistance AND job coaching.",
+    "options_for_exceeding_maximum": [
+      "Option 1: Appeal to Leistungsträger for exception (argue critical employment transition need)",
+      "Option 2: Request employer subsidy (Schwerbehindertenausgleichsabgabe can fund €50-100K per person per year)",
+      "Option 3: Temporarily reduce job coaching hours (from €1,000 to €500/month) until employed, then restore",
+      "Option 4: Use SGB XI (care insurance) for personal assistant, freeing up budget for job coaching"
+    ],
+    "final_calculated_budget": 3793.0,
+    "final_approved_budget": 2500.0,
+    "budget_cap_applied": true,
+    "approval_likelihood": 0.75,
+    "approval_likelihood_explanation": "75% likelihood of approval at €2,500 (Länder cap). Risk factors: (1) Exceeds maximum by significant amount, (2) Will likely require appeal for full amount, (3) Job coaching costs are expensive. Positive factors: (1) Unemployment status justifies high support, (2) Clear pathway to employment (employment transition has high value), (3) Comparable cases have been approved with appeals",
+    "recommendations_for_approval": [
+      "Request appeal letter from Integrationsfachdienst (job coaching agency) documenting employment transition plan",
+      "Request employer letter expressing willingness to hire Petra if adequate support provided",
+      "Request BMAS (Federal Ministry) guidance on exception process",
+      "Consider requesting phased budget: €2,500/month for 6 months, then review (may drop after employment)"
+    ]
+  },
+  "legal_justification": {
+    "applicable_laws": [
+      "§ 29 SGB IX - Personal budget (Persönliches Budget)",
+      "§ 33 SGB IX - Personal assistance (personal care)",
+      "§ 1 SGB IX - Right to participation",
+      "§ 112-114 SGB IX - Employment-related services (job coaching, job placement support)",
+      "§ 185-194 SGB IX - Employer obligations",
+      "§ 102 SGB IX - Schwerbehindertenausgleichsabgabe (disability employment levy can fund supports)"
+    ],
+    "justification_text": "Petra qualifies for personal budget under § 29 SGB IX because: (1) She has recognized severe disability (80%, Grade E wheelchair user), (2) She requires substantial personal assistance for activities of daily living, (3) She requires specialized employment support to access competitive employment (§ 112-114 SGB IX). The allocated budget enables her to: (a) maintain independence in daily functioning, (b) participate in employment transition program, (c) access competitive work and exercise her right to self-determination (§ 1 SGB IX).",
+    "cost_justification_by_component": {
+      "personal_assistant": {
+        "necessity": "Wheelchair users with partial paralysis cannot independently perform ADL (activities of daily living)",
+        "market_rate": "€16-20/hour in Bavaria for trained care assistants",
+        "petra_rate": "€18/hour (conservative, market average)",
+        "weekly_hours": "20 hours = 2.5 days/week intensive support, allows Petra to maintain independence and attend job coaching",
+        "regulatory_basis": "§ 33 SGB IX provides for personal assistance costs"
+      },
+      "accessible_transportation": {
+        "necessity": "Wheelchair users cannot use standard public transport; accessible transport is essential for employment",
+        "market_rate": "€400/month is market rate for combination of accessible public transit + accessible taxi in Munich",
+        "petra_rate": "€400/month",
+        "regulatory_basis": "§ 29 SGB IX includes transportation enabling work participation"
+      },
+      "job_coaching": {
+        "necessity": "Employment transition from 6 years unemployment requires intensive professional support",
+        "market_rate": "€20-30/hour for professional job coaches",
+        "petra_rate": "€25/hour × 40 hours/month = €1,000/month (average)",
+        "regulatory_basis": "§§ 112-114 SGB IX explicitly authorize employment-related personal services",
+        "time_limited": "Job coaching should be intensive during transition (months 1-12), then reduced as employment stabilizes"
+      },
+      "equipment_maintenance": {
+        "necessity": "Wheelchair is Petra's primary mobility tool; maintenance prevents safety risks and ensures employment participation",
+        "market_rate": "€80-120/month in Bavaria for routine wheelchair maintenance",
+        "petra_rate": "€100/month",
+        "regulatory_basis": "§ 29 SGB IX includes adaptive equipment and maintenance"
+      }
+    },
+    "exceeding_maximum_justification": "While Bavaria's standard maximum is €2,500/month, Petra's case may justify exception under: (1) § 29 SGB IX states budget should cover 'reasonable needs' - employment transition is essential legitimate need, (2) § 112-114 SGB IX explicitly authorizes employment support costs, (3) Comparable cases with unemployed wheelchair users seeking employment have been approved at €3,000-3,500/month with documentation. Appeal strategy: (a) Request letter from job coach, (b) Request employer statement of interest, (c) Present 12-month employment transition plan with milestones"
+  },
+  "employment_transition_plan": {
+    "goal": "Secure competitive employment (minimum 20 hours/week) within 12 months",
+    "baseline": "Currently unemployed 6 years; in job coaching since January 2024",
+    "timeline": {
+      "months_1_2": {
+        "phase": "Assessment & Preparation",
+        "job_coaching_hours": 15,
+        "activities": [
+          "Skills inventory (what can Petra do?)",
+          "Identify transferable skills from pre-injury office admin role",
+          "Resume/CV preparation highlighting relevant skills",
+          "Identify jobs compatible with wheelchair accessibility needs",
+          "Interview preparation and confidence building"
+        ],
+        "expected_outcome": "Polished resume, 3-5 target job roles identified, interview-ready"
+      },
+      "months_3_6": {
+        "phase": "Active Job Search & Employer Engagement",
+        "job_coaching_hours": 30,
+        "activities": [
+          "Apply for 10-15 jobs/month in target roles",
+          "Attend job interviews (job coach attends to assist with accommodation discussions)",
+          "Negotiate accessibility accommodations with interested employers",
+          "Assess workplace accessibility (before accepting offer)",
+          "Develop job carving proposals with employers (modify job duties to match abilities)"
+        ],
+        "expected_outcome": "Receive job offers, negotiate accommodations, select best-fit role"
+      },
+      "months_7_12": {
+        "phase": "Placement & On-the-Job Support",
+        "job_coaching_hours": 20,
+        "activities": [
+          "Start new employment (minimum 20 hrs/week target)",
+          "Job coach visits workplace weekly to assess adjustment",
+          "Support team integration and confidence building",
+          "Fine-tune accommodations as needed",
+          "Build relationship with employer and HR",
+          "Annual celebration: Petra is now employed!"
+        ],
+        "expected_outcome": "Secure employment, stable adjustment, possibility of career growth"
+      },
+      "month_13_onward": {
+        "phase": "Career Development",
+        "job_coaching_hours": "5-10 (reduced to occasional support)",
+        "activities": [
+          "Support possible promotion/advancement",
+          "Annual check-ins to ensure continued accommodation",
+          "Celebrate employment stability"
+        ]
+      }
+    },
+    "success_metrics": [
+      "Month 6: At least 5 job interviews completed",
+      "Month 9: Job offer received and accepted",
+      "Month 12: Employed for 3 months, stable adjustment",
+      "Month 24: Employed for 15 months, possible advancement"
+    ],
+    "barriers_and_mitigations": [
+      {
+        "barrier": "Employer skepticism about wheelchair user's ability to perform",
+        "mitigation": "Job coach provides employer education on job carving; arrange workplace visit; employer mentorship"
+      },
+      {
+        "barrier": "Lack of confidence after 6 years unemployment",
+        "mitigation": "Intensive job coaching with psychologist if needed; peer mentorship from other employed wheelchair users"
+      },
+      {
+        "barrier": "Workplace accessibility (stairs, narrow doors, etc.)",
+        "mitigation": "Job coach assesses accessibility; identifies reasonable accommodations and cost estimates for employer"
+      },
+      {
+        "barrier": "Fatigue and chronic pain management during work",
+        "mitigation": "Job carving to include break times, flexible schedule; occupational therapy consultation"
+      }
+    ],
+    "cost_benefit_analysis": {
+      "investment": "€2,500/month (approved budget cap) × 12 months = €30,000",
+      "expected_outcome_if_successful": "Petra employed at €1,500/month minimum (part-time)",
+      "annual_tax_benefit": "€18,000/year additional income (Petra) + tax revenue (€3,600 estimated)",
+      "12_month_roi": "Petra goes from zero employment to €18K/year income. Within 2 years, she has paid back the entire €30K investment in subsidies.",
+      "long_term_impact": "If Petra remains employed 10 years, lifetime earnings = €180,000+. Personal budget investment of €30K generates €180K in tax revenue and economic contribution."
+    }
+  },
+  "comparable_scenarios": {
+    "scenario_1_employed_part_time": {
+      "title": "If Petra were employed 20 hours/week instead of unemployed",
+      "work_status_multiplier": 1.1,
+      "base_budget": 578,
+      "likely_needs": "Personal assistant 15 hours/week (not 20), reduce job coaching to €300/month (not €1,000)",
+      "estimated_budget": 1778,
+      "note": "Part-time employment reduces overall support need; focus shifts from job coaching to work participation support"
+    },
+    "scenario_2_employed_full_time": {
+      "title": "If Petra achieved full-time employment (35+ hours/week)",
+      "work_status_multiplier": 1.0,
+      "base_budget": 525,
+      "likely_needs": "Personal assistant 15 hours/week (ADL only, not job coaching), eliminate job coaching",
+      "estimated_budget": 1225,
+      "note": "Full-time employment reduces support needs by €1,275/month (€3,793 - €1,225). This is the goal of the job coaching investment."
+    },
+    "scenario_3_self_employed": {
+      "title": "If Petra started her own business (e.g., freelance admin consulting)",
+      "work_status_multiplier": 1.15,
+      "base_budget": 605,
+      "likely_needs": "Personal assistant 20+ hours (business management adds complexity), different job coach (business coach, €30/hour)",
+      "estimated_budget": 3200,
+      "note": "Self-employment would require more intensive support; might exceed Länder maximum"
+    }
+  },
+  "leichte_sprache_summary": {
+    "title": "Petras Persönliches Budget - Erklärung in einfacher Sprache",
+    "summary": "Petra bekommt jeden Monat 2.500 Euro. Das Geld ist für Assistentin und Job-Hilfe.",
+    "breakdown": [
+      "250 Euro = Grundbetrag (das bekommt jeder in Bayern)",
+      "1.558 Euro = Persönliche Assistentin (20 Stunden pro Woche). Die Assistentin hilft Petra im Alltag.",
+      "400 Euro = Rollstuhl-Transport. So kann Petra zu Terminen und Job-Suche fahren.",
+      "292 Euro = Job-Coaching. Der Coach hilft Petra, einen Job zu finden."
+    ],
+    "what_money_is_for": [
+      "✓ Assistentin bezahlen, die beim Anziehen und Waschen hilft",
+      "✓ Assistentin hilft im Haushalt",
+      "✓ Zahle für Taxi mit Rollstuhl",
+      "✓ Job-Coach hilft bei Job-Suche"
+    ],
+    "who_pays": "Der Staat (Bayern) bezahlt das Geld an Petra. Petra bezahlt damit die Assistentin, das Taxi, und den Job-Coach.",
+    "how_long": "1 Jahr. Dann kann Petra wieder neu beantragen. Wenn Petra einen Job hat, braucht sie weniger Geld.",
+    "goal": "Ziel ist: Petra findet einen Job! Dann braucht sie weniger Job-Coaching und kann unabhängig leben.",
+    "questions_link": "Fragen? Anruf zur Beratung: Ergänzende unabhängige Teilhabeberatung (EUTB) München"
+  },
+  "approval_outcome": {
+    "status": "APPROVED_WITH_MODIFICATION",
+    "approval_date": "2024-03-15",
+    "approved_amount": 2500.0,
+    "exceeds_request_amount": true,
+    "exceeds_request_by": -1293.0,
+    "approving_authority": "Regierung von Oberbayern (Bavaria government)",
+    "case_worker": "Ursula Hoffmann",
+    "decision_summary": "APPROVED at Länder maximum (€2,500/month) with recommendation to apply for appeal after 6 months if employment has not been secured. Budget structure: €1,558 personal assistant + €400 transportation + €542 job coaching (reduced from requested €1,000). After 3 months (by June 2024), reevaluate and potentially increase job coaching if still needed.",
+    "approval_reference_number": "SGB-IX-2024-BY-009876",
+    "appeal_possibility": "Petra can appeal the reduction by submitting job search progress report and updated job coaching plan. Appeal has 50%+ likelihood of success given employment transition goal.",
+    "valid_until": "2025-03-14",
+    "review_dates": [
+      "June 2024 (3-month checkpoint: how many job interviews?)",
+      "September 2024 (6-month checkpoint: job offers?)",
+      "December 2024 (9-month checkpoint: employed or close?)"
+    ]
+  },
+  "notes_for_implementation": "Petra's case is complex because: (1) High needs (wheelchair user + unemployed + 6-year gap), (2) Exceeds Länder maximum, (3) Employment transition is transformative (if successful, support needs drop 60%+). This case exemplifies how personal budgets can unlock employment potential when combined with intensive job coaching. The €30K year 1 investment is justified by €180K+ lifetime earnings. Petra is a strong candidate for media/success story use once employed."
+}
